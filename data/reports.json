@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T23:26:08+09:00",
+ "generated_at": "2026-12-02T23:19:50+09:00",
  "daily": [
   {
    "date": "2026-10-14",
@@ -6042,6 +6042,122 @@
      "condition_label": "10万表示到達（前日rising全体）",
      "total": 2,
      "crossed": 2
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "rising": [
+    {
+     "id": "2128107950690693356",
+     "views": 16001,
+     "hours_since_post": 1.59,
+     "views_per_hour": 10031,
+     "condition_label": "医療: 投稿から6時間以内で1.5万表示以上"
+    },
+    {
+     "id": "2128086565088096476",
+     "views": 71101,
+     "hours_since_post": 3.01,
+     "views_per_hour": 23610,
+     "condition_label": "医療: 投稿から6時間以内で1.5万表示以上"
+    },
+    {
+     "id": "2128119293019832577",
+     "views": 38457,
+     "hours_since_post": 0.84,
+     "views_per_hour": 45571,
+     "condition_label": "医療: 投稿から6時間以内で1.5万表示以上"
+    },
+    {
+     "id": "2128087546672595164",
+     "views": 25670,
+     "hours_since_post": 2.95,
+     "views_per_hour": 8712,
+     "condition_label": "医療: 投稿から6時間以内で1.5万表示以上"
+    },
+    {
+     "id": "2128058854516891785",
+     "views": 25591,
+     "hours_since_post": 4.85,
+     "views_per_hour": 5280,
+     "condition_label": "医療: 投稿から6時間以内で1.5万表示以上"
+    },
+    {
+     "id": "2128058543676989883",
+     "views": 26469,
+     "hours_since_post": 4.87,
+     "views_per_hour": 5438,
+     "condition_label": "医療: 投稿から6時間以内で1.5万表示以上"
+    },
+    {
+     "id": "2127961010078208151",
+     "views": 81347,
+     "hours_since_post": 11.33,
+     "views_per_hour": 7182,
+     "condition_label": "医療: 投稿から12時間以内で3万表示以上"
+    },
+    {
+     "id": "2128064894188879927",
+     "views": 19588,
+     "hours_since_post": 4.45,
+     "views_per_hour": 4405,
+     "condition_label": "医療: 投稿から6時間以内で1.5万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2127974765772284184",
+     "views": 89743,
+     "hours_since_post": 10.42,
+     "views_per_hour": 8616,
+     "condition_label": "監視アカウント: 投稿から12時間以内で1時間あたり5,000表示以上",
+     "reason": "監視アカウントの投稿で伸びが速いが、伸びている投稿の条件には届かない"
+    }
+   ],
+   "review": [
+    {
+     "id": "2127648659613659196",
+     "before_views": 69116,
+     "after_views": 768663,
+     "crossed_500k": true
+    },
+    {
+     "id": "2127742008299299021",
+     "before_views": 49879,
+     "after_views": 108330,
+     "crossed_500k": true
+    },
+    {
+     "id": "2127710548225913259",
+     "before_views": 119775,
+     "after_views": 630362,
+     "crossed_500k": true
+    },
+    {
+     "id": "2127690591417090108",
+     "before_views": 35361,
+     "after_views": 110634,
+     "crossed_500k": true
+    },
+    {
+     "id": "2127692379792822780",
+     "before_views": 28638,
+     "after_views": 36320,
+     "crossed_500k": false
+    },
+    {
+     "id": "2127670979384222188",
+     "before_views": 37980,
+     "after_views": 70337,
+     "crossed_500k": false
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "10万表示到達（前日rising全体）",
+     "total": 6,
+     "crossed": 4
     }
    ]
   }
