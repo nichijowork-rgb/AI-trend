@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T23:27:59+09:00",
+ "generated_at": "2026-12-07T23:20:16+09:00",
  "daily": [
   {
    "date": "2026-10-14",
@@ -6663,6 +6663,184 @@
      "condition_label": "10万表示到達（前日rising全体）",
      "total": 5,
      "crossed": 2
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "rising": [
+    {
+     "id": "2129885484092657735",
+     "views": 34460,
+     "hours_since_post": 3.88,
+     "views_per_hour": 8879,
+     "condition_label": "医療: 投稿から6時間以内で1.5万表示以上"
+    },
+    {
+     "id": "2129865272408604831",
+     "views": 252593,
+     "hours_since_post": 5.22,
+     "views_per_hour": 48394,
+     "condition_label": "投稿から6時間以内で10万表示以上"
+    },
+    {
+     "id": "2129841328737644576",
+     "views": 2348839,
+     "hours_since_post": 6.81,
+     "views_per_hour": 345149,
+     "condition_label": "投稿から12時間以内で20万表示以上"
+    },
+    {
+     "id": "2129805113036571105",
+     "views": 33664,
+     "hours_since_post": 9.2,
+     "views_per_hour": 3657,
+     "condition_label": "医療: 投稿から12時間以内で3万表示以上"
+    },
+    {
+     "id": "2129886140601643075",
+     "views": 439483,
+     "hours_since_post": 3.84,
+     "views_per_hour": 114523,
+     "condition_label": "投稿から6時間以内で10万表示以上"
+    },
+    {
+     "id": "2129867776059974121",
+     "views": 24955,
+     "hours_since_post": 5.05,
+     "views_per_hour": 4938,
+     "condition_label": "医療: 投稿から6時間以内で1.5万表示以上"
+    },
+    {
+     "id": "2129804093082497226",
+     "views": 5235238,
+     "hours_since_post": 9.27,
+     "views_per_hour": 564682,
+     "condition_label": "投稿から12時間以内で20万表示以上"
+    },
+    {
+     "id": "2129921257340801304",
+     "views": 22708,
+     "hours_since_post": 1.51,
+     "views_per_hour": 15021,
+     "condition_label": "医療: 投稿から6時間以内で1.5万表示以上"
+    },
+    {
+     "id": "2129919810406338582",
+     "views": 31441,
+     "hours_since_post": 1.61,
+     "views_per_hour": 19558,
+     "condition_label": "医療: 投稿から6時間以内で1.5万表示以上"
+    },
+    {
+     "id": "2129883206170321407",
+     "views": 41525,
+     "hours_since_post": 4.03,
+     "views_per_hour": 10299,
+     "condition_label": "医療: 投稿から6時間以内で1.5万表示以上"
+    },
+    {
+     "id": "2129882562780688809",
+     "views": 31085,
+     "hours_since_post": 4.07,
+     "views_per_hour": 7629,
+     "condition_label": "医療: 投稿から6時間以内で1.5万表示以上"
+    },
+    {
+     "id": "2129864443517370691",
+     "views": 31886,
+     "hours_since_post": 5.27,
+     "views_per_hour": 6045,
+     "condition_label": "医療: 投稿から6時間以内で1.5万表示以上"
+    },
+    {
+     "id": "2129845126491226174",
+     "views": 32419,
+     "hours_since_post": 6.55,
+     "views_per_hour": 4946,
+     "condition_label": "医療: 投稿から12時間以内で3万表示以上"
+    },
+    {
+     "id": "2129821410826875232",
+     "views": 30431,
+     "hours_since_post": 8.12,
+     "views_per_hour": 3745,
+     "condition_label": "医療: 投稿から12時間以内で3万表示以上"
+    },
+    {
+     "id": "2129786980267610266",
+     "views": 118422,
+     "hours_since_post": 10.4,
+     "views_per_hour": 11381,
+     "condition_label": "医療: 投稿から12時間以内で3万表示以上"
+    },
+    {
+     "id": "2129858248178389439",
+     "views": 20636,
+     "hours_since_post": 5.68,
+     "views_per_hour": 3630,
+     "condition_label": "医療: 投稿から6時間以内で1.5万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2129930898833547271",
+     "views": 21866,
+     "hours_since_post": 0.87,
+     "views_per_hour": 25045,
+     "condition_label": "監視アカウント: 投稿から12時間以内で1時間あたり5,000表示以上",
+     "reason": "監視アカウントの投稿で伸びが速いが、伸びている投稿の条件には届かない"
+    }
+   ],
+   "review": [
+    {
+     "id": "2129532019587858911",
+     "before_views": 41820,
+     "after_views": 101449,
+     "crossed_500k": true
+    },
+    {
+     "id": "2129411758876205068",
+     "before_views": 276003,
+     "after_views": 399192,
+     "crossed_500k": true
+    },
+    {
+     "id": "2129503613038821823",
+     "before_views": 16410,
+     "after_views": 159594,
+     "crossed_500k": true
+    },
+    {
+     "id": "2129453112239030629",
+     "before_views": 31084,
+     "after_views": 40048,
+     "crossed_500k": false
+    },
+    {
+     "id": "2129414525984378933",
+     "before_views": 912924,
+     "after_views": 2011067,
+     "crossed_500k": true
+    },
+    {
+     "id": "2129434552619978994",
+     "before_views": 125942,
+     "after_views": 304643,
+     "crossed_500k": true
+    },
+    {
+     "id": "2129550195423920205",
+     "before_views": 27410,
+     "after_views": 45223,
+     "crossed_500k": false
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "10万表示到達（前日rising全体）",
+     "total": 7,
+     "crossed": 5
     }
    ]
   }
