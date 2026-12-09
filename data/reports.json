@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:36:39+09:00",
+ "generated_at": "2026-12-09T23:28:44+09:00",
  "daily": [
   {
    "date": "2026-10-14",
@@ -7074,6 +7074,247 @@
      "condition_label": "10万表示到達（前日rising全体）",
      "total": 16,
      "crossed": 6
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "rising": [
+    {
+     "id": "2130559319548821703",
+     "views": 698598,
+     "hours_since_post": 7.4,
+     "views_per_hour": 94461,
+     "condition_label": "投稿から12時間以内で20万表示以上"
+    },
+    {
+     "id": "2130590776375619663",
+     "views": 38324,
+     "hours_since_post": 5.31,
+     "views_per_hour": 7214,
+     "condition_label": "医療: 投稿から6時間以内で1.5万表示以上"
+    },
+    {
+     "id": "2130542962446676080",
+     "views": 394404,
+     "hours_since_post": 8.48,
+     "views_per_hour": 46516,
+     "condition_label": "投稿から12時間以内で20万表示以上"
+    },
+    {
+     "id": "2130549709702037665",
+     "views": 34918,
+     "hours_since_post": 8.03,
+     "views_per_hour": 4347,
+     "condition_label": "医療: 投稿から12時間以内で3万表示以上"
+    },
+    {
+     "id": "2130499590797582500",
+     "views": 925596,
+     "hours_since_post": 11.35,
+     "views_per_hour": 81540,
+     "condition_label": "投稿から12時間以内で20万表示以上"
+    },
+    {
+     "id": "2130584736787771532",
+     "views": 106652,
+     "hours_since_post": 5.71,
+     "views_per_hour": 18670,
+     "condition_label": "投稿から6時間以内で10万表示以上"
+    },
+    {
+     "id": "2130496139028033984",
+     "views": 492818,
+     "hours_since_post": 11.58,
+     "views_per_hour": 42557,
+     "condition_label": "投稿から12時間以内で20万表示以上"
+    },
+    {
+     "id": "2130653691430818115",
+     "views": 53321,
+     "hours_since_post": 1.15,
+     "views_per_hour": 46545,
+     "condition_label": "投稿から2時間以内で5万表示以上"
+    },
+    {
+     "id": "2130621237605126304",
+     "views": 30412,
+     "hours_since_post": 3.29,
+     "views_per_hour": 9229,
+     "condition_label": "医療: 投稿から6時間以内で1.5万表示以上"
+    },
+    {
+     "id": "2130618827784241426",
+     "views": 115684,
+     "hours_since_post": 3.45,
+     "views_per_hour": 33488,
+     "condition_label": "投稿から6時間以内で10万表示以上"
+    },
+    {
+     "id": "2130594153742336443",
+     "views": 95212,
+     "hours_since_post": 5.09,
+     "views_per_hour": 18710,
+     "condition_label": "医療: 投稿から6時間以内で1.5万表示以上"
+    },
+    {
+     "id": "2130586100661891517",
+     "views": 32921,
+     "hours_since_post": 5.62,
+     "views_per_hour": 5855,
+     "condition_label": "医療: 投稿から6時間以内で1.5万表示以上"
+    },
+    {
+     "id": "2130577703980106199",
+     "views": 195875,
+     "hours_since_post": 6.18,
+     "views_per_hour": 31704,
+     "condition_label": "医療: 投稿から12時間以内で3万表示以上"
+    },
+    {
+     "id": "2130558076067713115",
+     "views": 43280,
+     "hours_since_post": 7.48,
+     "views_per_hour": 5787,
+     "condition_label": "医療: 投稿から12時間以内で3万表示以上"
+    },
+    {
+     "id": "2130511504705569173",
+     "views": 81975,
+     "hours_since_post": 10.56,
+     "views_per_hour": 7761,
+     "condition_label": "医療: 投稿から12時間以内で3万表示以上"
+    },
+    {
+     "id": "2130500934518399292",
+     "views": 144092,
+     "hours_since_post": 11.26,
+     "views_per_hour": 12794,
+     "condition_label": "医療: 投稿から12時間以内で3万表示以上"
+    },
+    {
+     "id": "2130527865645195349",
+     "views": 238933,
+     "hours_since_post": 9.48,
+     "views_per_hour": 25207,
+     "condition_label": "投稿から12時間以内で20万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2130592939911029090",
+     "views": 42220,
+     "hours_since_post": 5.17,
+     "views_per_hour": 8168,
+     "condition_label": "監視アカウント: 投稿から12時間以内で1時間あたり5,000表示以上",
+     "reason": "監視アカウントの投稿で伸びが速いが、伸びている投稿の条件には届かない"
+    },
+    {
+     "id": "2130557312721195471",
+     "views": 76403,
+     "hours_since_post": 7.53,
+     "views_per_hour": 10148,
+     "condition_label": "監視アカウント: 投稿から12時間以内で1時間あたり5,000表示以上",
+     "reason": "監視アカウントの投稿で伸びが速いが、伸びている投稿の条件には届かない"
+    }
+   ],
+   "review": [
+    {
+     "id": "2130228294750724333",
+     "before_views": 34643,
+     "after_views": 46631,
+     "crossed_500k": false
+    },
+    {
+     "id": "2130253007849967938",
+     "before_views": 36870,
+     "after_views": 155955,
+     "crossed_500k": true
+    },
+    {
+     "id": "2130144353977069700",
+     "before_views": 101530,
+     "after_views": 155172,
+     "crossed_500k": true
+    },
+    {
+     "id": "2130207013405860252",
+     "before_views": 286787,
+     "after_views": 649064,
+     "crossed_500k": true
+    },
+    {
+     "id": "2130281236916760748",
+     "before_views": 229833,
+     "after_views": 713002,
+     "crossed_500k": true
+    },
+    {
+     "id": "2130249036565450836",
+     "before_views": 32240,
+     "after_views": 47785,
+     "crossed_500k": false
+    },
+    {
+     "id": "2130240771051892895",
+     "before_views": 24772,
+     "after_views": 435379,
+     "crossed_500k": true
+    },
+    {
+     "id": "2130233421939294586",
+     "before_views": 15199,
+     "after_views": 56679,
+     "crossed_500k": false
+    },
+    {
+     "id": "2130225222695419982",
+     "before_views": 721013,
+     "after_views": 1389131,
+     "crossed_500k": true
+    },
+    {
+     "id": "2130224719970386194",
+     "before_views": 51499,
+     "after_views": 84139,
+     "crossed_500k": false
+    },
+    {
+     "id": "2130165835230593511",
+     "before_views": 60332,
+     "after_views": 66953,
+     "crossed_500k": false
+    },
+    {
+     "id": "2130290328305565878",
+     "before_views": 231150,
+     "after_views": 3863323,
+     "crossed_500k": true
+    },
+    {
+     "id": "2130264389769183472",
+     "before_views": 284872,
+     "after_views": 849253,
+     "crossed_500k": true
+    },
+    {
+     "id": "2130246625042046982",
+     "before_views": 134314,
+     "after_views": 349967,
+     "crossed_500k": true
+    },
+    {
+     "id": "2130227857750388976",
+     "before_views": 21963,
+     "after_views": 68940,
+     "crossed_500k": false
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "10万表示到達（前日rising全体）",
+     "total": 15,
+     "crossed": 9
     }
    ]
   }
