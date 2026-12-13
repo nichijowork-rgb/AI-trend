@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T23:30:34+09:00",
+ "generated_at": "2026-12-13T23:29:05+09:00",
  "daily": [
   {
    "date": "2026-10-14",
@@ -7723,6 +7723,88 @@
      "condition_label": "10万表示到達（前日rising全体）",
      "total": 5,
      "crossed": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "rising": [
+    {
+     "id": "2132087519722525074",
+     "views": 37716,
+     "hours_since_post": 2.19,
+     "views_per_hour": 17200,
+     "condition_label": "医療: 投稿から6時間以内で1.5万表示以上"
+    },
+    {
+     "id": "2131992522549543400",
+     "views": 41898,
+     "hours_since_post": 8.48,
+     "views_per_hour": 4938,
+     "condition_label": "医療: 投稿から12時間以内で3万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2131963725607588167",
+     "views": 164343,
+     "hours_since_post": 10.39,
+     "views_per_hour": 15815,
+     "condition_label": "監視アカウント: 投稿から12時間以内で1時間あたり5,000表示以上",
+     "reason": "監視アカウントの投稿で伸びが速いが、伸びている投稿の条件には届かない"
+    },
+    {
+     "id": "2132087302545682685",
+     "views": 17776,
+     "hours_since_post": 2.21,
+     "views_per_hour": 8053,
+     "condition_label": "監視アカウント: 投稿から12時間以内で1時間あたり5,000表示以上",
+     "reason": "監視アカウントの投稿で伸びが速いが、伸びている投稿の条件には届かない"
+    }
+   ],
+   "review": [
+    {
+     "id": "2131579293029597259",
+     "before_views": 267504,
+     "after_views": 490071,
+     "crossed_500k": true
+    },
+    {
+     "id": "2131630130829349100",
+     "before_views": 340297,
+     "after_views": 437520,
+     "crossed_500k": true
+    },
+    {
+     "id": "2131702603038036332",
+     "before_views": 113110,
+     "after_views": 255320,
+     "crossed_500k": true
+    },
+    {
+     "id": "2131652937458053298",
+     "before_views": 116408,
+     "after_views": 168373,
+     "crossed_500k": true
+    },
+    {
+     "id": "2131633145468596305",
+     "before_views": 107962,
+     "after_views": 165236,
+     "crossed_500k": true
+    },
+    {
+     "id": "2131597017722077345",
+     "before_views": 66082,
+     "after_views": 86388,
+     "crossed_500k": false
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "10万表示到達（前日rising全体）",
+     "total": 6,
+     "crossed": 5
     }
    ]
   }
