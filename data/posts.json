@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T23:15:45+09:00",
+ "generated_at": "2026-12-15T23:27:58+09:00",
  "min_impressions": 10000,
  "categories": [
   "医療・介護×AI",
@@ -43,6 +43,43 @@
    "media": [],
    "lang": "en",
    "text_ja": "アマゾン、Anthropic、アップル、Cloudflare、Google、マイクロソフト、OpenAI、Oracleによる、耐量子暗号への移行に関する共同声明：\n\n米国政府が組織に対し、米国立標準技術研究所（NIST）のアルゴリズムへの移行を促すガイダンスを出したことを、私たちは強く支持します。"
+  },
+  {
+   "id": "2132557293476823050",
+   "url": "https://x.com/OpenAI/status/2132557293476823050",
+   "user": "OpenAI",
+   "created_utc": "2026-12-14T19:24:14Z",
+   "created_jst": "2026-12-15T04:24:14+09:00",
+   "ts": 1797276254,
+   "metrics": {
+    "impression_count": 26939323,
+    "like_count": 106850,
+    "retweet_count": 10371,
+    "reply_count": 4582,
+    "quote_count": 12500,
+    "bookmark_count": 41239
+   },
+   "text": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere.",
+   "categories": [
+    "新モデル・発表",
+    "監視アカウント"
+   ],
+   "matched_terms": [
+    "ChatGPT"
+   ],
+   "is_watched": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2132548944655994880/img/61J4cAP6Bx3GVPUa.jpg",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132548944655994880/img/61J4cAP6Bx3GVPUa.jpg",
+     "width": 1920,
+     "height": 1080,
+     "video_url": "https://video.twimg.com/amplify_video/2132548944655994880/vid/avc1/1920x1080/WpqRcTCI1GySuUgT.mp4"
+    }
+   ],
+   "lang": "en",
+   "text_ja": "あなたが話せば、Skydive が動く。\n\nChatGPT の Skydive を紹介します。パソコンの新しい使い方です。話すか入力して望みを伝えるだけで、超高速で実行されます。\n\n本日から、EEA・英国・スイス以外の Pro ユーザーと、世界中の Business Premium ユーザー向けに、macOS の ChatGPT デスクトップアプリで順次提供します。"
   },
   {
    "id": "2131466959531442389",
@@ -183,6 +220,43 @@
    ],
    "lang": "en",
    "text_ja": "https://t.co/Xa0ucYLnMN"
+  },
+  {
+   "id": "2132534213522149429",
+   "url": "https://x.com/claudeai/status/2132534213522149429",
+   "user": "claudeai",
+   "created_utc": "2026-12-14T17:52:31Z",
+   "created_jst": "2026-12-15T02:52:31+09:00",
+   "ts": 1797270751,
+   "metrics": {
+    "impression_count": 11042280,
+    "like_count": 83881,
+    "retweet_count": 5074,
+    "reply_count": 1413,
+    "quote_count": 3619,
+    "bookmark_count": 45886
+   },
+   "text": "Make your own Home Screen widgets with Claude.\n\nDescribe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date.\n\nNow in beta on iOS and Android. https://t.co/4WcUa8cwRC",
+   "categories": [
+    "新モデル・発表",
+    "監視アカウント"
+   ],
+   "matched_terms": [
+    "Claude"
+   ],
+   "is_watched": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/media/HZhJMW5W0AAMiv2.jpg",
+     "preview_image_url": "https://pbs.twimg.com/media/HZhJMW5W0AAMiv2.jpg",
+     "width": 1920,
+     "height": 1080,
+     "video_url": "https://video.twimg.com/amplify_video/2132529510406909953/vid/avc1/1920x1080/I4th_NbDC8D9ehaF.mp4"
+    }
+   ],
+   "lang": "en",
+   "text_ja": "Claude で自分だけのホーム画面ウィジェットを作れます。\n\n次の会議のメモやピックルボールのスコアボードなど、見たいものを説明するだけで Claude が作ります。ウィジェットは接続したアプリから情報を取得し、常に最新の状態を保ちます。\n\niOS と Android でベータ提供を開始。 https://t.co/4WcUa8cwRC"
   },
   {
    "id": "2120206365759094857",
@@ -1253,6 +1327,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132548735767036077",
+   "url": "https://x.com/OpenAI/status/2132548735767036077",
+   "user": "OpenAI",
+   "created_utc": "2026-12-14T18:50:14Z",
+   "created_jst": "2026-12-15T03:50:14+09:00",
+   "ts": 1797274214,
+   "metrics": {
+    "impression_count": 4459594,
+    "like_count": 12158,
+    "retweet_count": 928,
+    "reply_count": 669,
+    "quote_count": 1049,
+    "bookmark_count": 6850
+   },
+   "text": "Use your computer at the speed of thought.\n\nhttps://t.co/qKmToHng49",
+   "categories": [
+    "AIその他",
+    "監視アカウント"
+   ],
+   "matched_terms": [],
+   "is_watched": true,
+   "media": [],
+   "lang": "en",
+   "text_ja": "思考の速さでコンピューターを使おう。\n\nhttps://t.co/qKmToHng49"
+  },
+  {
    "id": "2130738235211129256",
    "url": "https://x.com/claudeai/status/2130738235211129256",
    "user": "claudeai",
@@ -1681,6 +1781,47 @@
    "lang": "ja"
   },
   {
+   "id": "2132521556450701476",
+   "url": "https://x.com/GeminiApp/status/2132521556450701476",
+   "user": "GeminiApp",
+   "created_utc": "2026-12-14T17:02:14Z",
+   "created_jst": "2026-12-15T02:02:14+09:00",
+   "ts": 1797267734,
+   "metrics": {
+    "impression_count": 3373697,
+    "like_count": 22063,
+    "retweet_count": 2175,
+    "reply_count": 914,
+    "quote_count": 1342,
+    "bookmark_count": 5808
+   },
+   "text": "Introducing the new Gemini agent: personal, proactive &amp; powerful, now in one continuous conversation, whether you’re typing or talking.\n\nRolling out starting today, it’s a big step towards our vision of making Gemini a universal AI assistant.\n\nWhat's new &amp; what’s not changing 👇 https://t.co/cDhwPBCrYx",
+   "categories": [
+    "新モデル・発表",
+    "ツール・活用",
+    "監視アカウント"
+   ],
+   "matched_terms": [
+    "Gemini",
+    "AI agent",
+    "agent",
+    "AI"
+   ],
+   "is_watched": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2132512545579884544/img/QNITD9eUpXvZHo6S.jpg",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132512545579884544/img/QNITD9eUpXvZHo6S.jpg",
+     "width": 1080,
+     "height": 1080,
+     "video_url": "https://video.twimg.com/amplify_video/2132512545579884544/vid/avc1/1080x1080/O9AZat-M9Y40jFYn.mp4"
+    }
+   ],
+   "lang": "en",
+   "text_ja": "新しい Gemini エージェントを紹介します。パーソナルで、先回りして動き、パワフル。入力でも会話でも、ひとつの連続した会話の中で使えます。\n\n本日から順次提供します。Gemini を「万能のAIアシスタント」にするというビジョンへの大きな一歩です。\n\n新しくなる点と変わらない点はこちら 👇 https://t.co/cDhwPBCrYx"
+  },
+  {
    "id": "2131470192236515461",
    "url": "https://x.com/sama/status/2131470192236515461",
    "user": "sama",
@@ -1995,6 +2136,41 @@
    ],
    "lang": "en",
    "text_ja": "🚨 トップモデルが一か所に - Gemini 4 Argonも登場\n\nGemini 4 Argon - データ分析\nFable 5.1 - 難しいコーディング\nOpus 5.5 - 3Dゲーム\nAstra-6 - ブラウザー操作\nSol-6 - 日常のチャット\nLuna-6 - パーソナルエージェント\nDeepseek Flash - 簡単な質問\n\n最高のモデルをすべて、APIでもチャットでもエージェントモードでも。全部ChatLLMのサブスク1つで"
+  },
+  {
+   "id": "2132513502808182876",
+   "url": "https://x.com/OpenAI/status/2132513502808182876",
+   "user": "OpenAI",
+   "created_utc": "2026-12-14T16:30:13Z",
+   "created_jst": "2026-12-15T01:30:13+09:00",
+   "ts": 1797265813,
+   "metrics": {
+    "impression_count": 3045648,
+    "like_count": 11776,
+    "retweet_count": 716,
+    "reply_count": 957,
+    "quote_count": 864,
+    "bookmark_count": 1645
+   },
+   "text": "Dive in. https://t.co/Qt0NMhfowH",
+   "categories": [
+    "AIその他",
+    "監視アカウント"
+   ],
+   "matched_terms": [],
+   "is_watched": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2132512047795728384/img/OLKBixPBkaJs8gai.jpg",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132512047795728384/img/OLKBixPBkaJs8gai.jpg",
+     "width": 3840,
+     "height": 2160,
+     "video_url": "https://video.twimg.com/amplify_video/2132512047795728384/vid/avc1/3840x2160/WYUrMJbJf_wkqn98.mp4"
+    }
+   ],
+   "lang": "en",
+   "text_ja": "飛び込もう。 https://t.co/Qt0NMhfowH"
   },
   {
    "id": "2123912270648573969",
@@ -4288,6 +4464,43 @@
    "text_ja": "9日目/\n\nChatGPTとCodexのデスクトップアプリで、状態をディスクに保存する方法を最適化し、ディスク使用量を60%減らせるようにしました。小さな改善ですが、ヘビーユーザーからディスク容量が足りなくなるという声を十分にもらっていたので。"
   },
   {
+   "id": "2132580140375040288",
+   "url": "https://x.com/OpenAI/status/2132580140375040288",
+   "user": "OpenAI",
+   "created_utc": "2026-12-14T20:55:01Z",
+   "created_jst": "2026-12-15T05:55:01+09:00",
+   "ts": 1797281701,
+   "metrics": {
+    "impression_count": 1247825,
+    "like_count": 12632,
+    "retweet_count": 1318,
+    "reply_count": 377,
+    "quote_count": 635,
+    "bookmark_count": 1673
+   },
+   "text": "“If I had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had. But I’m so grateful that at 35, I now have something I lost forever.”\n\n@TheSteveWay to @DannyKurtzman of @The_Good_Bad_X when he tried Skydive in ChatGPT for the first time.",
+   "categories": [
+    "新モデル・発表",
+    "監視アカウント"
+   ],
+   "matched_terms": [
+    "ChatGPT"
+   ],
+   "is_watched": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2132578726349250560/img/7GdkTbuD_G7LlM42.jpg",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132578726349250560/img/7GdkTbuD_G7LlM42.jpg",
+     "width": 1920,
+     "height": 1080,
+     "video_url": "https://video.twimg.com/amplify_video/2132578726349250560/vid/avc1/1920x1080/sOP4rTKdcGJv7S2j.mp4"
+    }
+   ],
+   "lang": "en",
+   "text_ja": "「体が衰え始めたときにこれがあったら、あれほど精神的に苦しんだり自分を責めたりせずに済んだと思う。でも35歳の今、永遠に失ったと思っていたものを手にできて本当に感謝している」\n\n@TheSteveWay が @The_Good_Bad_X の @DannyKurtzman に、ChatGPT の Skydive を初めて試したときに語った言葉。"
+  },
+  {
    "id": "2110026827792077010",
    "url": "https://x.com/Polymarket/status/2110026827792077010",
    "user": "Polymarket",
@@ -6152,6 +6365,35 @@
    ],
    "lang": "en",
    "text_ja": "Qwen4がまもなく登場します。\n\nより深い知識。より豊かな世界理解。より強力なコーディング力とエージェント能力。\n\n複雑なコーディングや知識業務からフロントエンド構築、プロのソフトウェアワークフローまで、実世界のタスク向けに作られています。\n\nQwen4-Maxは、Alibabaの Token Plan でプレビュー提供中です。QwenWork、Qoder、Qwen APP、QwenStudioでも先行利用できます。\n\n実際の課題で試してみてください。作ったものを見せてください。👀\n\nToken Plan: https://t.co/LOB2Jdt3Sk"
+  },
+  {
+   "id": "2132612939320553826",
+   "url": "https://x.com/OpenAI/status/2132612939320553826",
+   "user": "OpenAI",
+   "created_utc": "2026-12-14T23:05:21Z",
+   "created_jst": "2026-12-15T08:05:21+09:00",
+   "ts": 1797289521,
+   "metrics": {
+    "impression_count": 880963,
+    "like_count": 4921,
+    "retweet_count": 508,
+    "reply_count": 412,
+    "quote_count": 323,
+    "bookmark_count": 2042
+   },
+   "text": "Preserving human understanding is essential to keeping people in control of technology. It’s also a goal in its own right.\n\nWe’re sharing our current thinking on the limits human understanding should place on AI capabilities. This includes the steps we’re taking to make models’ work easier to understand and evaluate, maintain human accountability, and keep research under human direction.\n\nImportant questions remain, including how to measure gaps in our understanding and when those gaps warrant slowing or pausing development. We welcome broader discussion as we work through them and will continue to share how our thinking evolves.\n\nhttps://t.co/k7du0cqdyh",
+   "categories": [
+    "研究・論文",
+    "監視アカウント"
+   ],
+   "matched_terms": [
+    "research",
+    "AI"
+   ],
+   "is_watched": true,
+   "media": [],
+   "lang": "en",
+   "text_ja": "人間の理解を保つことは、人が技術を制御し続けるうえで欠かせません。それ自体も目的です。\n\nAIの能力に対して、人間の理解がどこまで限界を設けるべきかについて、現時点の考えを共有します。モデルの働きを理解・評価しやすくする取り組み、人間の説明責任の維持、研究を人間の指揮下に置くことなどが含まれます。\n\n理解のギャップをどう測るか、そのギャップがあるとき開発をいつ減速・一時停止すべきかなど、重要な問いが残っています。今後も考えの進展を共有しつつ、幅広い議論を歓迎します。\n\nhttps://t.co/k7du0cqdyh"
   },
   {
    "id": "2131115363450417508",
@@ -11038,6 +11280,33 @@
    "lang": "ja"
   },
   {
+   "id": "2132654823287968184",
+   "url": "https://x.com/takahiroanno/status/2132654823287968184",
+   "user": "takahiroanno",
+   "created_utc": "2026-12-15T01:51:47Z",
+   "created_jst": "2026-12-15T10:51:47+09:00",
+   "ts": 1797299507,
+   "metrics": {
+    "impression_count": 407809,
+    "like_count": 4016,
+    "retweet_count": 380,
+    "reply_count": 232,
+    "quote_count": 106,
+    "bookmark_count": 92
+   },
+   "text": "昨日、消費減税・支援金法案が成立しました。チームみらいは衆院選の時から一貫して、消費税減税に反対してきました。この結果は、率直に残念に思います。\n\n12月9日の参議院の特別委員会でも申し上げましたが、この判断がよかったのかを、後から振り返って検証できるようにして、振り返ることが重要と考えています。\n\nこの法案について、AIインタビューなどを通じて多くの声を寄せていただいた皆様、ありがとうございました。",
+   "categories": [
+    "AIその他",
+    "監視アカウント"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": true,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2116999250722935198",
    "url": "https://x.com/pc_watch/status/2116999250722935198",
    "user": "pc_watch",
@@ -12958,6 +13227,35 @@
    "lang": "ja"
   },
   {
+   "id": "2132380596802580670",
+   "url": "https://x.com/SOU_BTC/status/2132380596802580670",
+   "user": "SOU_BTC",
+   "created_utc": "2026-12-14T07:42:06Z",
+   "created_jst": "2026-12-14T16:42:06+09:00",
+   "ts": 1797234126,
+   "metrics": {
+    "impression_count": 306145,
+    "like_count": 908,
+    "retweet_count": 211,
+    "reply_count": 51,
+    "quote_count": 108,
+    "bookmark_count": 139
+   },
+   "text": "【速報】🇯🇵 厚労省、65歳以上の介護保険料に金融所得を反映へ\n\n・株式の配当や譲渡益などが対象\n・介護サービスの自己負担割合の算定にも反映\n・2030〜2032年の間に開始予定",
+   "categories": [
+    "介護・福祉",
+    "制度・報酬改定"
+   ],
+   "matched_terms": [
+    "介護",
+    "厚労省",
+    "介護保険"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2115282540491882900",
    "url": "https://x.com/uhouhonurse/status/2115282540491882900",
    "user": "uhouhonurse",
@@ -13971,6 +14269,35 @@
    "lang": "ja"
   },
   {
+   "id": "2132597258554409204",
+   "url": "https://x.com/nhk_news/status/2132597258554409204",
+   "user": "nhk_news",
+   "created_utc": "2026-12-14T22:03:02Z",
+   "created_jst": "2026-12-15T07:03:02+09:00",
+   "ts": 1797285782,
+   "metrics": {
+    "impression_count": 272851,
+    "like_count": 211,
+    "retweet_count": 83,
+    "reply_count": 14,
+    "quote_count": 67,
+    "bookmark_count": 49
+   },
+   "text": "診療報酬「本体」来年度の臨時改定見送りで最終調整 厚労省\nhttps://t.co/pUjPgXMpIV #nhk_news",
+   "categories": [
+    "医療ニュース",
+    "制度・報酬改定"
+   ],
+   "matched_terms": [
+    "診療",
+    "診療報酬",
+    "厚労省"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2116856979931251069",
    "url": "https://x.com/uhouhonurse/status/2116856979931251069",
    "user": "uhouhonurse",
@@ -14203,6 +14530,34 @@
    ],
    "lang": "en",
    "text_ja": "DeepSeek V4.1 Flash が Cursor で使えるようになりました！\n\nどの推論レベルも CursorBench のコスト効率の最前線に位置しています。1タスクあたり0.60〜0.98ドルで、これより高いスコアのモデルはありません。\n\nCursor の設定 > Models でオンにしてください。 https://t.co/QNQmJpaOa0"
+  },
+  {
+   "id": "2132310595215270337",
+   "url": "https://x.com/rurihakase/status/2132310595215270337",
+   "user": "rurihakase",
+   "created_utc": "2026-12-14T03:03:56Z",
+   "created_jst": "2026-12-14T12:03:56+09:00",
+   "ts": 1797217436,
+   "metrics": {
+    "impression_count": 268201,
+    "like_count": 376,
+    "retweet_count": 39,
+    "reply_count": 1,
+    "quote_count": 13,
+    "bookmark_count": 142
+   },
+   "text": "小児科の看護師です。週末のイオンなどのショッピングモールでインフルエンザやノロウイルスをもらって、クリスマスや年末年始を看病で終わりにしたくなかったら、\n・キャラカート乗るな\n・ベビー用カート乗せるな\n・キッズスペースで遊ばせるな\n・オムツ台も子供用トイレも使うな\n・フードコート使うな\nガチで言われせてもらうけど、",
+   "categories": [
+    "医療ニュース"
+   ],
+   "matched_terms": [
+    "看護師",
+    "看護",
+    "インフルエンザ"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
   },
   {
    "id": "2122366286659289502",
@@ -15457,6 +15812,37 @@
    "lang": "ja"
   },
   {
+   "id": "2132592826097807736",
+   "url": "https://x.com/AIatMeta/status/2132592826097807736",
+   "user": "AIatMeta",
+   "created_utc": "2026-12-14T21:45:26Z",
+   "created_jst": "2026-12-15T06:45:26+09:00",
+   "ts": 1797284726,
+   "metrics": {
+    "impression_count": 235845,
+    "like_count": 918,
+    "retweet_count": 103,
+    "reply_count": 76,
+    "quote_count": 59,
+    "bookmark_count": 722
+   },
+   "text": "AI's increasing ability to reason about code offers new ways to strengthen the world's software. One of the most promising is proof: the ability of AI agents to establish that a formalized safety property holds for every input to a piece of code. This helps close the door on attacks that depend on finding specific harmful inputs.\n\nOur latest research shares Leanified Hoare Logic, a minimal embedding of the foundational theory of code proof in the Lean proof assistant. We describe three methods for applying it (Cert, Flight, and Breeze) and how we’ve used them on real code, from open-source CVE patches to internal projects at Meta.\n\nAlong with our research, we’re releasing several artifacts to help more practitioners secure the software we all depend on:\n→ an open source repo for Leanified Hoare Logic\n→ an open source repo for the ProofCert verifier for C\n→ code-proof, an agentic skill with ProofCert plus Flight and Breeze proof modes, and the muta-assist semantics-testing tool\n\nRead more on our research blog: https://t.co/ONXTGnTy2H",
+   "categories": [
+    "ツール・活用",
+    "研究・論文",
+    "監視アカウント"
+   ],
+   "matched_terms": [
+    "agents",
+    "research",
+    "AI"
+   ],
+   "is_watched": true,
+   "media": [],
+   "lang": "en",
+   "text_ja": "AIのコード推論能力が高まり、世界のソフトウェアを強化する新しい道が開けています。有望な方法の一つが「証明」です。AIエージェントが、コードへのあらゆる入力に対して形式化された安全性の性質が成り立つことを確立できれば、特定の有害な入力を探し当てる攻撃を封じられます。\n\n私たちの最新の研究では、コード証明の基礎理論を Lean 証明支援系に最小限の形で埋め込んだ「Leanified Hoare Logic」を紹介します。あわせて、その適用方法として Cert・Flight・Breeze の3つを説明し、オープンソースの CVE パッチから Meta の社内プロジェクトまで、実際のコードでどう使ってきたかを示します。\n\n研究と合わせて、私たちが依存するソフトウェアの安全を守りたい実務者を支援するため、次の成果物を公開します:\n→ Leanified Hoare Logic のオープンソースリポジトリ\n→ C言語向け検証器 ProofCert のオープンソースリポジトリ\n→ code-proof：ProofCert と Flight・Breeze の証明モードを備えたエージェント向けスキル、および意味論テストツール muta-assist\n\n詳しくは研究ブログで: https://t.co/ONXTGnTy2H"
+  },
+  {
    "id": "2125071222681796782",
    "url": "https://x.com/uhouhonurse/status/2125071222681796782",
    "user": "uhouhonurse",
@@ -15969,6 +16355,42 @@
      "height": 1080,
      "video_url": "https://video.twimg.com/amplify_video/2118714194422005760/vid/avc1/1920x1080/RI1PkOjDtw8wPawI.mp4",
      "view_count": 240661
+    }
+   ],
+   "lang": "ja"
+  },
+  {
+   "id": "2132781189308227706",
+   "url": "https://x.com/SOU_BTC/status/2132781189308227706",
+   "user": "SOU_BTC",
+   "created_utc": "2026-12-15T10:13:55Z",
+   "created_jst": "2026-12-15T19:13:55+09:00",
+   "ts": 1797329635,
+   "metrics": {
+    "impression_count": 224141,
+    "like_count": 896,
+    "retweet_count": 207,
+    "reply_count": 25,
+    "quote_count": 247,
+    "bookmark_count": 376
+   },
+   "text": "🚨 Google、2027年から外部AIとの連携を制限へ。Geminiが競争上有利になる可能性\n\nChatGPTやClaudeのユーザーにも影響する可能性があります。\n\n■ 何が変わるのか\n\n・2027年2月から外部AIによるGmail、Googleカレンダー、Googleドライブなどへのアクセス方法を制限\n・標準の無料枠はサービスごとに1日5,000リクエスト\n・この無料枠は同じプロジェクトの全ユーザーで共有\n・2027年4月から大規模利用向けの課金を開始\n\n■ ChatGPTやClaudeへの影響\n\n例えば、以下のような使い方でAI提供企業のコストが増加する可能性があります。\n\n・過去のメールを調べて自分らしい返信を作成\n・取引先との過去のやり取りを踏まえて資料を作成\n・カレンダーを確認して日程を自動調整\n・過去のメールから自分の好みや仕事の習慣を把握\n\nその結果、利用回数の制限や、一部機能の有料化につながる可能性もあります。\n\n■ なぜGeminiが有利になるのか\n\nGeminiはGoogle自身が提供するAIで、GmailやGoogleドキュメントなどに直接組み込まれています。\n\n外部AI向けの新たな接続制限や課金によって、競合他社のコストが増えれば、Geminiは価格や機能面で相対的に有利になる可能性があります。\n\n今後のAI競争では、AIモデル自体の性能に加え、ユーザーが何年も蓄積してきたメールや予定、文書にどれだけアクセスできるかも重要になりそうです。",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZkpLvYaYAAyV14.jpg",
+     "width": 588,
+     "height": 330
     }
    ],
    "lang": "ja"
@@ -16617,6 +17039,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132548412965110043",
+   "url": "https://x.com/SOU_BTC/status/2132548412965110043",
+   "user": "SOU_BTC",
+   "created_utc": "2026-12-14T18:48:57Z",
+   "created_jst": "2026-12-15T03:48:57+09:00",
+   "ts": 1797274137,
+   "metrics": {
+    "impression_count": 211644,
+    "like_count": 884,
+    "retweet_count": 76,
+    "reply_count": 2,
+    "quote_count": 7,
+    "bookmark_count": 116
+   },
+   "text": "【速報】OpenAI、日本時間12月15日（火）午前4時からライブ配信  アルトマンCEOは「魔法のような発表」を示唆\n\n・配信当日に急遽告知",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "OpenAI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2118289445979853089",
    "url": "https://x.com/yuana_nurse/status/2118289445979853089",
    "user": "yuana_nurse",
@@ -17106,34 +17554,6 @@
      "type": "video"
     }
    ],
-   "lang": "ja"
-  },
-  {
-   "id": "2132310595215270337",
-   "url": "https://x.com/rurihakase/status/2132310595215270337",
-   "user": "rurihakase",
-   "created_utc": "2026-12-14T03:03:56Z",
-   "created_jst": "2026-12-14T12:03:56+09:00",
-   "ts": 1797217436,
-   "metrics": {
-    "impression_count": 200485,
-    "like_count": 239,
-    "retweet_count": 26,
-    "reply_count": 1,
-    "quote_count": 11,
-    "bookmark_count": 83
-   },
-   "text": "小児科の看護師です。週末のイオンなどのショッピングモールでインフルエンザやノロウイルスをもらって、クリスマスや年末年始を看病で終わりにしたくなかったら、\n・キャラカート乗るな\n・ベビー用カート乗せるな\n・キッズスペースで遊ばせるな\n・オムツ台も子供用トイレも使うな\n・フードコート使うな\nガチで言われせてもらうけど、",
-   "categories": [
-    "医療ニュース"
-   ],
-   "matched_terms": [
-    "看護師",
-    "看護",
-    "インフルエンザ"
-   ],
-   "is_watched": false,
-   "media": [],
    "lang": "ja"
   },
   {
@@ -19342,6 +19762,42 @@
    "text_ja": "AIが健康科学の研究をどう加速できるかを探っています。\n\nAIは数学などの形式科学で大きな飛躍を遂げましたが、健康データサイエンスは不完全な実世界データと、コホート、変数、因果の仮定についての重大な選択に左右されます。\n\nAIが健康研究者をどう支援できるかを探るため、Muse Spark 1.3とMuse Wonderを使い、匿名化された500万件の過去の電子カルテと公開データにアクセスできる、人間主導の研究基盤を作りました。医療の専門家のグループがこのシステムでオリジナルの研究を行い、仮説の生成、コードの実行、論文の執筆を加速させながら、科学的な判断の権限はすべて自分たちで持ち続けました。\n\n本日、この取り組みで作られた10本の研究論文を公開します。循環器、腫瘍、感染症、救急医療などの分野にわたります。\n\n詳しくは研究ブログで：https://t.co/26l6Du6vIk"
   },
   {
+   "id": "2132627904240755132",
+   "url": "https://x.com/usutaku_channel/status/2132627904240755132",
+   "user": "usutaku_channel",
+   "created_utc": "2026-12-15T00:04:49Z",
+   "created_jst": "2026-12-15T09:04:49+09:00",
+   "ts": 1797293089,
+   "metrics": {
+    "impression_count": 163338,
+    "like_count": 1091,
+    "retweet_count": 110,
+    "reply_count": 22,
+    "quote_count": 68,
+    "bookmark_count": 596
+   },
+   "text": "Skydive実際に手元で試した。ひたすら速い。\n相当大きいアップデートなので、とりあえず編集無しの動画見て欲しい\n\nAI画面操作の体験がこれまでと違うものになった。今までは「結局自分でやった方が速いよね」だったけどAIの方がもう速い↓ https://t.co/tUI757nbdp https://t.co/Qzbb5ztO47",
+   "categories": [
+    "AIその他",
+    "監視アカウント"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2132627852680110081/img/KjhfCKqXfjIoT9p_.jpg",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132627852680110081/img/KjhfCKqXfjIoT9p_.jpg",
+     "width": 1320,
+     "height": 870,
+     "video_url": "https://video.twimg.com/amplify_video/2132627852680110081/vid/avc1/1320x870/aBaIWPT3NU-ddsRn.mp4"
+    }
+   ],
+   "lang": "ja"
+  },
+  {
    "id": "2115708953187557628",
    "url": "https://x.com/Sankei_news/status/2115708953187557628",
    "user": "Sankei_news",
@@ -21112,6 +21568,39 @@
    "text_ja": "Gemini 4 Neonでみんなが作っているものを見ていると、胸が高鳴ります。\n\nまずは文字どおりネオンの世界から。@HarshithLucky3 さんは @Antigravity で高い思考レベルのNeonを使い、この輝く3D地球を作りました。\n\nほかにも目を引いたNeonの作品はこちら🧵 https://t.co/xQO2vbKtjr"
   },
   {
+   "id": "2132671711263044083",
+   "url": "https://x.com/Joint_kaigo/status/2132671711263044083",
+   "user": "Joint_kaigo",
+   "created_utc": "2026-12-15T02:58:53Z",
+   "created_jst": "2026-12-15T11:58:53+09:00",
+   "ts": 1797303533,
+   "metrics": {
+    "impression_count": 138920,
+    "like_count": 263,
+    "retweet_count": 99,
+    "reply_count": 61,
+    "quote_count": 139,
+    "bookmark_count": 57
+   },
+   "text": "介護・福祉職員の退職金、支給水準引き下げで3案　制度の持続性確保へテコ入れ　厚労省が将来推計\nhttps://t.co/bdro0laJDz\n#介護 #ケアマネ #介護施設 #障害福祉",
+   "categories": [
+    "介護・福祉",
+    "制度・報酬改定",
+    "監視アカウント"
+   ],
+   "matched_terms": [
+    "介護",
+    "介護施設",
+    "ケアマネ",
+    "障害福祉",
+    "福祉",
+    "厚労省"
+   ],
+   "is_watched": true,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2125629066006950339",
    "url": "https://x.com/GeminiApp/status/2125629066006950339",
    "user": "GeminiApp",
@@ -21260,6 +21749,32 @@
    "media": [],
    "lang": "en",
    "text_ja": "AIが飛行機のチケットを買うなら、代わりに新車を買ってきてはいけません。\n\nRed Hatの @kernelcdub が、AIエージェントに明確な制限が必要な理由を解説します。\n\n明日のNVIDIA AIポッドキャストで。 https://t.co/6vZEKD0vI3"
+  },
+  {
+   "id": "2132613935111250315",
+   "url": "https://x.com/nikkei/status/2132613935111250315",
+   "user": "nikkei",
+   "created_utc": "2026-12-14T23:09:18Z",
+   "created_jst": "2026-12-15T08:09:18+09:00",
+   "ts": 1797289758,
+   "metrics": {
+    "impression_count": 134652,
+    "like_count": 431,
+    "retweet_count": 128,
+    "reply_count": 22,
+    "quote_count": 89,
+    "bookmark_count": 92
+   },
+   "text": "NEC、無人部署「AI社員」17体→1000体へ　増殖見据え人の統制も強化\nhttps://t.co/Lrghhq56QF",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
   },
   {
    "id": "2115571860746248259",
@@ -22231,35 +22746,6 @@
    ],
    "matched_terms": [
     "AI"
-   ],
-   "is_watched": false,
-   "media": [],
-   "lang": "ja"
-  },
-  {
-   "id": "2132380596802580670",
-   "url": "https://x.com/SOU_BTC/status/2132380596802580670",
-   "user": "SOU_BTC",
-   "created_utc": "2026-12-14T07:42:06Z",
-   "created_jst": "2026-12-14T16:42:06+09:00",
-   "ts": 1797234126,
-   "metrics": {
-    "impression_count": 129755,
-    "like_count": 532,
-    "retweet_count": 104,
-    "reply_count": 26,
-    "quote_count": 60,
-    "bookmark_count": 60
-   },
-   "text": "【速報】🇯🇵 厚労省、65歳以上の介護保険料に金融所得を反映へ\n\n・株式の配当や譲渡益などが対象\n・介護サービスの自己負担割合の算定にも反映\n・2030〜2032年の間に開始予定",
-   "categories": [
-    "介護・福祉",
-    "制度・報酬改定"
-   ],
-   "matched_terms": [
-    "介護",
-    "厚労省",
-    "介護保険"
    ],
    "is_watched": false,
    "media": [],
@@ -24889,6 +25375,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132659169002139948",
+   "url": "https://x.com/nhk_news/status/2132659169002139948",
+   "user": "nhk_news",
+   "created_utc": "2026-12-15T02:09:03Z",
+   "created_jst": "2026-12-15T11:09:03+09:00",
+   "ts": 1797300543,
+   "metrics": {
+    "impression_count": 111065,
+    "like_count": 360,
+    "retweet_count": 381,
+    "reply_count": 274,
+    "quote_count": 281,
+    "bookmark_count": 82
+   },
+   "text": "外国人材 病院などの給食業務で受け入れ再開へ 運用方針決定\nhttps://t.co/DsJ3vteYc1 #nhk_news",
+   "categories": [
+    "医療ニュース"
+   ],
+   "matched_terms": [
+    "病院"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2119899482422911052",
    "url": "https://x.com/claudeai/status/2119899482422911052",
    "user": "claudeai",
@@ -27100,6 +27612,33 @@
    "lang": "ja"
   },
   {
+   "id": "2132674772123472308",
+   "url": "https://x.com/nhk_news/status/2132674772123472308",
+   "user": "nhk_news",
+   "created_utc": "2026-12-15T03:11:03Z",
+   "created_jst": "2026-12-15T12:11:03+09:00",
+   "ts": 1797304263,
+   "metrics": {
+    "impression_count": 98526,
+    "like_count": 851,
+    "retweet_count": 403,
+    "reply_count": 45,
+    "quote_count": 55,
+    "bookmark_count": 43
+   },
+   "text": "マンジャロ問題 対馬に大量発送の医療機関にヒアリングへ\nhttps://t.co/wQz2HVEukT #nhk_news",
+   "categories": [
+    "医療ニュース"
+   ],
+   "matched_terms": [
+    "医療",
+    "医療機関"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2110034754800439640",
    "url": "https://x.com/shields_pikes/status/2110034754800439640",
    "user": "shields_pikes",
@@ -27517,6 +28056,32 @@
     "AI"
    ],
    "is_watched": true,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132484756625625451",
+   "url": "https://x.com/YahooNewsTopics/status/2132484756625625451",
+   "user": "YahooNewsTopics",
+   "created_utc": "2026-12-14T14:36:00Z",
+   "created_jst": "2026-12-14T23:36:00+09:00",
+   "ts": 1797258960,
+   "metrics": {
+    "impression_count": 95850,
+    "like_count": 113,
+    "retweet_count": 54,
+    "reply_count": 21,
+    "quote_count": 8,
+    "bookmark_count": 38
+   },
+   "text": "【韓国の無料国産AIサービス 詳細】\nhttps://t.co/lToy2t7oAe",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
    "media": [],
    "lang": "ja"
   },
@@ -28538,6 +29103,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132375836431196580",
+   "url": "https://x.com/nikkei_keizai/status/2132375836431196580",
+   "user": "nikkei_keizai",
+   "created_utc": "2026-12-14T07:23:11Z",
+   "created_jst": "2026-12-14T16:23:11+09:00",
+   "ts": 1797232991,
+   "metrics": {
+    "impression_count": 91824,
+    "like_count": 181,
+    "retweet_count": 73,
+    "reply_count": 41,
+    "quote_count": 69,
+    "bookmark_count": 79
+   },
+   "text": "【生活保護】#生活保護 の基準額、消費減税分は伸び抑制へ　厚労省調整\nhttps://t.co/A0uWVR5C65",
+   "categories": [
+    "制度・報酬改定"
+   ],
+   "matched_terms": [
+    "厚労省"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2128278264145694771",
    "url": "https://x.com/nikkei/status/2128278264145694771",
    "user": "nikkei",
@@ -28729,6 +29320,32 @@
     "医師",
     "医療",
     "診療"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132488531364979035",
+   "url": "https://x.com/YahooNewsTopics/status/2132488531364979035",
+   "user": "YahooNewsTopics",
+   "created_utc": "2026-12-14T14:51:00Z",
+   "created_jst": "2026-12-14T23:51:00+09:00",
+   "ts": 1797259860,
+   "metrics": {
+    "impression_count": 90416,
+    "like_count": 49,
+    "retweet_count": 22,
+    "reply_count": 9,
+    "quote_count": 0,
+    "bookmark_count": 3
+   },
+   "text": "【G20開幕 貿易やAI巡る宣言注目】\nhttps://t.co/VE6A6y8qlM",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
    ],
    "is_watched": false,
    "media": [],
@@ -29510,6 +30127,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132346650781962482",
+   "url": "https://x.com/EARL_med_tw/status/2132346650781962482",
+   "user": "EARL_med_tw",
+   "created_utc": "2026-12-14T05:27:13Z",
+   "created_jst": "2026-12-14T14:27:13+09:00",
+   "ts": 1797226033,
+   "metrics": {
+    "impression_count": 87110,
+    "like_count": 1220,
+    "retweet_count": 231,
+    "reply_count": 3,
+    "quote_count": 10,
+    "bookmark_count": 52
+   },
+   "text": "感染制御的には医療従事者のスクラブは耐性菌含む病原体を運ぶ媒体になっていて、他の労働者の作業着とはその点で一線を画す。英国NHSも制服のままでの買い物などを望ましくない行為として挙げている。「とんでもないクレーム」とは言い切れない。 https://t.co/Zw9LHpWRcm",
+   "categories": [
+    "医療ニュース"
+   ],
+   "matched_terms": [
+    "医療"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2120886509784244334",
    "url": "https://x.com/ImAI_Eruel/status/2120886509784244334",
    "user": "ImAI_Eruel",
@@ -29670,6 +30313,41 @@
    ],
    "is_watched": false,
    "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132547664424386658",
+   "url": "https://x.com/SOU_BTC/status/2132547664424386658",
+   "user": "SOU_BTC",
+   "created_utc": "2026-12-14T18:45:58Z",
+   "created_jst": "2026-12-15T03:45:58+09:00",
+   "ts": 1797273958,
+   "metrics": {
+    "impression_count": 86572,
+    "like_count": 337,
+    "retweet_count": 27,
+    "reply_count": 0,
+    "quote_count": 11,
+    "bookmark_count": 275
+   },
+   "text": "【速報】Claude、スマホのホーム画面用にオリジナルのウィジェットを作成可能に\n\n・次の会議のメモやピックルボールの得点表などが作れる\n・作りたいものを言葉で伝えるだけ\n・iOSとAndroidでベータ版を提供開始 https://t.co/Qk2eZhx9U0",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "Claude"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/media/HZhJMW5W0AAMiv2.jpg",
+     "preview_image_url": "https://pbs.twimg.com/media/HZhJMW5W0AAMiv2.jpg",
+     "width": 1920,
+     "height": 1080,
+     "video_url": "https://video.twimg.com/amplify_video/2132529510406909953/vid/avc1/1920x1080/I4th_NbDC8D9ehaF.mp4"
+    }
+   ],
    "lang": "ja"
   },
   {
@@ -29964,6 +30642,43 @@
    ],
    "is_watched": false,
    "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132624794382377015",
+   "url": "https://x.com/masahirochaen/status/2132624794382377015",
+   "user": "masahirochaen",
+   "created_utc": "2026-12-14T23:52:27Z",
+   "created_jst": "2026-12-15T08:52:27+09:00",
+   "ts": 1797292347,
+   "metrics": {
+    "impression_count": 84695,
+    "like_count": 686,
+    "retweet_count": 82,
+    "reply_count": 21,
+    "quote_count": 25,
+    "bookmark_count": 511
+   },
+   "text": "【速報】OpenAIがChatGPTの新機能「Skydive」を公開。話しかけるだけで、AIがMacのほぼすべてを代わりに操作可能に。\n\n実際に使ってみたけど、この速度はやばすぎる、、\n今のプロダクトとは思えない。一世代上を感じるレベル、、、\n（音声で返してくれないので、一方通行感はある。） https://t.co/wGXS5NOZGJ",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "OpenAI",
+    "ChatGPT",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2132624742029103104/img/OVgmjG9SKB9Cvsqu.jpg",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132624742029103104/img/OVgmjG9SKB9Cvsqu.jpg",
+     "width": 1920,
+     "height": 1080,
+     "video_url": "https://video.twimg.com/amplify_video/2132624742029103104/vid/avc1/1920x1080/im6omi7REoosMu82.mp4?tag=16"
+    }
+   ],
    "lang": "ja"
   },
   {
@@ -30273,6 +30988,39 @@
    "lang": "ja"
   },
   {
+   "id": "2132649354372538597",
+   "url": "https://x.com/googlejapan/status/2132649354372538597",
+   "user": "googlejapan",
+   "created_utc": "2026-12-15T01:30:03Z",
+   "created_jst": "2026-12-15T10:30:03+09:00",
+   "ts": 1797298203,
+   "metrics": {
+    "impression_count": 82628,
+    "like_count": 3711,
+    "retweet_count": 587,
+    "reply_count": 12,
+    "quote_count": 16,
+    "bookmark_count": 256
+   },
+   "text": "ミセスの曲でつくる「思い出プレイリスト」編がスタート🍏🎧\n自分の世界に没頭した中学時代から、高校で「最高のバンド仲間」に出会うまで…🎸\n\n大森さんの記憶を、Google 検索の AI モードがプレイリストに。\n動画はリプライ欄から↓\n\n#ミセスGoogle検索 \n#MrsGREENAPPLE #大森元貴 https://t.co/xyBZ5t4D0H",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZiqdhzWUAACuvu.jpg",
+     "width": 7680,
+     "height": 4320
+    }
+   ],
+   "lang": "ja"
+  },
+  {
    "id": "2128599543667171553",
    "url": "https://x.com/nikkei/status/2128599543667171553",
    "user": "nikkei",
@@ -30400,6 +31148,34 @@
    ],
    "matched_terms": [
     "研修医"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132663697990692957",
+   "url": "https://x.com/googlejapan/status/2132663697990692957",
+   "user": "googlejapan",
+   "created_utc": "2026-12-15T02:27:03Z",
+   "created_jst": "2026-12-15T11:27:03+09:00",
+   "ts": 1797301623,
+   "metrics": {
+    "impression_count": 81720,
+    "like_count": 683,
+    "retweet_count": 147,
+    "reply_count": 17,
+    "quote_count": 61,
+    "bookmark_count": 155
+   },
+   "text": "入力でも会話でも、1つの流れで先回りしてサポートする新しい「Gemini agent」が登場🚀\n\n日本では、本日から Gemini Live での Gemini agent が順次展開スタート！話しながらそのまま作業を任せられるシームレスな体験を、ぜひチェックしてみてください👇 https://t.co/GB0tv16efw",
+   "categories": [
+    "新モデル・発表",
+    "ツール・活用"
+   ],
+   "matched_terms": [
+    "Gemini",
+    "agent"
    ],
    "is_watched": false,
    "media": [],
@@ -31579,6 +32355,33 @@
    "lang": "ja"
   },
   {
+   "id": "2132309610493251837",
+   "url": "https://x.com/Carekoto17/status/2132309610493251837",
+   "user": "Carekoto17",
+   "created_utc": "2026-12-14T03:00:02Z",
+   "created_jst": "2026-12-14T12:00:02+09:00",
+   "ts": 1797217202,
+   "metrics": {
+    "impression_count": 78152,
+    "like_count": 983,
+    "retweet_count": 187,
+    "reply_count": 23,
+    "quote_count": 12,
+    "bookmark_count": 154
+   },
+   "text": "介護職からお願いです。\n\n老後資金2000万の心配より先に、歯医者に行ってください。\n\n歯を失って入れ歯も合わなくなると、飯がぜんぶドロドロのペースト状になります。 焼肉もラーメンも、見た目ただの茶色いムースです。\n\nあと歯磨きサボってると、口の中の菌が肺に入って普通に肺炎で〇にます。 今すぐ歯医者予約してください。",
+   "categories": [
+    "介護・福祉"
+   ],
+   "matched_terms": [
+    "介護",
+    "介護職"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2117846803026448537",
    "url": "https://x.com/livedoornews/status/2117846803026448537",
    "user": "livedoornews",
@@ -31660,6 +32463,35 @@
    "matched_terms": [
     "AI",
     "生成AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132496244106998065",
+   "url": "https://x.com/studio_yebisu/status/2132496244106998065",
+   "user": "studio_yebisu",
+   "created_utc": "2026-12-14T15:21:39Z",
+   "created_jst": "2026-12-15T00:21:39+09:00",
+   "ts": 1797261699,
+   "metrics": {
+    "impression_count": 77786,
+    "like_count": 682,
+    "retweet_count": 53,
+    "reply_count": 8,
+    "quote_count": 10,
+    "bookmark_count": 521
+   },
+   "text": "あ、ドパガキ向け解説\n・モデルの設計図は2ヶ月前と完全に同じ、鍛え方だけで中身が別次元に進化\n・GPT 6.2 Sol や Claude Opus 5.5 に匹敵。一部ベンチでは、抜いてる\n・3D性能とかも触った感じ、Opus5.5を下手したら超えるかも※私個人の感想\n・APIは100万トークン読んで $0.003〜$0.006（キャッシュ時・ほぼタダ）\n・マウスを奪わず「裏でPCを自動操作」する機能が解禁\n・商用自由なMITライセンスでモデルの重みも無料公開\n・NVIDIA＋中国国産チップ（Huawei）の共同学習で規制の壁を突破\n・これだけ暴れておいて「最小の廉価版（Flash）」",
+   "categories": [
+    "新モデル・発表",
+    "ビジネス・業界"
+   ],
+   "matched_terms": [
+    "Claude",
+    "Claude Opus",
+    "Nvidia"
    ],
    "is_watched": false,
    "media": [],
@@ -32783,6 +33615,37 @@
     "監視アカウント"
    ],
    "matched_terms": [],
+   "is_watched": true,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132369744762441782",
+   "url": "https://x.com/Joint_kaigo/status/2132369744762441782",
+   "user": "Joint_kaigo",
+   "created_utc": "2026-12-14T06:58:59Z",
+   "created_jst": "2026-12-14T15:58:59+09:00",
+   "ts": 1797231539,
+   "metrics": {
+    "impression_count": 74314,
+    "like_count": 153,
+    "retweet_count": 30,
+    "reply_count": 18,
+    "quote_count": 52,
+    "bookmark_count": 26
+   },
+   "text": "要介護認定の調査員、資格要件を緩和へ　ケアマネ以外にも拡大　厚労省方針\nhttps://t.co/lP8Vhb8iqI\n#介護 #ケアマネ #居宅介護支援 #介護施設",
+   "categories": [
+    "介護・福祉",
+    "制度・報酬改定",
+    "監視アカウント"
+   ],
+   "matched_terms": [
+    "介護",
+    "介護施設",
+    "ケアマネ",
+    "厚労省"
+   ],
    "is_watched": true,
    "media": [],
    "lang": "ja"
@@ -34331,6 +35194,34 @@
    "lang": "ja"
   },
   {
+   "id": "2132710618259939406",
+   "url": "https://x.com/nikkei/status/2132710618259939406",
+   "user": "nikkei",
+   "created_utc": "2026-12-15T05:33:29Z",
+   "created_jst": "2026-12-15T14:33:29+09:00",
+   "ts": 1797312809,
+   "metrics": {
+    "impression_count": 69853,
+    "like_count": 138,
+    "retweet_count": 32,
+    "reply_count": 5,
+    "quote_count": 12,
+    "bookmark_count": 46
+   },
+   "text": "Googleが無料の自律型AIエージェント、米テック6社で縄張り争い\nhttps://t.co/ZiTEEiVvZ7",
+   "categories": [
+    "ツール・活用"
+   ],
+   "matched_terms": [
+    "AIエージェント",
+    "エージェント",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2115222444629999734",
    "url": "https://x.com/hayakawagomi/status/2115222444629999734",
    "user": "hayakawagomi",
@@ -35586,6 +36477,72 @@
    ],
    "is_watched": false,
    "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132716445780050159",
+   "url": "https://x.com/tsurutacl/status/2132716445780050159",
+   "user": "tsurutacl",
+   "created_utc": "2026-12-15T05:56:39Z",
+   "created_jst": "2026-12-15T14:56:39+09:00",
+   "ts": 1797314199,
+   "metrics": {
+    "impression_count": 66455,
+    "like_count": 424,
+    "retweet_count": 121,
+    "reply_count": 7,
+    "quote_count": 30,
+    "bookmark_count": 121
+   },
+   "text": "既に全国の病院の半分は赤字なのでキャッシュ勝負ですね。\n\nただ今後の診療報酬改定に関しては上がる見込みはまずないので銀行も手を引きますからハードランディングしそう。\n\n個人的には何とか頑張って経営してたのに\n\n2028年の診療報酬改定ズドーン\n+\n病院統廃合二次医療圏決定問題\n\nで精神をボロボロに折られてハードランディングが一番やばいと思っている。\n\nウルトラCとして固定費削減としての人員配置の見直しの議論ですけど\n\n具体的には介護業界では\nグループホームが今後1人夜勤になりそうですが、こんな感じで規制緩和が進みそうなので\n\n病院の看護師採用数緩和も議論されていてAIとか使って\n\n7:1看護→〇：1看護とか\n\n固定の人件費を減らす方向にいきそうです。\n\n経営的にはありがたいんでしょうけど、、\n\n現場の看護師からすると忙しくなるのでたまったもんじゃないですよね。\n\nでも運用上は国が認めればそれで回ります。\n\nそして\nこれのヤバいところは\n\n看護師\n「こんなにキツいなら辞めます。」\n↓\n国 \n「こいつら面倒臭いな。数少なくても回る様にしますからどうぞ。病院つぶしたり、採用枠減ったらそもそも困るのは君達だけど大丈夫？転職できないよ」\n\nみたいなヤクザを平気でやってきてるところ。\n\n病院潰したいとは言うと大炎上するから\n看護師や医師が辞める様に仕向けて内部崩壊を起こして統廃合させるスタイル。\n\nしかも\n看護師の逃げ先であった\n\n訪問看護もかなり睨まれてて、財務省からもしっかり指摘\n\n今後は訪問看護も収益絞ったり、株式会社は利益追求するから株式会社を禁止して医師が理事長の医療法人での訪問看護にしたらどうか。\n\nみたいな議論もでてる。\n\n多分、訪問診療も殺しにくるから最悪診療報酬半分になる位は覚悟しとかないといけない。\n\n大阪の看護師が離職しまくった病院みたいに倒産してないけど死んでる病院は結構出てきてるので\n下手したら病院はガチで半分位は再起不能になるかもしれない。\n\n医療従事者は常識ないから知らん人おるけど、、、\n\n借入借金の返済は経費になりませんので世の中には「黒字倒産」という単語が存在しますのでお気をつけ下さい。\n\nあと開業規制も始まったので、\n医師の逃げ先であった開業が塞がれ\n\n病院も上司が抜けられないので\n若手は出世ポストがなくなります。\n\n昨今、銀行も金利上昇があって開業資金借りる時も自己資金ないとまず貸してくれません。\n\n更に事業計画で患者数見込みとかも実績ベースがないと周辺医療機関のデータをそもそも銀行が持ってるので信用して貰えないです。\n\nこの数年で開業難易度も飛躍的に上昇しています。\n\nそして国の推計では2029年に医師余りがスタート。  \n\nどうすんの、これ。",
+   "categories": [
+    "医療・介護×AI",
+    "AIその他",
+    "訪問看護",
+    "医療ニュース",
+    "介護・福祉",
+    "制度・報酬改定"
+   ],
+   "matched_terms": [
+    "AI",
+    "訪問看護",
+    "訪問診療",
+    "病院",
+    "医師",
+    "看護師",
+    "看護",
+    "医療",
+    "倒産",
+    "医療機関",
+    "患者",
+    "診療",
+    "介護",
+    "グループホーム",
+    "診療報酬",
+    "診療報酬改定",
+    "報酬改定"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZjuSv2bcAAJkKo.jpg",
+     "width": 1080,
+     "height": 747
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZjuTE7bYAAvpJc.jpg",
+     "width": 1080,
+     "height": 764
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZjuTXRaYAATlE7.jpg",
+     "width": 1080,
+     "height": 1018
+    }
+   ],
    "lang": "ja"
   },
   {
@@ -36873,6 +37830,32 @@
    "matched_terms": [
     "AI",
     "生成AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132626263584223674",
+   "url": "https://x.com/studio_yebisu/status/2132626263584223674",
+   "user": "studio_yebisu",
+   "created_utc": "2026-12-14T23:58:18Z",
+   "created_jst": "2026-12-15T08:58:18+09:00",
+   "ts": 1797292698,
+   "metrics": {
+    "impression_count": 64202,
+    "like_count": 468,
+    "retweet_count": 38,
+    "reply_count": 10,
+    "quote_count": 14,
+    "bookmark_count": 262
+   },
+   "text": "OpenAIが今日発表した『 SkyDive 』\n革命の香りがする…！\n従来のComputerUseとは異なり、ひたすら音声でパソコンを操作させられるというめっちゃSFなブツ\n\n現在Macのみ対応で、そもそもMac/Linuxは複数のComputerUseを動かせる反面、WindowsではできないからこれもしかしてWindows来ない感じですか？ https://t.co/tkvQhPx4pE",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "OpenAI"
    ],
    "is_watched": false,
    "media": [],
@@ -38709,6 +39692,34 @@
     "AIその他"
    ],
    "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132775170146480345",
+   "url": "https://x.com/livedoornews/status/2132775170146480345",
+   "user": "livedoornews",
+   "created_utc": "2026-12-15T09:50:00Z",
+   "created_jst": "2026-12-15T18:50:00+09:00",
+   "ts": 1797328200,
+   "metrics": {
+    "impression_count": 59848,
+    "like_count": 215,
+    "retweet_count": 76,
+    "reply_count": 19,
+    "quote_count": 23,
+    "bookmark_count": 28
+   },
+   "text": "【発表】NECが立ち上げた「AIだけの部署」人間も管理へ\nhttps://t.co/PPTZJ6lrzr\n\nNECは14日、「AIエージェント」だけで構成するAI部署に、人間も関わって管理する仕組みを12月から開始したと発表した。稼働状況や仕事の品質を別のAIが監視し、重要な判断は人が担う。",
+   "categories": [
+    "ツール・活用"
+   ],
+   "matched_terms": [
+    "AIエージェント",
+    "エージェント",
     "AI"
    ],
    "is_watched": false,
@@ -41052,6 +42063,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132435931491926491",
+   "url": "https://x.com/nikkei/status/2132435931491926491",
+   "user": "nikkei",
+   "created_utc": "2026-12-14T11:21:59Z",
+   "created_jst": "2026-12-14T20:21:59+09:00",
+   "ts": 1797247319,
+   "metrics": {
+    "impression_count": 55485,
+    "like_count": 63,
+    "retweet_count": 16,
+    "reply_count": 17,
+    "quote_count": 12,
+    "bookmark_count": 8
+   },
+   "text": "生活保護の基準額、消費減税分は伸び抑制へ　厚労省調整\nhttps://t.co/nesDkn27pV",
+   "categories": [
+    "制度・報酬改定"
+   ],
+   "matched_terms": [
+    "厚労省"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2113730496727322725",
    "url": "https://x.com/nikkei/status/2113730496727322725",
    "user": "nikkei",
@@ -41069,6 +42106,32 @@
    "text": "｢ネオクラウド｣･SBエナジー上場黄信号、AI信用不安で資金確保厳しく\nhttps://t.co/4XPXMdOZLo",
    "categories": [
     "ビジネス・業界"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132712612949332181",
+   "url": "https://x.com/nikkei/status/2132712612949332181",
+   "user": "nikkei",
+   "created_utc": "2026-12-15T05:41:25Z",
+   "created_jst": "2026-12-15T14:41:25+09:00",
+   "ts": 1797313285,
+   "metrics": {
+    "impression_count": 55398,
+    "like_count": 166,
+    "retweet_count": 38,
+    "reply_count": 8,
+    "quote_count": 13,
+    "bookmark_count": 18
+   },
+   "text": "AIでサーバー需要倍増　30年にデジタルインフラ市場2兆ドルに\nhttps://t.co/wz5N1j8vCy",
+   "categories": [
+    "AIその他"
    ],
    "matched_terms": [
     "AI"
@@ -43422,6 +44485,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132643844164665597",
+   "url": "https://x.com/studio_yebisu/status/2132643844164665597",
+   "user": "studio_yebisu",
+   "created_utc": "2026-12-15T01:08:09Z",
+   "created_jst": "2026-12-15T10:08:09+09:00",
+   "ts": 1797296889,
+   "metrics": {
+    "impression_count": 52195,
+    "like_count": 590,
+    "retweet_count": 81,
+    "reply_count": 10,
+    "quote_count": 7,
+    "bookmark_count": 344
+   },
+   "text": "今Xで「JEPAを完全に解決した。オープンソースで公開する」というたった3行のポストが660万インプ超えの大バズりをしてて、海外のAI界隈が意味わからんお祭り騒ぎになってる。\nなんでかっていうと、もし彼の発言が本当だった場合、AIにまた新たな革新的ブレイクスルーが起きる可能性があるから https://t.co/HkBjh7BpCL",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2132257112822522112",
    "url": "https://x.com/nikkei/status/2132257112822522112",
    "user": "nikkei",
@@ -43882,6 +44971,35 @@
    "media": [],
    "lang": "en",
    "text_ja": "@lightseekorg のTokenSpeedの見事な結果、おめでとうございます！🚀 Qwen3.8-Flash-NextがNvidiaのGPU上でユーザーあたり毎秒685出力トークンに達したのはうれしい。コミュニティがQwenの推論性能をさらに引き出すのが楽しみです！ https://t.co/yudaS4VgBW"
+  },
+  {
+   "id": "2132666775548686809",
+   "url": "https://x.com/Sankei_news/status/2132666775548686809",
+   "user": "Sankei_news",
+   "created_utc": "2026-12-15T02:39:16Z",
+   "created_jst": "2026-12-15T11:39:16+09:00",
+   "ts": 1797302356,
+   "metrics": {
+    "impression_count": 51550,
+    "like_count": 833,
+    "retweet_count": 370,
+    "reply_count": 98,
+    "quote_count": 86,
+    "bookmark_count": 44
+   },
+   "text": "厚労省が「マンジャロ」処方実態調査へ　医療機関に実態聴取\nhttps://t.co/sZDxIFbksZ\n\n厚労省によると、韓国政府が先月、海外で処方されたマンジャロなどの国内持ち込みを容認した。",
+   "categories": [
+    "医療ニュース",
+    "制度・報酬改定"
+   ],
+   "matched_terms": [
+    "医療",
+    "医療機関",
+    "厚労省"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
   },
   {
    "id": "2127878410529915100",
@@ -45142,6 +46260,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132833554946306527",
+   "url": "https://x.com/YahooNewsTopics/status/2132833554946306527",
+   "user": "YahooNewsTopics",
+   "created_utc": "2026-12-15T13:42:00Z",
+   "created_jst": "2026-12-15T22:42:00+09:00",
+   "ts": 1797342120,
+   "metrics": {
+    "impression_count": 49533,
+    "like_count": 157,
+    "retweet_count": 31,
+    "reply_count": 10,
+    "quote_count": 20,
+    "bookmark_count": 28
+   },
+   "text": "【ChatGPTにPC操作代行の新機能】\nhttps://t.co/iESASyCQws",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "ChatGPT"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2125899062729990394",
    "url": "https://x.com/takahiroanno/status/2125899062729990394",
    "user": "takahiroanno",
@@ -45434,6 +46578,32 @@
     "Grok"
    ],
    "is_watched": true,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132592824298168472",
+   "url": "https://x.com/nikkei/status/2132592824298168472",
+   "user": "nikkei",
+   "created_utc": "2026-12-14T21:45:25Z",
+   "created_jst": "2026-12-15T06:45:25+09:00",
+   "ts": 1797284725,
+   "metrics": {
+    "impression_count": 49104,
+    "like_count": 173,
+    "retweet_count": 21,
+    "reply_count": 18,
+    "quote_count": 20,
+    "bookmark_count": 12
+   },
+   "text": "キオクシア株、巨額自社株買いでも消えぬ悲観　サイクルの終わり警戒\nhttps://t.co/x4CEWYTSFP\n\nAI需要の拡大を追い風にしてきた半導体関連株ですが、投資家の間では好況サイクルの終わりを警戒する動きが広がっています。利益成長がどこまで続くかが焦点です。",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
    "media": [],
    "lang": "ja"
   },
@@ -45875,6 +47045,45 @@
    ],
    "is_watched": false,
    "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132589173584601582",
+   "url": "https://x.com/SOU_BTC/status/2132589173584601582",
+   "user": "SOU_BTC",
+   "created_utc": "2026-12-14T21:30:55Z",
+   "created_jst": "2026-12-15T06:30:55+09:00",
+   "ts": 1797283855,
+   "metrics": {
+    "impression_count": 48737,
+    "like_count": 416,
+    "retweet_count": 52,
+    "reply_count": 3,
+    "quote_count": 25,
+    "bookmark_count": 89
+   },
+   "text": "【速報】Google、Geminiに無料の個人向けAIエージェントを導入\n\n・店舗に電話して見積もりを比較し、予約も代行\n・商品の価格を追跡し、ユーザーの承認後にGoogle Payで購入（米国限定）\n・米国、カナダ、豪州、韓国の4カ国で順次提供開始 https://t.co/GZJelcoFGZ",
+   "categories": [
+    "新モデル・発表",
+    "ツール・活用"
+   ],
+   "matched_terms": [
+    "Gemini",
+    "AIエージェント",
+    "エージェント",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2132521918427521024/img/epMdiKZ3IeVGCrBT.jpg",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132521918427521024/img/epMdiKZ3IeVGCrBT.jpg",
+     "width": 1920,
+     "height": 1080,
+     "video_url": "https://video.twimg.com/amplify_video/2132521918427521024/vid/avc1/1920x1080/uaOiuAfL2tV66Cty.mp4"
+    }
+   ],
    "lang": "ja"
   },
   {
@@ -46851,6 +48060,32 @@
    ],
    "matched_terms": [
     "医療"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132379574017425607",
+   "url": "https://x.com/nhk_news/status/2132379574017425607",
+   "user": "nhk_news",
+   "created_utc": "2026-12-14T07:38:02Z",
+   "created_jst": "2026-12-14T16:38:02+09:00",
+   "ts": 1797233882,
+   "metrics": {
+    "impression_count": 47733,
+    "like_count": 60,
+    "retweet_count": 32,
+    "reply_count": 6,
+    "quote_count": 10,
+    "bookmark_count": 10
+   },
+   "text": "介護2割負担拡大の場合は配慮措置 増加額月7000円上限の方針\nhttps://t.co/1oTzSebduI #nhk_news",
+   "categories": [
+    "介護・福祉"
+   ],
+   "matched_terms": [
+    "介護"
    ],
    "is_watched": false,
    "media": [],
@@ -48745,6 +49980,32 @@
     "AIエージェント",
     "エージェント",
     "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132629997076861264",
+   "url": "https://x.com/nikkei/status/2132629997076861264",
+   "user": "nikkei",
+   "created_utc": "2026-12-15T00:13:08Z",
+   "created_jst": "2026-12-15T09:13:08+09:00",
+   "ts": 1797293588,
+   "metrics": {
+    "impression_count": 46100,
+    "like_count": 126,
+    "retweet_count": 30,
+    "reply_count": 9,
+    "quote_count": 14,
+    "bookmark_count": 31
+   },
+   "text": "ChatGPT「声の指示」でパソコン高速操作　まずMacで有料限定\nhttps://t.co/IXUHMviO1D",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "ChatGPT"
    ],
    "is_watched": false,
    "media": [],
@@ -51711,32 +52972,6 @@
    "lang": "ja"
   },
   {
-   "id": "2132375836431196580",
-   "url": "https://x.com/nikkei_keizai/status/2132375836431196580",
-   "user": "nikkei_keizai",
-   "created_utc": "2026-12-14T07:23:11Z",
-   "created_jst": "2026-12-14T16:23:11+09:00",
-   "ts": 1797232991,
-   "metrics": {
-    "impression_count": 43595,
-    "like_count": 117,
-    "retweet_count": 46,
-    "reply_count": 19,
-    "quote_count": 43,
-    "bookmark_count": 35
-   },
-   "text": "【生活保護】#生活保護 の基準額、消費減税分は伸び抑制へ　厚労省調整\nhttps://t.co/A0uWVR5C65",
-   "categories": [
-    "制度・報酬改定"
-   ],
-   "matched_terms": [
-    "厚労省"
-   ],
-   "is_watched": false,
-   "media": [],
-   "lang": "ja"
-  },
-  {
    "id": "2122610430912676217",
    "url": "https://x.com/nikkei/status/2122610430912676217",
    "user": "nikkei",
@@ -51789,6 +53024,42 @@
    ],
    "is_watched": false,
    "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132567918772936951",
+   "url": "https://x.com/SOU_BTC/status/2132567918772936951",
+   "user": "SOU_BTC",
+   "created_utc": "2026-12-14T20:06:27Z",
+   "created_jst": "2026-12-15T05:06:27+09:00",
+   "ts": 1797278787,
+   "metrics": {
+    "impression_count": 43516,
+    "like_count": 323,
+    "retweet_count": 38,
+    "reply_count": 1,
+    "quote_count": 9,
+    "bookmark_count": 67
+   },
+   "text": "【速報】OpenAI、声で指示するとChatGPTがMacを操作する新機能「Skydive」を提供開始\n\n・画面の変化に合わせてリアルタイムで操作 https://t.co/x3pJP2kO2P",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "OpenAI",
+    "ChatGPT"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2132548944655994880/img/61J4cAP6Bx3GVPUa.jpg",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132548944655994880/img/61J4cAP6Bx3GVPUa.jpg",
+     "width": 1920,
+     "height": 1080,
+     "video_url": "https://video.twimg.com/amplify_video/2132548944655994880/vid/avc1/1920x1080/WpqRcTCI1GySuUgT.mp4"
+    }
+   ],
    "lang": "ja"
   },
   {
@@ -54024,6 +55295,31 @@
    "lang": "ja"
   },
   {
+   "id": "2132633555947925838",
+   "url": "https://x.com/hayakawagomi/status/2132633555947925838",
+   "user": "hayakawagomi",
+   "created_utc": "2026-12-15T00:27:16Z",
+   "created_jst": "2026-12-15T09:27:16+09:00",
+   "ts": 1797294436,
+   "metrics": {
+    "impression_count": 41492,
+    "like_count": 232,
+    "retweet_count": 9,
+    "reply_count": 0,
+    "quote_count": 1,
+    "bookmark_count": 78
+   },
+   "text": "私より早くて死ぬ https://t.co/61HsAoVld9",
+   "categories": [
+    "AIその他",
+    "監視アカウント"
+   ],
+   "matched_terms": [],
+   "is_watched": true,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2130056111977881699",
    "url": "https://x.com/nikkei/status/2130056111977881699",
    "user": "nikkei",
@@ -54374,6 +55670,33 @@
    "lang": "ja"
   },
   {
+   "id": "2132629761595994173",
+   "url": "https://x.com/nikkei/status/2132629761595994173",
+   "user": "nikkei",
+   "created_utc": "2026-12-15T00:12:12Z",
+   "created_jst": "2026-12-15T09:12:12+09:00",
+   "ts": 1797293532,
+   "metrics": {
+    "impression_count": 41235,
+    "like_count": 107,
+    "retweet_count": 59,
+    "reply_count": 30,
+    "quote_count": 18,
+    "bookmark_count": 18
+   },
+   "text": "外国人労働者受け入れ区分、介護施設給食は「外食→製造業」に\nhttps://t.co/dNTqTzEeCW",
+   "categories": [
+    "介護・福祉"
+   ],
+   "matched_terms": [
+    "介護",
+    "介護施設"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2121928820915630232",
    "url": "https://x.com/nikkei/status/2121928820915630232",
    "user": "nikkei",
@@ -54718,6 +56041,32 @@
     "bookmark_count": 80
    },
    "text": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告　開発企業に3つの要請\nhttps://t.co/QxrzF4mFkv",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132503725155508530",
+   "url": "https://x.com/nikkei/status/2132503725155508530",
+   "user": "nikkei",
+   "created_utc": "2026-12-14T15:51:22Z",
+   "created_jst": "2026-12-15T00:51:22+09:00",
+   "ts": 1797263482,
+   "metrics": {
+    "impression_count": 40786,
+    "like_count": 20,
+    "retweet_count": 7,
+    "reply_count": 2,
+    "quote_count": 2,
+    "bookmark_count": 1
+   },
+   "text": "G20サミット開幕、トランプ氏が主催　エネルギーやAIを議論\nhttps://t.co/TgPGpMSTlt",
    "categories": [
     "AIその他"
    ],
@@ -55530,32 +56879,6 @@
    ],
    "matched_terms": [
     "AI"
-   ],
-   "is_watched": false,
-   "media": [],
-   "lang": "ja"
-  },
-  {
-   "id": "2132346650781962482",
-   "url": "https://x.com/EARL_med_tw/status/2132346650781962482",
-   "user": "EARL_med_tw",
-   "created_utc": "2026-12-14T05:27:13Z",
-   "created_jst": "2026-12-14T14:27:13+09:00",
-   "ts": 1797226033,
-   "metrics": {
-    "impression_count": 40219,
-    "like_count": 781,
-    "retweet_count": 146,
-    "reply_count": 2,
-    "quote_count": 5,
-    "bookmark_count": 30
-   },
-   "text": "感染制御的には医療従事者のスクラブは耐性菌含む病原体を運ぶ媒体になっていて、他の労働者の作業着とはその点で一線を画す。英国NHSも制服のままでの買い物などを望ましくない行為として挙げている。「とんでもないクレーム」とは言い切れない。 https://t.co/Zw9LHpWRcm",
-   "categories": [
-    "医療ニュース"
-   ],
-   "matched_terms": [
-    "医療"
    ],
    "is_watched": false,
    "media": [],
@@ -59727,6 +61050,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132366226227908731",
+   "url": "https://x.com/YahooNewsTopics/status/2132366226227908731",
+   "user": "YahooNewsTopics",
+   "created_utc": "2026-12-14T06:45:00Z",
+   "created_jst": "2026-12-14T15:45:00+09:00",
+   "ts": 1797230700,
+   "metrics": {
+    "impression_count": 37518,
+    "like_count": 35,
+    "retweet_count": 18,
+    "reply_count": 3,
+    "quote_count": 2,
+    "bookmark_count": 7
+   },
+   "text": "【出産費用の負担軽減 医師側の懸念】\nhttps://t.co/wDHGpYzzHZ",
+   "categories": [
+    "医療ニュース"
+   ],
+   "matched_terms": [
+    "医師"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2119904230752305263",
    "url": "https://x.com/nikkei/status/2119904230752305263",
    "user": "nikkei",
@@ -61208,37 +62557,6 @@
    "lang": "ja"
   },
   {
-   "id": "2132369744762441782",
-   "url": "https://x.com/Joint_kaigo/status/2132369744762441782",
-   "user": "Joint_kaigo",
-   "created_utc": "2026-12-14T06:58:59Z",
-   "created_jst": "2026-12-14T15:58:59+09:00",
-   "ts": 1797231539,
-   "metrics": {
-    "impression_count": 36654,
-    "like_count": 109,
-    "retweet_count": 16,
-    "reply_count": 11,
-    "quote_count": 33,
-    "bookmark_count": 17
-   },
-   "text": "要介護認定の調査員、資格要件を緩和へ　ケアマネ以外にも拡大　厚労省方針\nhttps://t.co/lP8Vhb8iqI\n#介護 #ケアマネ #居宅介護支援 #介護施設",
-   "categories": [
-    "介護・福祉",
-    "制度・報酬改定",
-    "監視アカウント"
-   ],
-   "matched_terms": [
-    "介護",
-    "介護施設",
-    "ケアマネ",
-    "厚労省"
-   ],
-   "is_watched": true,
-   "media": [],
-   "lang": "ja"
-  },
-  {
    "id": "2112151865060188244",
    "url": "https://x.com/nikkei/status/2112151865060188244",
    "user": "nikkei",
@@ -61274,6 +62592,32 @@
      "view_count": 4449
     }
    ],
+   "lang": "ja"
+  },
+  {
+   "id": "2132755394938159510",
+   "url": "https://x.com/nikkei/status/2132755394938159510",
+   "user": "nikkei",
+   "created_utc": "2026-12-15T08:31:25Z",
+   "created_jst": "2026-12-15T17:31:25+09:00",
+   "ts": 1797323485,
+   "metrics": {
+    "impression_count": 36637,
+    "like_count": 83,
+    "retweet_count": 19,
+    "reply_count": 5,
+    "quote_count": 7,
+    "bookmark_count": 15
+   },
+   "text": "NEC、無人部署「AI社員」1000体へ　増殖見据え人の統制も強化\nhttps://t.co/F9oKi1DJIv\n\n業務の増加に伴って17体から237体まで増加。さらに増える見通しですが、業務の質に課題も見えてきました。人が監督するほか、自己学習する機能を向上させて対応します。",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
    "lang": "ja"
   },
   {
@@ -62857,6 +64201,48 @@
    "lang": "ja"
   },
   {
+   "id": "2132586933801173027",
+   "url": "https://x.com/micron_girl/status/2132586933801173027",
+   "user": "micron_girl",
+   "created_utc": "2026-12-14T21:22:01Z",
+   "created_jst": "2026-12-15T06:22:01+09:00",
+   "ts": 1797283321,
+   "metrics": {
+    "impression_count": 35599,
+    "like_count": 206,
+    "retweet_count": 27,
+    "reply_count": 52,
+    "quote_count": 2,
+    "bookmark_count": 3
+   },
+   "text": "米国半導体、まさかの寄り天…\n\n昨夜は序盤に上昇するも、後半にかけて失速。AI関連株を中心に売りが広がった。\n\n背景として意識されたのは、\n\n・NVIDIAが先週の開示でAI投資の資金調達リスクに言及\n・NVIDIAが支援するNscaleのデータセンター建設一時停止（12月9日発表） https://t.co/7uoCqW8aP9",
+   "categories": [
+    "ビジネス・業界"
+   ],
+   "matched_terms": [
+    "資金調達",
+    "Nvidia",
+    "データセンター",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZh4gx_bcAE8DWd.jpg",
+     "width": 947,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZh4gx_bcAALIpZ.jpg",
+     "width": 947,
+     "height": 2048
+    }
+   ],
+   "lang": "ja"
+  },
+  {
    "id": "2118337800731070568",
    "url": "https://x.com/nhk_news/status/2118337800731070568",
    "user": "nhk_news",
@@ -62984,32 +64370,6 @@
    ],
    "matched_terms": [
     "AI"
-   ],
-   "is_watched": false,
-   "media": [],
-   "lang": "ja"
-  },
-  {
-   "id": "2132435931491926491",
-   "url": "https://x.com/nikkei/status/2132435931491926491",
-   "user": "nikkei",
-   "created_utc": "2026-12-14T11:21:59Z",
-   "created_jst": "2026-12-14T20:21:59+09:00",
-   "ts": 1797247319,
-   "metrics": {
-    "impression_count": 35515,
-    "like_count": 33,
-    "retweet_count": 10,
-    "reply_count": 10,
-    "quote_count": 5,
-    "bookmark_count": 5
-   },
-   "text": "生活保護の基準額、消費減税分は伸び抑制へ　厚労省調整\nhttps://t.co/nesDkn27pV",
-   "categories": [
-    "制度・報酬改定"
-   ],
-   "matched_terms": [
-    "厚労省"
    ],
    "is_watched": false,
    "media": [],
@@ -63585,6 +64945,34 @@
    "lang": "ja"
   },
   {
+   "id": "2132764112426090683",
+   "url": "https://x.com/studio_yebisu/status/2132764112426090683",
+   "user": "studio_yebisu",
+   "created_utc": "2026-12-15T09:06:03Z",
+   "created_jst": "2026-12-15T18:06:03+09:00",
+   "ts": 1797325563,
+   "metrics": {
+    "impression_count": 35191,
+    "like_count": 240,
+    "retweet_count": 45,
+    "reply_count": 12,
+    "quote_count": 19,
+    "bookmark_count": 206
+   },
+   "text": "Xアルゴリズム変更点速報\n1．パクツイ＆画像使い回し、完全死亡\n2．引用が通常リプ超え、「興味なし」はミュートより重い最凶デバフへ\n3．新たなるエロポス監視システム作動\n\n12月9日〜15日にかけて X の公開コード（xai-org/x-algorithm）にまたデカい更新（最新コミットだけで99ファイル・5,844行追加）が入ったから続報まとめるわ。\n\n結論から言うと、今回のアプデは\n「パクツイ・重複メディアのMD5除外が本番ON」\n「引用の強化（5→7）＆『興味なし』のミュート超え厳罰化（-55.72→-61.8）」\n「謎の単独トップ重み『post_video（0→25）』＆行動履歴の参照2倍化」\nの3点がデカい変更点かな。特に引用が通常リプを抜いたのは8月公開以来初。\n\n■ 現在の公開デフォルト重み（12/15時点）\n【プラス評価】\n・post_video（動画反応/動画投稿予測）：+25 ←New!!（0→25・単独トップ）\n・リンクコピー共有：+20\n・相互フォローのリプ追加加算：+15\n・引用：+7 ←UP!!（5→7・通常リプ超え）\n・リプライ / DM共有：+5\n・フォロー：+4\n・その他共有：+2.118\n・リポスト：+1\n・いいね：+0.708\n・クリック後滞在：+0.385\n・ポストクリック：+0.274\n・外部リンクを開く：+0.2\n・滞在確率 / 画像拡大 / 引用元クリック：+0.05\n・未踏投稿枠（post_unexplored）：+0.015\n・プロフ滞在秒：+0.01（P(profile_click)×期待滞在秒数）\n・TL連続滞在：+0.0075\n・動画継続視聴：+0.005（P(video_open)×期待継続秒数）\n・プロフを開くだけ / 動画を開くだけ / ブックマーク：0\n\n【マイナス評価】\n・滞在せずスキップ：-0.02\n・ブロック：-31.2\n・ミュート：-58.8\n・興味なし：-61.8 ←DOWN!!（-55.72→-61.8・ついにミュート超え）\n・通報：-234\n\n■ 12月9日〜15日で本番デフォルトが変わったこと\n・重複画像・動画のMD5除外がついに本番ON（12/10有効）\n前回「まだOFFだけど待機してる地雷」って書いた content_dedup（ContentDedupEnabled / ContentDedupUseMd5）が、12/10の同期でデフォルトONになった。\n\n同じ元ポストだけじゃなく、再アップロードされた同一画像・動画もMD5ハッシュ一致で弾かれて、For You には一番スコアが高い1件しか残らない仕様。ミームやバズ画像の擦り合い、自分の同じ画像の短期間使い回しも相打ちになる。\n\nさよなら、パクリまとめ垢…\n\n・引用が通常リプを抜いた（5→7、12/15有効）\n8月の公開以来ずっと 5.0 だった QuoteWeight が今回初めて 7.0 へ引き上げ。\n通常リプ（5）やDM共有（5）を上回り、相互フォロー間のリプ（20）・リンクコピー（20）に次ぐ主力ポジションに昇格した。\n\n引用リプライされるとポジティブ\n\n・「興味なし」がさらに重くなり、ついにミュート超え（-55.72→-61.8、12/15有効）\n8月の -43.2 から通算5回目の強化で、ついにミュート（-58.8）を追い抜いて通報（-234）に次ぐ単独2位の激重デバフに。\n\n普段のジャンルから浮いた煽りや釣りで「興味なし」を予測されるダメージがさらにデカくなってる。\n\n私も驚きすぎに注意…しませーんｗｗｗ\nほんまに驚いた時しか驚かんようにしましょう。\n\n・ランキング時の行動履歴参照が2倍に（1,024→2,048件、12/15有効）\nおすすめを採点するときにモデルが読むユーザーの過去行動ログ上限（MaxSeqLengthScoring）が 1,024 → 2,048 へ倍増した（※候補抽出側の MaxSeqLengthRetrieval は 1,024 のまま）。\n\nより昔に反応した好みや苦手ジャンルまで引っ張られるようになる設計っすね。\n\n今までは、直近の興味関心だけだったけど\nその参照する範囲が2倍になるということ\n\n・【訂正＆続報】前回の「一般層へのエロ隔離」は12/9に一度ロールバック\n前回「12/8にONになった」と紹介した非NSFW層向けのソフトNSFW遮断（EnableNonNsfwConsumerSoftNsfwFilter）、翌12/9のコミットで一度 false に戻されてたわけですが。\nまた別のフラグ立ってました\n\nただし油断は禁物で、12/15には「いいね64以上の動画の1%」を対象に、半透明合成（alpha_blend）や動きで隠す（motion_reveal）偽装アダルト動画を OpenCV＋Gemma で炙り出す新AI審査が投入されてる。\n\nギリギリエロくないように加工したやつもエロ判定されるかもしれないってこと。\n\nさらに直近5投稿中3件に NSFW_HIGH_PRECISION が付くとアカウント全体に7日間ラベルが付くルール（大手免除なし）も稼働中。\n\nこれ、気をつけてな。ほんまに\n\n■ 今回いちばん謎で気になる新指標\n「post_video（0→25）」\n\n10月からずっと 0.0 で放置されてた PostVideoWeight が、今回いきなり 25.0 に跳ね上がった。リンクコピー共有（20）すら抜く単独トップ係数。\n\n公開コードには ServerTweetPostVideo としか書かれておらず公式説明はなし。ただ10/30のコミットまでは「ReactWithVideoWeight（動画でリアクション）」という名前だったことが履歴から確認できる。\n\nつまり「この投稿を見た人が動画付きで反応・投稿する確率」を予測するスコアと読めるんだけど、動画で返す行動自体がめちゃくちゃレアなはずなので、普通のテキストや画像ポストへの実影響はまだ小さいと見るのが妥当かな。\n\nでもGPT-6.3-Astraとかが出てから動画を作るの自体のハードルはかなり下がったから、確かにこの後増えるかもしれない。\n\nXが動画リアクション連鎖をめちゃくちゃ推したい意図は透けて見えるっぴねぇ～\n\n■ まだ本番OFF（実験中）だけど待機してる次の地雷＆新機能\n12/15時点で既定値は false / 0.0 だけど、コードにはこれも入ってる。\n・For You 投稿下の「おすすめ理由スコアカード」（heads_card.rs）←New!!：今回の更新で新設。投稿の真下に「どの予測スコアが効いておすすめに出たか」をカード表示する仕組み（EnablePostHeadsCard / EnableExactPostHeads はまだ false）。これがONになったらアルゴリズム解析が一気に面白くなる。\n・煽り・過激バズの0.3倍降格（negativity_demotion）：引き続き false。\n・上位200件を再採点する第2モデル（Critic）：引き続き false / 重み 0.0。\n・非NSFW層への SOFT_NSFW 遮断：12/9にロールバックされたがコードは残存（調整後に再ONの可能性大）。\n\n■ ここだけは勘違いしたらアカン注意点\n・「興味なし（-61.8）1発でいいね87個分が吹き飛ぶ」みたいな書き方が回ってるけど、各重みは獲得数ではなく「閲覧者1人ごとの予測確率」に掛かる係数（コード内の公式コメントでも明確に否定済み）。\n\n・海外のまとめで「外部リンク先ページの滞在時間にも加点」って書かれてるのも見かけるけど、ランキング計算式（xai-value-model/scoring.rs）に外部リンク先滞在の重みはない。実際にあるのは「ポスト詳細をクリックした後の滞在（+0.385）」と「外部リンクを開く確率（+0.2）」なので混同注意。\n\n・ブックマークは特徴量としては拾われているけど、ランキングの直接重みは引き続き 0。\n\n■ 結局、発信側はどう動くべきか\nまずパクリ画像やミームの使い回し、自分の同じ画像の連投は終了。\n\nMD5一致で容赦なく1件に絞られるようになったので、オリジナル画像・動画や自前の図解・検証データの優位性が一段上がった。\n\n次に「リプで一言もらう」より「引用で語らせる」設計。\n\n引用（+7）が通常リプ（+5）を抜いたので、比較表・検証結果・言い切り＋議論の余白を置いて、読者が自分の見解や補足を乗せて引用したくなるポストが強いっすね。\n\nそして「興味なし（-61.8）」の厳罰化×行動履歴2,048件化で、普段のテーマから浮いたノイズ投稿で嫌われるダメージはさらに増してる。\n\n前回押さえたプロフ滞在（固定ポスト＆直近投稿の質）と合わせて、軸の通った一次情報とオリジナル素材を積む正攻法が一番強い環境になってきてます。\n\n※参照したGitHubの最新コミットや該当ファイル一覧はリプ欄に置いておきます。",
+   "categories": [
+    "ツール・活用"
+   ],
+   "matched_terms": [
+    "GPT-6",
+    "AI",
+    "加算"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2129471533148258576",
    "url": "https://x.com/SOU_BTC/status/2129471533148258576",
    "user": "SOU_BTC",
@@ -63605,32 +64993,6 @@
    ],
    "matched_terms": [
     "AI"
-   ],
-   "is_watched": false,
-   "media": [],
-   "lang": "ja"
-  },
-  {
-   "id": "2132379574017425607",
-   "url": "https://x.com/nhk_news/status/2132379574017425607",
-   "user": "nhk_news",
-   "created_utc": "2026-12-14T07:38:02Z",
-   "created_jst": "2026-12-14T16:38:02+09:00",
-   "ts": 1797233882,
-   "metrics": {
-    "impression_count": 35158,
-    "like_count": 43,
-    "retweet_count": 26,
-    "reply_count": 3,
-    "quote_count": 4,
-    "bookmark_count": 3
-   },
-   "text": "介護2割負担拡大の場合は配慮措置 増加額月7000円上限の方針\nhttps://t.co/1oTzSebduI #nhk_news",
-   "categories": [
-    "介護・福祉"
-   ],
-   "matched_terms": [
-    "介護"
    ],
    "is_watched": false,
    "media": [],
@@ -65045,6 +66407,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132603577608831381",
+   "url": "https://x.com/nikkei/status/2132603577608831381",
+   "user": "nikkei",
+   "created_utc": "2026-12-14T22:28:09Z",
+   "created_jst": "2026-12-15T07:28:09+09:00",
+   "ts": 1797287289,
+   "metrics": {
+    "impression_count": 34313,
+    "like_count": 22,
+    "retweet_count": 4,
+    "reply_count": 1,
+    "quote_count": 0,
+    "bookmark_count": 3
+   },
+   "text": "AI懸念、週明けも続くか　モーサテNY市場リポートでポイント整理\nhttps://t.co/xOTgT6wmbi",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2123321643900830121",
    "url": "https://x.com/nhk_news/status/2123321643900830121",
    "user": "nhk_news",
@@ -65262,6 +66650,33 @@
    "matched_terms": [
     "DeepSeek",
     "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132604088227659789",
+   "url": "https://x.com/itmedia_news/status/2132604088227659789",
+   "user": "itmedia_news",
+   "created_utc": "2026-12-14T22:30:11Z",
+   "created_jst": "2026-12-15T07:30:11+09:00",
+   "ts": 1797287411,
+   "metrics": {
+    "impression_count": 34152,
+    "like_count": 197,
+    "retweet_count": 64,
+    "reply_count": 2,
+    "quote_count": 22,
+    "bookmark_count": 42
+   },
+   "text": "OpenAI、ChatGPTの「Chat」と「Work」を統合　タブ切り替え不要に、利用枠も変更\nhttps://t.co/aAn2r0STI8",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "OpenAI",
+    "ChatGPT"
    ],
    "is_watched": false,
    "media": [],
@@ -65664,6 +67079,33 @@
    "lang": "ja"
   },
   {
+   "id": "2132790627205107924",
+   "url": "https://x.com/nikkei/status/2132790627205107924",
+   "user": "nikkei",
+   "created_utc": "2026-12-15T10:51:25Z",
+   "created_jst": "2026-12-15T19:51:25+09:00",
+   "ts": 1797331885,
+   "metrics": {
+    "impression_count": 33943,
+    "like_count": 64,
+    "retweet_count": 32,
+    "reply_count": 8,
+    "quote_count": 24,
+    "bookmark_count": 7
+   },
+   "text": "28年以降に高齢医療費を順次上げ　70歳到達後も3割負担維持、工程案\nhttps://t.co/hvpZIJBc3F",
+   "categories": [
+    "医療ニュース"
+   ],
+   "matched_terms": [
+    "医療",
+    "医療費"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2123010976672796835",
    "url": "https://x.com/nikkei/status/2123010976672796835",
    "user": "nikkei",
@@ -65683,6 +67125,33 @@
     "AIその他"
    ],
    "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132505975944798534",
+   "url": "https://x.com/BloombergJapan/status/2132505975944798534",
+   "user": "BloombergJapan",
+   "created_utc": "2026-12-14T16:00:19Z",
+   "created_jst": "2026-12-15T01:00:19+09:00",
+   "ts": 1797264019,
+   "metrics": {
+    "impression_count": 33933,
+    "like_count": 106,
+    "retweet_count": 19,
+    "reply_count": 3,
+    "quote_count": 1,
+    "bookmark_count": 7
+   },
+   "text": "データセンター建設制限の波、米国のAI戦略に矛盾－中国利するだけか https://t.co/HaxdNjHDmM",
+   "categories": [
+    "ビジネス・業界"
+   ],
+   "matched_terms": [
+    "データセンター",
     "AI"
    ],
    "is_watched": false,
@@ -66072,6 +67541,33 @@
      "view_count": 6204
     }
    ],
+   "lang": "ja"
+  },
+  {
+   "id": "2132776380798816268",
+   "url": "https://x.com/SOU_BTC/status/2132776380798816268",
+   "user": "SOU_BTC",
+   "created_utc": "2026-12-15T09:54:48Z",
+   "created_jst": "2026-12-15T18:54:48+09:00",
+   "ts": 1797328488,
+   "metrics": {
+    "impression_count": 33627,
+    "like_count": 115,
+    "retweet_count": 3,
+    "reply_count": 2,
+    "quote_count": 0,
+    "bookmark_count": 13
+   },
+   "text": "【速報】🇺🇸 NVIDIA、AmazonにAIチップ代金の支払いを最長364日猶予と報道：FT\n\n・Amazon向けは数百億ドル規模。別契約のMetaは90日払い\n・両契約とも入金前に2026年の売上に計上可能\n・1月末から10月末に売掛金は2倍超、平均回収日数は51日から64日に延長",
+   "categories": [
+    "ビジネス・業界"
+   ],
+   "matched_terms": [
+    "Nvidia",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
    "lang": "ja"
   },
   {
@@ -67301,6 +68797,36 @@
    "lang": "ja"
   },
   {
+   "id": "2132646857872724143",
+   "url": "https://x.com/itmedia_news/status/2132646857872724143",
+   "user": "itmedia_news",
+   "created_utc": "2026-12-15T01:20:08Z",
+   "created_jst": "2026-12-15T10:20:08+09:00",
+   "ts": 1797297608,
+   "metrics": {
+    "impression_count": 32931,
+    "like_count": 313,
+    "retweet_count": 97,
+    "reply_count": 7,
+    "quote_count": 11,
+    "bookmark_count": 96
+   },
+   "text": "Google、「Gemini Live」をAIエージェントに進化　会話終了後も作業を継続、日本でも無料提供\nhttps://t.co/bgmelskL3Z",
+   "categories": [
+    "新モデル・発表",
+    "ツール・活用"
+   ],
+   "matched_terms": [
+    "Gemini",
+    "AIエージェント",
+    "エージェント",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2131315552186511487",
    "url": "https://x.com/Carekoto17/status/2131315552186511487",
    "user": "Carekoto17",
@@ -67351,6 +68877,32 @@
    ],
    "matched_terms": [
     "厚労省"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132662785347551366",
+   "url": "https://x.com/nikkei/status/2132662785347551366",
+   "user": "nikkei",
+   "created_utc": "2026-12-15T02:23:25Z",
+   "created_jst": "2026-12-15T11:23:25+09:00",
+   "ts": 1797301405,
+   "metrics": {
+    "impression_count": 32914,
+    "like_count": 45,
+    "retweet_count": 6,
+    "reply_count": 0,
+    "quote_count": 3,
+    "bookmark_count": 12
+   },
+   "text": "パナソニックHD｢ハード持つ強み生かす｣｢AI需要に応じ電子部品投資｣\nhttps://t.co/uzAV2zIzGh",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
    ],
    "is_watched": false,
    "media": [],
@@ -68106,32 +69658,6 @@
    "lang": "ja"
   },
   {
-   "id": "2132366226227908731",
-   "url": "https://x.com/YahooNewsTopics/status/2132366226227908731",
-   "user": "YahooNewsTopics",
-   "created_utc": "2026-12-14T06:45:00Z",
-   "created_jst": "2026-12-14T15:45:00+09:00",
-   "ts": 1797230700,
-   "metrics": {
-    "impression_count": 32424,
-    "like_count": 25,
-    "retweet_count": 12,
-    "reply_count": 3,
-    "quote_count": 2,
-    "bookmark_count": 5
-   },
-   "text": "【出産費用の負担軽減 医師側の懸念】\nhttps://t.co/wDHGpYzzHZ",
-   "categories": [
-    "医療ニュース"
-   ],
-   "matched_terms": [
-    "医師"
-   ],
-   "is_watched": false,
-   "media": [],
-   "lang": "ja"
-  },
-  {
    "id": "2129845126491226174",
    "url": "https://x.com/nhk_news/status/2129845126491226174",
    "user": "nhk_news",
@@ -68391,6 +69917,32 @@
    "text": "ソニーＧが一時逆行高　エンタメ再評価、ＡＩ株急落も追い風\nhttps://t.co/6Vf2NopcaB",
    "categories": [
     "ビジネス・業界"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132633939118600470",
+   "url": "https://x.com/nikkei/status/2132633939118600470",
+   "user": "nikkei",
+   "created_utc": "2026-12-15T00:28:48Z",
+   "created_jst": "2026-12-15T09:28:48+09:00",
+   "ts": 1797294528,
+   "metrics": {
+    "impression_count": 32272,
+    "like_count": 71,
+    "retweet_count": 20,
+    "reply_count": 4,
+    "quote_count": 4,
+    "bookmark_count": 3
+   },
+   "text": "日経平均株価が反落、一時500円超安　AI半導体関連に売り\nhttps://t.co/HZAcjTayt0",
+   "categories": [
+    "AIその他"
    ],
    "matched_terms": [
     "AI"
@@ -71379,6 +72931,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132778047803699487",
+   "url": "https://x.com/nikkei/status/2132778047803699487",
+   "user": "nikkei",
+   "created_utc": "2026-12-15T10:01:26Z",
+   "created_jst": "2026-12-15T19:01:26+09:00",
+   "ts": 1797328886,
+   "metrics": {
+    "impression_count": 30908,
+    "like_count": 28,
+    "retweet_count": 7,
+    "reply_count": 2,
+    "quote_count": 1,
+    "bookmark_count": 8
+   },
+   "text": "気ぜわしい年末年始の体調　おすすめの漢方薬で整える\nhttps://t.co/xJf4m16hds\n\n忘年会続きで疲れがちな胃腸の働きを助ける薬や、気ぜわしいときの不安に効く薬――。健やかに新年を迎えるために、医師がおすすめの漢方薬3つを紹介します。",
+   "categories": [
+    "医療ニュース"
+   ],
+   "matched_terms": [
+    "医師"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2119984755173167271",
    "url": "https://x.com/nikkei/status/2119984755173167271",
    "user": "nikkei",
@@ -71535,6 +73113,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132587340317000144",
+   "url": "https://x.com/ReutersJapan/status/2132587340317000144",
+   "user": "ReutersJapan",
+   "created_utc": "2026-12-14T21:23:38Z",
+   "created_jst": "2026-12-15T06:23:38+09:00",
+   "ts": 1797283418,
+   "metrics": {
+    "impression_count": 30862,
+    "like_count": 129,
+    "retweet_count": 37,
+    "reply_count": 1,
+    "quote_count": 10,
+    "bookmark_count": 7
+   },
+   "text": "オラクル、第3四半期売上高見通しが市場予想上回る　ＡＩ需要堅調 https://t.co/vdM89Q3vbn",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2121334406094705146",
    "url": "https://x.com/nikkei/status/2121334406094705146",
    "user": "nikkei",
@@ -71555,33 +73159,6 @@
    ],
    "matched_terms": [
     "AI"
-   ],
-   "is_watched": false,
-   "media": [],
-   "lang": "ja"
-  },
-  {
-   "id": "2132309610493251837",
-   "url": "https://x.com/Carekoto17/status/2132309610493251837",
-   "user": "Carekoto17",
-   "created_utc": "2026-12-14T03:00:02Z",
-   "created_jst": "2026-12-14T12:00:02+09:00",
-   "ts": 1797217202,
-   "metrics": {
-    "impression_count": 30843,
-    "like_count": 546,
-    "retweet_count": 110,
-    "reply_count": 16,
-    "quote_count": 6,
-    "bookmark_count": 70
-   },
-   "text": "介護職からお願いです。\n\n老後資金2000万の心配より先に、歯医者に行ってください。\n\n歯を失って入れ歯も合わなくなると、飯がぜんぶドロドロのペースト状になります。 焼肉もラーメンも、見た目ただの茶色いムースです。\n\nあと歯磨きサボってると、口の中の菌が肺に入って普通に肺炎で〇にます。 今すぐ歯医者予約してください。",
-   "categories": [
-    "介護・福祉"
-   ],
-   "matched_terms": [
-    "介護",
-    "介護職"
    ],
    "is_watched": false,
    "media": [],
@@ -73424,6 +75001,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132808489492001091",
+   "url": "https://x.com/EARL_med_tw/status/2132808489492001091",
+   "user": "EARL_med_tw",
+   "created_utc": "2026-12-15T12:02:24Z",
+   "created_jst": "2026-12-15T21:02:24+09:00",
+   "ts": 1797336144,
+   "metrics": {
+    "impression_count": 29945,
+    "like_count": 1397,
+    "retweet_count": 318,
+    "reply_count": 4,
+    "quote_count": 3,
+    "bookmark_count": 16
+   },
+   "text": "反ワクの皆さんごめんなさい、私の職場にメールしてきて「コロナワクチンを推奨してるEARLをクビにしろ。このメールがあったことはEARLには言わないで」って職場に送ったメール、全部私に印刷されて届いてます。 https://t.co/GoOXcuDtG4",
+   "categories": [
+    "医療ニュース"
+   ],
+   "matched_terms": [
+    "ワクチン"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2122573981697917367",
    "url": "https://x.com/usutaku_channel/status/2122573981697917367",
    "user": "usutaku_channel",
@@ -73518,6 +75121,36 @@
      "height": 1456
     }
    ],
+   "lang": "ja"
+  },
+  {
+   "id": "2132555165949411560",
+   "url": "https://x.com/BloombergJapan/status/2132555165949411560",
+   "user": "BloombergJapan",
+   "created_utc": "2026-12-14T19:15:47Z",
+   "created_jst": "2026-12-15T04:15:47+09:00",
+   "ts": 1797275747,
+   "metrics": {
+    "impression_count": 29885,
+    "like_count": 119,
+    "retweet_count": 23,
+    "reply_count": 4,
+    "quote_count": 4,
+    "bookmark_count": 19
+   },
+   "text": "グーグル、「ジェミニ」のAIエージェント投入－メタやOpenAIに対抗 https://t.co/jnJvlbBfcg",
+   "categories": [
+    "新モデル・発表",
+    "ツール・活用"
+   ],
+   "matched_terms": [
+    "OpenAI",
+    "AIエージェント",
+    "エージェント",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
    "lang": "ja"
   },
   {
@@ -73795,6 +75428,47 @@
    "lang": "ja"
   },
   {
+   "id": "2132626713951814119",
+   "url": "https://x.com/masahirochaen/status/2132626713951814119",
+   "user": "masahirochaen",
+   "created_utc": "2026-12-15T00:00:05Z",
+   "created_jst": "2026-12-15T09:00:05+09:00",
+   "ts": 1797292805,
+   "metrics": {
+    "impression_count": 29773,
+    "like_count": 65,
+    "retweet_count": 3,
+    "reply_count": 3,
+    "quote_count": 0,
+    "bookmark_count": 23
+   },
+   "text": "ソフトバンクの借金に掛ける「倒産保険料」（CDS）が585bpに上昇。2009年8月以来の高さ。\n\nここまで来たか、、\n\n借りたお金でOpenAIに張った一点勝負を、海外ではリーマン・ブラザーズになぞらえる声まで出ている。\n\n・株価は6月の高値から61.6%下落\n・総負債は1年で68%増 https://t.co/I1Kb6p9zKE",
+   "categories": [
+    "新モデル・発表",
+    "医療ニュース"
+   ],
+   "matched_terms": [
+    "OpenAI",
+    "倒産"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZicsUqaoAEevbQ.jpg",
+     "width": 1260,
+     "height": 1513
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZicsfIbEAE0svo.jpg",
+     "width": 1260,
+     "height": 1513
+    }
+   ],
+   "lang": "ja"
+  },
+  {
    "id": "2129131140598624306",
    "url": "https://x.com/nhk_news/status/2129131140598624306",
    "user": "nhk_news",
@@ -73841,6 +75515,33 @@
     "新モデル・発表"
    ],
    "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132755396477464818",
+   "url": "https://x.com/nikkei/status/2132755396477464818",
+   "user": "nikkei",
+   "created_utc": "2026-12-15T08:31:25Z",
+   "created_jst": "2026-12-15T17:31:25+09:00",
+   "ts": 1797323485,
+   "metrics": {
+    "impression_count": 29704,
+    "like_count": 24,
+    "retweet_count": 9,
+    "reply_count": 2,
+    "quote_count": 3,
+    "bookmark_count": 6
+   },
+   "text": "G20サミット、AI規制強化へ米に包囲網　慎重トランプ氏に同調なく\nhttps://t.co/RyZIshy6cn",
+   "categories": [
+    "ビジネス・業界"
+   ],
+   "matched_terms": [
+    "AI規制",
     "AI"
    ],
    "is_watched": false,
@@ -74427,6 +76128,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132504564733784072",
+   "url": "https://x.com/SOU_BTC/status/2132504564733784072",
+   "user": "SOU_BTC",
+   "created_utc": "2026-12-14T15:54:42Z",
+   "created_jst": "2026-12-15T00:54:42+09:00",
+   "ts": 1797263682,
+   "metrics": {
+    "impression_count": 29457,
+    "like_count": 187,
+    "retweet_count": 31,
+    "reply_count": 3,
+    "quote_count": 8,
+    "bookmark_count": 12
+   },
+   "text": "【速報】🇺🇸 NASAや米エネルギー省、AIを使ったサイバー攻撃を受けたと報道\n\n・ほかにも米政府機関80近くが攻撃対象に\n・Microsoft製ソフトの脆弱性を悪用か",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2113564904510656910",
    "url": "https://x.com/nikkei/status/2113564904510656910",
    "user": "nikkei",
@@ -74472,6 +76199,34 @@
     "ビジネス・業界"
    ],
    "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132721578706387319",
+   "url": "https://x.com/nhk_news/status/2132721578706387319",
+   "user": "nhk_news",
+   "created_utc": "2026-12-15T06:17:03Z",
+   "created_jst": "2026-12-15T15:17:03+09:00",
+   "ts": 1797315423,
+   "metrics": {
+    "impression_count": 29447,
+    "like_count": 38,
+    "retweet_count": 14,
+    "reply_count": 2,
+    "quote_count": 0,
+    "bookmark_count": 12
+   },
+   "text": "AI関連の展示会始まる 自律的に仕事進めるAIエージェントも\nhttps://t.co/8ZSk34ObOd #nhk_news",
+   "categories": [
+    "ツール・活用"
+   ],
+   "matched_terms": [
+    "AIエージェント",
+    "エージェント",
     "AI"
    ],
    "is_watched": false,
@@ -74997,6 +76752,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132656148402839697",
+   "url": "https://x.com/nhk_news/status/2132656148402839697",
+   "user": "nhk_news",
+   "created_utc": "2026-12-15T01:57:03Z",
+   "created_jst": "2026-12-15T10:57:03+09:00",
+   "ts": 1797299823,
+   "metrics": {
+    "impression_count": 29101,
+    "like_count": 79,
+    "retweet_count": 58,
+    "reply_count": 26,
+    "quote_count": 13,
+    "bookmark_count": 12
+   },
+   "text": "選挙中のSNS偽情報対策 収益化・AI対応など指針公表 総務省\nhttps://t.co/I5qww1Wh37 #nhk_news",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2117106744920801544",
    "url": "https://x.com/BloombergJapan/status/2117106744920801544",
    "user": "BloombergJapan",
@@ -75344,6 +77125,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132781064313508073",
+   "url": "https://x.com/nikkei/status/2132781064313508073",
+   "user": "nikkei",
+   "created_utc": "2026-12-15T10:13:25Z",
+   "created_jst": "2026-12-15T19:13:25+09:00",
+   "ts": 1797329605,
+   "metrics": {
+    "impression_count": 28884,
+    "like_count": 14,
+    "retweet_count": 1,
+    "reply_count": 7,
+    "quote_count": 0,
+    "bookmark_count": 3
+   },
+   "text": "［社説］日銀が12月短観　AI主導の景況改善もリスク注視を\nhttps://t.co/vZBFUfsFig",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2128814461146271776",
    "url": "https://x.com/nikkei/status/2128814461146271776",
    "user": "nikkei",
@@ -75474,6 +77281,33 @@
    "lang": "ja"
   },
   {
+   "id": "2132594001635426617",
+   "url": "https://x.com/itmedia_news/status/2132594001635426617",
+   "user": "itmedia_news",
+   "created_utc": "2026-12-14T21:50:06Z",
+   "created_jst": "2026-12-15T06:50:06+09:00",
+   "ts": 1797285006,
+   "metrics": {
+    "impression_count": 28779,
+    "like_count": 231,
+    "retweet_count": 88,
+    "reply_count": 4,
+    "quote_count": 17,
+    "bookmark_count": 84
+   },
+   "text": "OpenAI、声でMacを自在に操作できる「Skydive」発表　従来のAI操作より最大26倍高速に\nhttps://t.co/muulr0ZDF8",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "OpenAI",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2123230423719256330",
    "url": "https://x.com/nikkei/status/2123230423719256330",
    "user": "nikkei",
@@ -75521,6 +77355,32 @@
    "matched_terms": [
     "IPO",
     "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132808247706869877",
+   "url": "https://x.com/nikkei/status/2132808247706869877",
+   "user": "nikkei",
+   "created_utc": "2026-12-15T12:01:26Z",
+   "created_jst": "2026-12-15T21:01:26+09:00",
+   "ts": 1797336086,
+   "metrics": {
+    "impression_count": 28739,
+    "like_count": 84,
+    "retweet_count": 28,
+    "reply_count": 5,
+    "quote_count": 11,
+    "bookmark_count": 15
+   },
+   "text": "生と死を決めるのは誰か　揺れる倫理と「自己決定」\nhttps://t.co/fYdmHBvxiw\n \n「家族に迷惑をかけたくないから延命はしない」というのは希望か忖度か。「死んだ方がまし」な状況はあるのか。医療の進歩で「簡単に死ねない時代」が新たな問いを突きつけます。",
+   "categories": [
+    "医療ニュース"
+   ],
+   "matched_terms": [
+    "医療"
    ],
    "is_watched": false,
    "media": [],
@@ -75661,6 +77521,40 @@
      "url": "https://pbs.twimg.com/media/HZA3HUIbQAATNvK.jpg",
      "width": 1206,
      "height": 1573
+    }
+   ],
+   "lang": "ja"
+  },
+  {
+   "id": "2132507143383507120",
+   "url": "https://x.com/SOU_BTC/status/2132507143383507120",
+   "user": "SOU_BTC",
+   "created_utc": "2026-12-14T16:04:57Z",
+   "created_jst": "2026-12-15T01:04:57+09:00",
+   "ts": 1797264297,
+   "metrics": {
+    "impression_count": 28650,
+    "like_count": 267,
+    "retweet_count": 40,
+    "reply_count": 2,
+    "quote_count": 5,
+    "bookmark_count": 20
+   },
+   "text": "【速報】🇯🇵🇰🇷 Microsoft、AIデータセンターの投資先を韓国から日本などに変更検討か：Bloomberg\n\n・韓国・釜山で125MW規模の拡張計画を保留\n・送電網の容量不足で、電力系統への影響評価をクリアできず https://t.co/dQu9DxO4jt",
+   "categories": [
+    "ビジネス・業界"
+   ],
+   "matched_terms": [
+    "データセンター",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZgv77naQAEF1p7.jpg",
+     "width": 1200,
+     "height": 800
     }
    ],
    "lang": "ja"
@@ -76199,6 +78093,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132786510722449559",
+   "url": "https://x.com/nhk_news/status/2132786510722449559",
+   "user": "nhk_news",
+   "created_utc": "2026-12-15T10:35:04Z",
+   "created_jst": "2026-12-15T19:35:04+09:00",
+   "ts": 1797330904,
+   "metrics": {
+    "impression_count": 28372,
+    "like_count": 108,
+    "retweet_count": 40,
+    "reply_count": 2,
+    "quote_count": 3,
+    "bookmark_count": 3
+   },
+   "text": "“エヌビディア 中国向けAI半導体の出荷を停止”報道\nhttps://t.co/t87n7rik6g #nhk_news",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2117562721332044158",
    "url": "https://x.com/snows_nurse/status/2117562721332044158",
    "user": "snows_nurse",
@@ -76285,6 +78205,32 @@
      "height": 1350
     }
    ],
+   "lang": "ja"
+  },
+  {
+   "id": "2132789529681825875",
+   "url": "https://x.com/nhk_news/status/2132789529681825875",
+   "user": "nhk_news",
+   "created_utc": "2026-12-15T10:47:03Z",
+   "created_jst": "2026-12-15T19:47:03+09:00",
+   "ts": 1797331623,
+   "metrics": {
+    "impression_count": 28324,
+    "like_count": 73,
+    "retweet_count": 19,
+    "reply_count": 3,
+    "quote_count": 1,
+    "bookmark_count": 8
+   },
+   "text": "半導体など世界市場見通し AI普及で2030年はことしの1.6倍に\nhttps://t.co/SLzpU4ibYQ #nhk_news",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
    "lang": "ja"
   },
   {
@@ -76585,6 +78531,39 @@
    ],
    "is_watched": false,
    "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132619323508449655",
+   "url": "https://x.com/SOU_BTC/status/2132619323508449655",
+   "user": "SOU_BTC",
+   "created_utc": "2026-12-14T23:30:43Z",
+   "created_jst": "2026-12-15T08:30:43+09:00",
+   "ts": 1797291043,
+   "metrics": {
+    "impression_count": 28207,
+    "like_count": 182,
+    "retweet_count": 20,
+    "reply_count": 2,
+    "quote_count": 3,
+    "bookmark_count": 7
+   },
+   "text": "【速報】🇺🇸 Anthropic、12月14日の米市場で午前に4.8%上昇\n\n・株価は127.455ドルと公開価格の83ドルを大幅に上回る\n・米金融機関の強気な評価が、売却制限の解除に伴う大量売りへの懸念を相殺 https://t.co/XJAnRHOLFy",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "Anthropic"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZiV9w7acAAZ4FY.jpg",
+     "width": 1200,
+     "height": 800
+    }
+   ],
    "lang": "ja"
   },
   {
@@ -76969,6 +78948,32 @@
    ],
    "matched_terms": [
     "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132786005505925405",
+   "url": "https://x.com/nhk_news/status/2132786005505925405",
+   "user": "nhk_news",
+   "created_utc": "2026-12-15T10:33:03Z",
+   "created_jst": "2026-12-15T19:33:03+09:00",
+   "ts": 1797330783,
+   "metrics": {
+    "impression_count": 27984,
+    "like_count": 54,
+    "retweet_count": 24,
+    "reply_count": 1,
+    "quote_count": 1,
+    "bookmark_count": 4
+   },
+   "text": "「変形労働時間制」現行制度の見直しを議論 厚労省審議会\nhttps://t.co/3rN2FZE8iG #nhk_news",
+   "categories": [
+    "制度・報酬改定"
+   ],
+   "matched_terms": [
+    "厚労省"
    ],
    "is_watched": false,
    "media": [],
@@ -79141,6 +81146,45 @@
    ],
    "is_watched": false,
    "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132498644620517803",
+   "url": "https://x.com/masahirochaen/status/2132498644620517803",
+   "user": "masahirochaen",
+   "created_utc": "2026-12-14T15:31:11Z",
+   "created_jst": "2026-12-15T00:31:11+09:00",
+   "ts": 1797262271,
+   "metrics": {
+    "impression_count": 26828,
+    "like_count": 170,
+    "retweet_count": 18,
+    "reply_count": 4,
+    "quote_count": 5,
+    "bookmark_count": 124
+   },
+   "text": "【速報】中国DeepSeekの新AI「V4.1-Flash-1214」が、プログラミングのテストでClaude Opus 5.5とGPT-6.2 Solを超えた。\n\nしかもめちゃ安い、、\nOpus 5.5で1万円かかる量の文章を約300円で書ける計算。\n\n・料金はOpus 5.5の約33分の1、GPT-6.2 Solの約17分の1\n・プログラミング（SWE-sweep）は13.1点。GPTは11.6点、Opusは10.1点\n・パソコン操作（OSWorld）は83.3点。GPTは75.5点\n・AIの本体も無料公開で、商用利用もOK\n\n👇詳細解説",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "GPT-6",
+    "Claude",
+    "Claude Opus",
+    "DeepSeek",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2132498631496470529/img/OyACKGhXt9e_T0Da.jpg",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132498631496470529/img/OyACKGhXt9e_T0Da.jpg",
+     "width": 1184,
+     "height": 720,
+     "video_url": "https://video.twimg.com/amplify_video/2132498631496470529/vid/avc1/1184x720/Ukp0rSlAPCpCpe5I.mp4?tag=16"
+    }
+   ],
    "lang": "ja"
   },
   {
@@ -83046,6 +85090,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132617958191214719",
+   "url": "https://x.com/studio_yebisu/status/2132617958191214719",
+   "user": "studio_yebisu",
+   "created_utc": "2026-12-14T23:25:18Z",
+   "created_jst": "2026-12-15T08:25:18+09:00",
+   "ts": 1797290718,
+   "metrics": {
+    "impression_count": 25047,
+    "like_count": 116,
+    "retweet_count": 4,
+    "reply_count": 18,
+    "quote_count": 10,
+    "bookmark_count": 5
+   },
+   "text": "あれ、Codexリセット入った？",
+   "categories": [
+    "ツール・活用"
+   ],
+   "matched_terms": [
+    "Codex"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2129618178007252994",
    "url": "https://x.com/BloombergJapan/status/2129618178007252994",
    "user": "BloombergJapan",
@@ -83976,6 +86046,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132600373428764974",
+   "url": "https://x.com/BloombergJapan/status/2132600373428764974",
+   "user": "BloombergJapan",
+   "created_utc": "2026-12-14T22:15:25Z",
+   "created_jst": "2026-12-15T07:15:25+09:00",
+   "ts": 1797286525,
+   "metrics": {
+    "impression_count": 24670,
+    "like_count": 40,
+    "retweet_count": 20,
+    "reply_count": 0,
+    "quote_count": 2,
+    "bookmark_count": 4
+   },
+   "text": "G20首脳、AIのリスクに相次ぎ警鐘－トランプ氏の推進姿勢と温度差 https://t.co/YCX07QTxRR",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2124808986348114407",
    "url": "https://x.com/BloombergJapan/status/2124808986348114407",
    "user": "BloombergJapan",
@@ -84138,6 +86234,32 @@
    "text": "中国AIモデル、仏スーパーへのサイバー攻撃に使用－ベッセント氏 https://t.co/WQluiKRL7T",
    "categories": [
     "ビジネス・業界"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132747503984579028",
+   "url": "https://x.com/nhk_news/status/2132747503984579028",
+   "user": "nhk_news",
+   "created_utc": "2026-12-15T08:00:04Z",
+   "created_jst": "2026-12-15T17:00:04+09:00",
+   "ts": 1797321604,
+   "metrics": {
+    "impression_count": 24634,
+    "like_count": 36,
+    "retweet_count": 18,
+    "reply_count": 3,
+    "quote_count": 0,
+    "bookmark_count": 1
+   },
+   "text": "株価 値下がり AIへの規制強化で投資減速の見方広がる\nhttps://t.co/i7gtogbZR2 #nhk_news",
+   "categories": [
+    "AIその他"
    ],
    "matched_terms": [
     "AI"
@@ -86048,6 +88170,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132798542527783303",
+   "url": "https://x.com/BloombergJapan/status/2132798542527783303",
+   "user": "BloombergJapan",
+   "created_utc": "2026-12-15T11:22:52Z",
+   "created_jst": "2026-12-15T20:22:52+09:00",
+   "ts": 1797333772,
+   "metrics": {
+    "impression_count": 23887,
+    "like_count": 91,
+    "retweet_count": 11,
+    "reply_count": 2,
+    "quote_count": 4,
+    "bookmark_count": 6
+   },
+   "text": "エヌビディア、アマゾンにAI半導体代金の支払いを最長1年猶予－FT https://t.co/jAgOHnrnEn",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2130067329518289368",
    "url": "https://x.com/asahi_apital/status/2130067329518289368",
    "user": "asahi_apital",
@@ -86632,6 +88780,32 @@
     "bookmark_count": 11
    },
    "text": "筑波大の授業に田原総一朗さんが来てくれた日のことをnoteに書きました．1964年にテレビへ入った田原さんは，いまで言えばスマホのYouTuber．翌朝，AIに相手を前もって調べておく役目を頼んで考えた．知りすぎると驚けない．台帳には空けておく欄が要る．\nhttps://t.co/UAIRKnPZ0G",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132596591139729876",
+   "url": "https://x.com/BloombergJapan/status/2132596591139729876",
+   "user": "BloombergJapan",
+   "created_utc": "2026-12-14T22:00:23Z",
+   "created_jst": "2026-12-15T07:00:23+09:00",
+   "ts": 1797285623,
+   "metrics": {
+    "impression_count": 23650,
+    "like_count": 27,
+    "retweet_count": 7,
+    "reply_count": 1,
+    "quote_count": 1,
+    "bookmark_count": 2
+   },
+   "text": "アップル、スマートウオッチの会話分析機能を延期－AIで新たな打撃 https://t.co/G4CxXVwZO7",
    "categories": [
     "AIその他"
    ],
@@ -87564,6 +89738,32 @@
    ],
    "matched_terms": [],
    "is_watched": true,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132839343249400284",
+   "url": "https://x.com/YahooNewsTopics/status/2132839343249400284",
+   "user": "YahooNewsTopics",
+   "created_utc": "2026-12-15T14:05:00Z",
+   "created_jst": "2026-12-15T23:05:00+09:00",
+   "ts": 1797343500,
+   "metrics": {
+    "impression_count": 23205,
+    "like_count": 51,
+    "retweet_count": 13,
+    "reply_count": 5,
+    "quote_count": 3,
+    "bookmark_count": 10
+   },
+   "text": "【ChatGPTにPC操作代行で新機能】\nhttps://t.co/kwuvcaSnxv",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "ChatGPT"
+   ],
+   "is_watched": false,
    "media": [],
    "lang": "ja"
   },
@@ -89204,6 +91404,44 @@
    "lang": "ja"
   },
   {
+   "id": "2132590040908001618",
+   "url": "https://x.com/uhouhonurse/status/2132590040908001618",
+   "user": "uhouhonurse",
+   "created_utc": "2026-12-14T21:34:22Z",
+   "created_jst": "2026-12-15T06:34:22+09:00",
+   "ts": 1797284062,
+   "metrics": {
+    "impression_count": 22635,
+    "like_count": 20,
+    "retweet_count": 8,
+    "reply_count": 9,
+    "quote_count": 7,
+    "bookmark_count": 3
+   },
+   "text": "救急外来看護師です。\n\n男性の皆さん驚かないでください。\nこれ入れる時痛そうって思いますよね？\n\nですが…\nどうやら抜く時も激痛らしいです… https://t.co/mcfRZ2sTEN",
+   "categories": [
+    "医療ニュース"
+   ],
+   "matched_terms": [
+    "看護師",
+    "看護",
+    "救急",
+    "外来"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2132237465658261505/img/EnBhMvbHq882q5qh.jpg",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132237465658261505/img/EnBhMvbHq882q5qh.jpg",
+     "width": 720,
+     "height": 1280,
+     "video_url": "https://video.twimg.com/amplify_video/2132237465658261505/vid/avc1/720x1280/Yv60x_4qTs-qykru.mp4"
+    }
+   ],
+   "lang": "ja"
+  },
+  {
    "id": "2121959019761795239",
    "url": "https://x.com/nikkei/status/2121959019761795239",
    "user": "nikkei",
@@ -89775,6 +92013,35 @@
    "lang": "ja"
   },
   {
+   "id": "2132526912761454942",
+   "url": "https://x.com/studio_yebisu/status/2132526912761454942",
+   "user": "studio_yebisu",
+   "created_utc": "2026-12-14T17:23:31Z",
+   "created_jst": "2026-12-15T02:23:31+09:00",
+   "ts": 1797269011,
+   "metrics": {
+    "impression_count": 22461,
+    "like_count": 280,
+    "retweet_count": 20,
+    "reply_count": 4,
+    "quote_count": 2,
+    "bookmark_count": 168
+   },
+   "text": "世界理解はともかく\nDeepSeek v4.1-1214 明らかに性能がバグってるな、これは。ワンプロンプトでこれか。\nこれがローカルで動くってなるとローカルLLMおよび DGX Sparkとかの価値が再び上がってしまう\n\n■AJニキ曰く\n・3時間\n・総トークン数1億4700万\n・キャッシュヒット率99%\n・音も含め、すべてコードで生成。\n・音声はedge tts経由のニューラルTTS",
+   "categories": [
+    "新モデル・発表",
+    "ツール・活用"
+   ],
+   "matched_terms": [
+    "DeepSeek",
+    "プロンプト",
+    "LLM"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2121275892118749415",
    "url": "https://x.com/BloombergJapan/status/2121275892118749415",
    "user": "BloombergJapan",
@@ -90107,6 +92374,33 @@
     "Claude",
     "AI",
     "生成AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132532457610027305",
+   "url": "https://x.com/BloombergJapan/status/2132532457610027305",
+   "user": "BloombergJapan",
+   "created_utc": "2026-12-14T17:45:33Z",
+   "created_jst": "2026-12-15T02:45:33+09:00",
+   "ts": 1797270333,
+   "metrics": {
+    "impression_count": 22347,
+    "like_count": 36,
+    "retweet_count": 14,
+    "reply_count": 1,
+    "quote_count": 1,
+    "bookmark_count": 3
+   },
+   "text": "暗号資産の盗難被害、今年は過去最高の90億ドルに－AI活用で規模拡大 https://t.co/cqPNHqcNg0",
+   "categories": [
+    "ツール・活用"
+   ],
+   "matched_terms": [
+    "活用",
+    "AI"
    ],
    "is_watched": false,
    "media": [],
@@ -90679,6 +92973,33 @@
    "lang": "ja"
   },
   {
+   "id": "2132619290683564042",
+   "url": "https://x.com/BloombergJapan/status/2132619290683564042",
+   "user": "BloombergJapan",
+   "created_utc": "2026-12-14T23:30:35Z",
+   "created_jst": "2026-12-15T08:30:35+09:00",
+   "ts": 1797291035,
+   "metrics": {
+    "impression_count": 22159,
+    "like_count": 113,
+    "retweet_count": 25,
+    "reply_count": 1,
+    "quote_count": 5,
+    "bookmark_count": 19
+   },
+   "text": "OpenAI、ChatGPTに音声でPCを高速操作する新機能－人間並みの速さ https://t.co/NIy6WIOwaA",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "OpenAI",
+    "ChatGPT"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2120109013786632638",
    "url": "https://x.com/nhk_news/status/2120109013786632638",
    "user": "nhk_news",
@@ -91120,6 +93441,44 @@
    ],
    "is_watched": false,
    "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132777664704659504",
+   "url": "https://x.com/SOU_BTC/status/2132777664704659504",
+   "user": "SOU_BTC",
+   "created_utc": "2026-12-15T09:59:55Z",
+   "created_jst": "2026-12-15T18:59:55+09:00",
+   "ts": 1797328795,
+   "metrics": {
+    "impression_count": 22014,
+    "like_count": 139,
+    "retweet_count": 17,
+    "reply_count": 2,
+    "quote_count": 9,
+    "bookmark_count": 32
+   },
+   "text": "【速報】🇺🇸 Meta、AIエージェントによる決済件数でシェア49%\n\n米Forterが観測した米テック6社の内訳\n・Meta 49%、SpaceX 22%\n・OpenAI 16%、Spear Street 9%\n・Google 2%、Anthropic 2% https://t.co/9iw7xyQs2A",
+   "categories": [
+    "新モデル・発表",
+    "ツール・活用"
+   ],
+   "matched_terms": [
+    "OpenAI",
+    "Anthropic",
+    "AIエージェント",
+    "エージェント",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZkl-OOaQAE9CfL.jpg",
+     "width": 1208,
+     "height": 963
+    }
+   ],
    "lang": "ja"
   },
   {
@@ -91878,6 +94237,39 @@
    ],
    "is_watched": true,
    "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132715228404080735",
+   "url": "https://x.com/BloombergJapan/status/2132715228404080735",
+   "user": "BloombergJapan",
+   "created_utc": "2026-12-15T05:51:49Z",
+   "created_jst": "2026-12-15T14:51:49+09:00",
+   "ts": 1797313909,
+   "metrics": {
+    "impression_count": 21864,
+    "like_count": 60,
+    "retweet_count": 16,
+    "reply_count": 3,
+    "quote_count": 7,
+    "bookmark_count": 7
+   },
+   "text": "エヌビディアのジェンスン・フアンCEOが、G20首脳会議に合わせて開かれるトランプ米大統領主催の夕食会に招待されたものの、出席を見送ることが分かった。\n\n夕食会には中国の習近平国家主席らが出席する見通しで、マスク氏やOpenAIのアルトマン氏らも招待されたと報じられている。\n\nフアン氏は不倫問題や半導体の輸出規制順守を巡り、米議会で厳しい追及を受けて以降、表立った活動を控えている。\nhttps://t.co/PS8BY5v1k0\n\n📷: Graeme Sloan/Bloomberg",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "OpenAI"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZjtMt2WwAA_ZqU.jpg",
+     "width": 1080,
+     "height": 1350
+    }
+   ],
    "lang": "ja"
   },
   {
@@ -92892,6 +95284,34 @@
    "lang": "ja"
   },
   {
+   "id": "2132613418792386762",
+   "url": "https://x.com/dennotai/status/2132613418792386762",
+   "user": "dennotai",
+   "created_utc": "2026-12-14T23:07:15Z",
+   "created_jst": "2026-12-15T08:07:15+09:00",
+   "ts": 1797289635,
+   "metrics": {
+    "impression_count": 21581,
+    "like_count": 97,
+    "retweet_count": 6,
+    "reply_count": 6,
+    "quote_count": 3,
+    "bookmark_count": 80
+   },
+   "text": "AIでバイブコーディングしてサービスを開発するって、どんな感じ？と言うのを伝えたくて、実際に作った実験的サービスの内幕を記事にしてみました。「私も何かAIとサービスを作ってみたい」と思っている方はぜひご参考としてください！ https://t.co/PJnQGQTfTP",
+   "categories": [
+    "ツール・活用",
+    "監視アカウント"
+   ],
+   "matched_terms": [
+    "バイブコーディング",
+    "AI"
+   ],
+   "is_watched": true,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2132396435568271547",
    "url": "https://x.com/takahiroanno/status/2132396435568271547",
    "user": "takahiroanno",
@@ -92916,6 +95336,32 @@
     "AI"
    ],
    "is_watched": true,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132637735986790878",
+   "url": "https://x.com/BloombergJapan/status/2132637735986790878",
+   "user": "BloombergJapan",
+   "created_utc": "2026-12-15T00:43:53Z",
+   "created_jst": "2026-12-15T09:43:53+09:00",
+   "ts": 1797295433,
+   "metrics": {
+    "impression_count": 21564,
+    "like_count": 46,
+    "retweet_count": 16,
+    "reply_count": 1,
+    "quote_count": 7,
+    "bookmark_count": 4
+   },
+   "text": "米クラウドフレア、米AI大手と1.4兆円規模の7年契約－計算基盤を提供 https://t.co/FxLjikckhV",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
    "media": [],
    "lang": "ja"
   },
@@ -93020,6 +95466,32 @@
    "categories": [
     "ツール・活用",
     "ビジネス・業界"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132715460978188429",
+   "url": "https://x.com/ReutersJapan/status/2132715460978188429",
+   "user": "ReutersJapan",
+   "created_utc": "2026-12-15T05:52:44Z",
+   "created_jst": "2026-12-15T14:52:44+09:00",
+   "ts": 1797313964,
+   "metrics": {
+    "impression_count": 21533,
+    "like_count": 181,
+    "retweet_count": 70,
+    "reply_count": 4,
+    "quote_count": 5,
+    "bookmark_count": 9
+   },
+   "text": "エヌビディア、中国向け規制適合ＡＩ半導体の出荷停止＝関係筋 https://t.co/tvmBgqTi5J",
+   "categories": [
+    "AIその他"
    ],
    "matched_terms": [
     "AI"
@@ -93901,6 +96373,34 @@
    "lang": "ja"
   },
   {
+   "id": "2132587933425106947",
+   "url": "https://x.com/gizmodojapan/status/2132587933425106947",
+   "user": "gizmodojapan",
+   "created_utc": "2026-12-14T21:25:59Z",
+   "created_jst": "2026-12-15T06:25:59+09:00",
+   "ts": 1797283559,
+   "metrics": {
+    "impression_count": 21194,
+    "like_count": 164,
+    "retweet_count": 29,
+    "reply_count": 0,
+    "quote_count": 10,
+    "bookmark_count": 43
+   },
+   "text": "最大26倍速はドパれすぎ。ChatGPTにコンピュータを“思考の速さ”で操作できる新機能\n\n標準でも17倍速。2026年12月15日、OpenAIがMac版ChatGPTの新機能「Skydive」を発表しました。Proプラン向けに提供されます。特殊なAIを使ったMac版ChatGPTの一機能で、コイツに話しかけると爆速で内容を理解",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "OpenAI",
+    "ChatGPT",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2120292633365053552",
    "url": "https://x.com/SOU_BTC/status/2120292633365053552",
    "user": "SOU_BTC",
@@ -94007,6 +96507,32 @@
    ],
    "matched_terms": [],
    "is_watched": true,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132615510961389711",
+   "url": "https://x.com/BloombergJapan/status/2132615510961389711",
+   "user": "BloombergJapan",
+   "created_utc": "2026-12-14T23:15:34Z",
+   "created_jst": "2026-12-15T08:15:34+09:00",
+   "ts": 1797290134,
+   "metrics": {
+    "impression_count": 21129,
+    "like_count": 37,
+    "retweet_count": 11,
+    "reply_count": 3,
+    "quote_count": 2,
+    "bookmark_count": 2
+   },
+   "text": "日本株は反落へ、AI・米景気懸念でリスク回避ムード－半導体に売り https://t.co/Wvl9Ma54NC",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
    "media": [],
    "lang": "ja"
   },
@@ -95378,6 +97904,39 @@
    "lang": "ja"
   },
   {
+   "id": "2132818559567114598",
+   "url": "https://x.com/SOU_BTC/status/2132818559567114598",
+   "user": "SOU_BTC",
+   "created_utc": "2026-12-15T12:42:25Z",
+   "created_jst": "2026-12-15T21:42:25+09:00",
+   "ts": 1797338545,
+   "metrics": {
+    "impression_count": 20849,
+    "like_count": 135,
+    "retweet_count": 17,
+    "reply_count": 1,
+    "quote_count": 7,
+    "bookmark_count": 12
+   },
+   "text": "【速報】半導体メモリー、供給超過で2028年から値下がりへ　調査会社Omdiaが予測\n\n・DRAM価格は2026年に322％、2027年に30％上昇する見通し\n・2028年は12％下落し、2029年はさらに30％下落と予測\n・AIインフラ投資の鈍化と増産で供給過剰に https://t.co/DFOCFDm0J8",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZlLKyOboAAj589.jpg",
+     "width": 1200,
+     "height": 800
+    }
+   ],
+   "lang": "ja"
+  },
+  {
    "id": "2114913978451198182",
    "url": "https://x.com/BloombergJapan/status/2114913978451198182",
    "user": "BloombergJapan",
@@ -96632,6 +99191,34 @@
     "AIエージェント",
     "エージェント",
     "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132741689651441917",
+   "url": "https://x.com/BloombergJapan/status/2132741689651441917",
+   "user": "BloombergJapan",
+   "created_utc": "2026-12-15T07:36:57Z",
+   "created_jst": "2026-12-15T16:36:57+09:00",
+   "ts": 1797320217,
+   "metrics": {
+    "impression_count": 20467,
+    "like_count": 51,
+    "retweet_count": 17,
+    "reply_count": 1,
+    "quote_count": 4,
+    "bookmark_count": 4
+   },
+   "text": "OpenAI、中国の広告会社と提携－2027年のIPO控え売上高拡大目指す https://t.co/GtXjoaWCca",
+   "categories": [
+    "新モデル・発表",
+    "ビジネス・業界"
+   ],
+   "matched_terms": [
+    "OpenAI",
+    "IPO"
    ],
    "is_watched": false,
    "media": [],
@@ -98899,6 +101486,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132835925805637694",
+   "url": "https://x.com/nikkei/status/2132835925805637694",
+   "user": "nikkei",
+   "created_utc": "2026-12-15T13:51:25Z",
+   "created_jst": "2026-12-15T22:51:25+09:00",
+   "ts": 1797342685,
+   "metrics": {
+    "impression_count": 19831,
+    "like_count": 56,
+    "retweet_count": 8,
+    "reply_count": 2,
+    "quote_count": 3,
+    "bookmark_count": 8
+   },
+   "text": "村田製作所社長「コンデンサー1兆円投資、上振れも」　AIで製造効率化\nhttps://t.co/Plxg0106a3",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2114862062799122457",
    "url": "https://x.com/BloombergJapan/status/2114862062799122457",
    "user": "BloombergJapan",
@@ -99661,6 +102274,32 @@
    "matched_terms": [
     "Anthropic",
     "Claude",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132589708962087037",
+   "url": "https://x.com/ReutersJapan/status/2132589708962087037",
+   "user": "ReutersJapan",
+   "created_utc": "2026-12-14T21:33:02Z",
+   "created_jst": "2026-12-15T06:33:02+09:00",
+   "ts": 1797283982,
+   "metrics": {
+    "impression_count": 19644,
+    "like_count": 72,
+    "retweet_count": 17,
+    "reply_count": 2,
+    "quote_count": 8,
+    "bookmark_count": 8
+   },
+   "text": "米国株式市場＝下落、半導体株に売り　ＡＩ巡る懸念根強く https://t.co/53RjUI4yN9",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
     "AI"
    ],
    "is_watched": false,
@@ -103217,6 +105856,41 @@
    "lang": "ja"
   },
   {
+   "id": "2132671760525095122",
+   "url": "https://x.com/masahirochaen/status/2132671760525095122",
+   "user": "masahirochaen",
+   "created_utc": "2026-12-15T02:59:05Z",
+   "created_jst": "2026-12-15T11:59:05+09:00",
+   "ts": 1797303545,
+   "metrics": {
+    "impression_count": 18882,
+    "like_count": 135,
+    "retweet_count": 11,
+    "reply_count": 7,
+    "quote_count": 2,
+    "bookmark_count": 148
+   },
+   "text": "内見が要らなくなるかも。\n\niPhoneで撮った写真から部屋ごとの3D空間を作り、つなげて家の中を歩き回れるデモ。チェンマイで泊まっているAirbnbを丸ごと再現しています。\n\n・1部屋あたりiPhoneの写真16枚で撮影\n・複数の部屋をつないで1つの3Dワールドに\n・World Labsの新モデルAtlasのAPIで構築\n・アプリはTeleport、1部屋の3D化はすでに公開中\n\n宿や物件は、写真よりこれで歩いて選びたい。",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "新モデル"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2132671741399093248/img/kKoG9dD7rvL7KdeL.jpg",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132671741399093248/img/kKoG9dD7rvL7KdeL.jpg",
+     "width": 960,
+     "height": 720,
+     "video_url": "https://video.twimg.com/amplify_video/2132671741399093248/vid/avc1/960x720/-Zm7lMqB1lkzXzEV.mp4?tag=16"
+    }
+   ],
+   "lang": "ja"
+  },
+  {
    "id": "2117015098250416160",
    "url": "https://x.com/itmedia_news/status/2117015098250416160",
    "user": "itmedia_news",
@@ -104223,6 +106897,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132697601921212887",
+   "url": "https://x.com/BloombergJapan/status/2132697601921212887",
+   "user": "BloombergJapan",
+   "created_utc": "2026-12-15T04:41:46Z",
+   "created_jst": "2026-12-15T13:41:46+09:00",
+   "ts": 1797309706,
+   "metrics": {
+    "impression_count": 18617,
+    "like_count": 24,
+    "retweet_count": 2,
+    "reply_count": 3,
+    "quote_count": 0,
+    "bookmark_count": 5
+   },
+   "text": "AIブームが生む「テクノダラー」、日韓台の為替ヘッジでドル安の恐れ https://t.co/qV2qUoSbEu",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2128387410731893030",
    "url": "https://x.com/ReutersJapan/status/2128387410731893030",
    "user": "ReutersJapan",
@@ -104674,6 +107374,33 @@
    "lang": "ja"
   },
   {
+   "id": "2132794310135570512",
+   "url": "https://x.com/SOU_BTC/status/2132794310135570512",
+   "user": "SOU_BTC",
+   "created_utc": "2026-12-15T11:06:03Z",
+   "created_jst": "2026-12-15T20:06:03+09:00",
+   "ts": 1797332763,
+   "metrics": {
+    "impression_count": 18508,
+    "like_count": 86,
+    "retweet_count": 13,
+    "reply_count": 0,
+    "quote_count": 1,
+    "bookmark_count": 3
+   },
+   "text": "【速報】🇺🇸🇨🇳 NVIDIA、中国企業向けAI半導体の出荷を一部停止と報道：ロイター\n\n・対象製品は現行の対中輸出規制に適合\n・同社が中国向け出荷により慎重になった可能性",
+   "categories": [
+    "ビジネス・業界"
+   ],
+   "matched_terms": [
+    "Nvidia",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2118146424294748483",
    "url": "https://x.com/Sankei_news/status/2118146424294748483",
    "user": "Sankei_news",
@@ -104928,6 +107655,32 @@
      "view_count": 6663
     }
    ],
+   "lang": "ja"
+  },
+  {
+   "id": "2132630176324255842",
+   "url": "https://x.com/BloombergJapan/status/2132630176324255842",
+   "user": "BloombergJapan",
+   "created_utc": "2026-12-15T00:13:51Z",
+   "created_jst": "2026-12-15T09:13:51+09:00",
+   "ts": 1797293631,
+   "metrics": {
+    "impression_count": 18460,
+    "like_count": 22,
+    "retweet_count": 7,
+    "reply_count": 0,
+    "quote_count": 1,
+    "bookmark_count": 4
+   },
+   "text": "日本市場、株安・債券高へ－米オラクル好決算でもAI懸念拭えず https://t.co/TeD88bxe8B",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
    "lang": "ja"
   },
   {
@@ -105221,6 +107974,41 @@
     "監視アカウント"
    ],
    "matched_terms": [],
+   "is_watched": true,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132763758812594180",
+   "url": "https://x.com/MHLWitter/status/2132763758812594180",
+   "user": "MHLWitter",
+   "created_utc": "2026-12-15T09:04:39Z",
+   "created_jst": "2026-12-15T18:04:39+09:00",
+   "ts": 1797325479,
+   "metrics": {
+    "impression_count": 18367,
+    "like_count": 63,
+    "retweet_count": 23,
+    "reply_count": 15,
+    "quote_count": 3,
+    "bookmark_count": 12
+   },
+   "text": "12月15日(火)大臣記者会見概要を公開しました。\nマンジャロの適正使用に向けた実態把握について\n被用者保険における被扶養者の取扱いについて\n介護保険の利用者負担について\nマイナ保険証について\n救急に関する統計について\n新型コロナワクチンについて\n\nhttps://t.co/qAA3pnIlbj",
+   "categories": [
+    "医療ニュース",
+    "介護・福祉",
+    "制度・報酬改定",
+    "監視アカウント"
+   ],
+   "matched_terms": [
+    "救急",
+    "新型コロナ",
+    "ワクチン",
+    "介護",
+    "マイナ保険証",
+    "保険証",
+    "介護保険"
+   ],
    "is_watched": true,
    "media": [],
    "lang": "ja"
@@ -105883,6 +108671,33 @@
    ],
    "matched_terms": [
     "ChatGPT",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132745468215988645",
+   "url": "https://x.com/BloombergJapan/status/2132745468215988645",
+   "user": "BloombergJapan",
+   "created_utc": "2026-12-15T07:51:58Z",
+   "created_jst": "2026-12-15T16:51:58+09:00",
+   "ts": 1797321118,
+   "metrics": {
+    "impression_count": 18185,
+    "like_count": 21,
+    "retweet_count": 7,
+    "reply_count": 1,
+    "quote_count": 0,
+    "bookmark_count": 3
+   },
+   "text": "DeepSeek、AIモデル更新－エヌビディアとファーウェイの半導体で訓練 https://t.co/re4YhAvii2",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "DeepSeek",
     "AI"
    ],
    "is_watched": false,
@@ -107121,6 +109936,40 @@
    "matched_terms": [],
    "is_watched": true,
    "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132635648242926073",
+   "url": "https://x.com/usutaku_channel/status/2132635648242926073",
+   "user": "usutaku_channel",
+   "created_utc": "2026-12-15T00:35:35Z",
+   "created_jst": "2026-12-15T09:35:35+09:00",
+   "ts": 1797294935,
+   "metrics": {
+    "impression_count": 17788,
+    "like_count": 113,
+    "retweet_count": 6,
+    "reply_count": 6,
+    "quote_count": 3,
+    "bookmark_count": 58
+   },
+   "text": "話題のSkydiveに関して、実際に使ってみたので、具体的な始め方の解説。\n\n⓪日本でも使えます🇯🇵\n①使えるプランはPro or Business Premium限定。3,000円のPlusプランは対象外。\n②PCのメニューバーでChatGPT>更新を確認する、でアプリを最新状態にアプデする\n③画面左下の所にSkydiveマーク（旧Atrasのロゴだね〜）が表示されてるのを確認\n④後はシンプルに操作するだけ。\n\n重要なアップデートなので是非使ってみて欲しい、とにかく速い。",
+   "categories": [
+    "新モデル・発表",
+    "監視アカウント"
+   ],
+   "matched_terms": [
+    "ChatGPT"
+   ],
+   "is_watched": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZik0Z9bwAA_YO7.jpg",
+     "width": 1278,
+     "height": 780
+    }
+   ],
    "lang": "ja"
   },
   {
@@ -108375,6 +111224,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132734129607180384",
+   "url": "https://x.com/BloombergJapan/status/2132734129607180384",
+   "user": "BloombergJapan",
+   "created_utc": "2026-12-15T07:06:55Z",
+   "created_jst": "2026-12-15T16:06:55+09:00",
+   "ts": 1797318415,
+   "metrics": {
+    "impression_count": 17444,
+    "like_count": 26,
+    "retweet_count": 10,
+    "reply_count": 0,
+    "quote_count": 0,
+    "bookmark_count": 3
+   },
+   "text": "OpenAI、豪州のサイバー攻撃対策を支援－政府に最先端モデル提供へ https://t.co/uQebtmSCOf",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "OpenAI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2130950723936440795",
    "url": "https://x.com/BloombergJapan/status/2130950723936440795",
    "user": "BloombergJapan",
@@ -108805,6 +111680,32 @@
    ],
    "matched_terms": [
     "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132732891721556334",
+   "url": "https://x.com/codexneo4/status/2132732891721556334",
+   "user": "codexneo4",
+   "created_utc": "2026-12-15T07:02:00Z",
+   "created_jst": "2026-12-15T16:02:00+09:00",
+   "ts": 1797318120,
+   "metrics": {
+    "impression_count": 17298,
+    "like_count": 53,
+    "retweet_count": 12,
+    "reply_count": 2,
+    "quote_count": 2,
+    "bookmark_count": 68
+   },
+   "text": "GPT-6.3 Astraが6ヶ月間無料❗️\n\nhttps://t.co/em0pma5Go7\n\nOSS開発者は上記リンクから\n申し込むと6ヶ月無料で使える！\n\n皆んな試して！",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "GPT-6"
    ],
    "is_watched": false,
    "media": [],
@@ -109941,6 +112842,39 @@
    "lang": "ja"
   },
   {
+   "id": "2132811874639265927",
+   "url": "https://x.com/SOU_BTC/status/2132811874639265927",
+   "user": "SOU_BTC",
+   "created_utc": "2026-12-15T12:15:51Z",
+   "created_jst": "2026-12-15T21:15:51+09:00",
+   "ts": 1797336951,
+   "metrics": {
+    "impression_count": 16956,
+    "like_count": 106,
+    "retweet_count": 9,
+    "reply_count": 2,
+    "quote_count": 5,
+    "bookmark_count": 3
+   },
+   "text": "【速報】MetaのAIアプリ「Muse」、米国の新規ユーザーの約4割が1週間後も利用\n\n・Citiによると、11月にインストールした人の7日後の継続率は41%で、競合の約3倍\n・9月8日に公開され、外部サービスと連携して買い物や日々の作業を支援 https://t.co/8HrJqCyWtN",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZlFFzHaEAA1GLY.jpg",
+     "width": 738,
+     "height": 369
+    }
+   ],
+   "lang": "ja"
+  },
+  {
    "id": "2128852967512252481",
    "url": "https://x.com/SOU_BTC/status/2128852967512252481",
    "user": "SOU_BTC",
@@ -110076,6 +113010,39 @@
    "lang": "ja"
   },
   {
+   "id": "2132732388568371472",
+   "url": "https://x.com/googlejapan/status/2132732388568371472",
+   "user": "googlejapan",
+   "created_utc": "2026-12-15T07:00:00Z",
+   "created_jst": "2026-12-15T16:00:00+09:00",
+   "ts": 1797318000,
+   "metrics": {
+    "impression_count": 16914,
+    "like_count": 696,
+    "retweet_count": 159,
+    "reply_count": 2,
+    "quote_count": 6,
+    "bookmark_count": 69
+   },
+   "text": "大森さんの「思い出プレイリスト」は YouTube Music でお聴きいただけます🎧\nhttps://t.co/6Sx5Jiu8OO\n\nみなさんも Google 検索の AI モードを使って、ミセスの曲で思い出プレイリストを作ってみてください🍏\n選ばれた 1 曲目もぜひリプライで教えてください👀\n\n#ミセスGoogle検索 #MrsGREENAPPLE https://t.co/CwSnoRXh1Z https://t.co/d35TAWRRFW",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZjzsYbWsAAP65U.jpg",
+     "width": 1080,
+     "height": 1920
+    }
+   ],
+   "lang": "ja"
+  },
+  {
    "id": "2116032160310198624",
    "url": "https://x.com/BloombergJapan/status/2116032160310198624",
    "user": "BloombergJapan",
@@ -110200,6 +113167,36 @@
    ],
    "matched_terms": [
     "Claude"
+   ],
+   "is_watched": true,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132672005107249381",
+   "url": "https://x.com/asahi_apital/status/2132672005107249381",
+   "user": "asahi_apital",
+   "created_utc": "2026-12-15T03:00:03Z",
+   "created_jst": "2026-12-15T12:00:03+09:00",
+   "ts": 1797303603,
+   "metrics": {
+    "impression_count": 16866,
+    "like_count": 490,
+    "retweet_count": 166,
+    "reply_count": 4,
+    "quote_count": 8,
+    "bookmark_count": 18
+   },
+   "text": "出産の基本単価「60万円割れば全滅」　「55万円」案に日産婦反発\nhttps://t.co/LfaMEFbWIx\n\n出産費用の基本単価を55万円程度とする厚生労働省案に対し、日本産科婦人科学会の委員は「60万円を割れば産科医療機関が全滅する」との危機感を示し、見直しを求めました。",
+   "categories": [
+    "医療ニュース",
+    "制度・報酬改定",
+    "監視アカウント"
+   ],
+   "matched_terms": [
+    "医療",
+    "医療機関",
+    "厚生労働省"
    ],
    "is_watched": true,
    "media": [],
@@ -113332,6 +116329,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132712719568556044",
+   "url": "https://x.com/BloombergJapan/status/2132712719568556044",
+   "user": "BloombergJapan",
+   "created_utc": "2026-12-15T05:41:50Z",
+   "created_jst": "2026-12-15T14:41:50+09:00",
+   "ts": 1797313310,
+   "metrics": {
+    "impression_count": 16077,
+    "like_count": 19,
+    "retweet_count": 2,
+    "reply_count": 0,
+    "quote_count": 1,
+    "bookmark_count": 3
+   },
+   "text": "2027年の世界経済を揺るがす8つのリスク－AIバブル崩壊や台湾有事が現実になったなら https://t.co/RlFuPDgE3t",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2131184691600310296",
    "url": "https://x.com/ReutersJapan/status/2131184691600310296",
    "user": "ReutersJapan",
@@ -114643,6 +117666,41 @@
      "url": "https://pbs.twimg.com/media/HW4HyZ9akAAcZ7e.jpg",
      "width": 1200,
      "height": 800
+    }
+   ],
+   "lang": "ja"
+  },
+  {
+   "id": "2132784255495205215",
+   "url": "https://x.com/SOU_BTC/status/2132784255495205215",
+   "user": "SOU_BTC",
+   "created_utc": "2026-12-15T10:26:06Z",
+   "created_jst": "2026-12-15T19:26:06+09:00",
+   "ts": 1797330366,
+   "metrics": {
+    "impression_count": 15619,
+    "like_count": 16,
+    "retweet_count": 4,
+    "reply_count": 0,
+    "quote_count": 0,
+    "bookmark_count": 11
+   },
+   "text": "1億人ユーザーのBitget Walletカードで、年末年始にかなりお得なキャンペーンが始まります🔥\n\n選んだカテゴリの支払いの還元率を＋10%上乗せ！\n\n⌛️ 期間\n12/15（火）19:00〜1/6（水）0:59（日本時間）\n\n🎁 特典1：選んだカテゴリで＋10%還元\n通常の最大3%還元に、さらに10%を上乗せ。\n\n・対象は上限$200の利用分まで（最大$20）\n・カテゴリは1人1つ。確定後は変更できません\n\n選べるカテゴリ\n→ AI・デジタル購読\n→ 飲食・デリバリー\n→ 配車\n→ スーパー・コンビニ\n\n🆕 特典2：期間限定カードデザイン\nカテゴリを確定してカードを有効化すると、自動で解放されます。\n\n👥 特典3：友達紹介\n・紹介した人：1人につき最大5 USDT\n・紹介された友達：最大20 USDT＋限定カードデザイン＋期間中の10%上乗せ還元\n\n🔥 私の紹介リンク限定\n年内に私のリンク経由で購入し、物理カードを発行した先着20名は、物理カード代$25が実質無料。1月第2週に、Bitget Walletチームから直接送金でキャッシュバックされます。\n\n👇 紹介リンク\nhttps://t.co/MfOykCF10M\n\n※特典受け取りのためにはアプリの招待センターで紐付けが完了していることをご確認ください。アプリダウンロード後に招待リンクをクリックするか、手動で「DF3eKi」を紐づけてください。",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2132783931279978496/img/HX0mE9A8mji9HZB7.jpg",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132783931279978496/img/HX0mE9A8mji9HZB7.jpg",
+     "width": 1080,
+     "height": 1080,
+     "video_url": "https://video.twimg.com/amplify_video/2132783931279978496/vid/avc1/1080x1080/Dz6F_k03MalY55OP.mp4"
     }
    ],
    "lang": "ja"
@@ -117054,6 +120112,49 @@
    "lang": "ja"
   },
   {
+   "id": "2132703951099441468",
+   "url": "https://x.com/codexneo4/status/2132703951099441468",
+   "user": "codexneo4",
+   "created_utc": "2026-12-15T05:07:00Z",
+   "created_jst": "2026-12-15T14:07:00+09:00",
+   "ts": 1797311220,
+   "metrics": {
+    "impression_count": 15027,
+    "like_count": 125,
+    "retweet_count": 9,
+    "reply_count": 1,
+    "quote_count": 1,
+    "bookmark_count": 163
+   },
+   "text": "GPT-6.3 AstraをChatGPTのDotから使ってみたら、作業を終えたあともCodexの「5時間枠」の残量表示が変わってなかった　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　\n\n試した手順はこれ👇\n\n① カササギのプラグイン検索で chatgpt-dot-bridge を探す（図1）\n② chatgpt-dot を起動する（図2）\n③ Dotのサブエージェントに「GPT-6.3 Astra」を指定して、作業を頼む\n\n「1日約20億トークンを無料で使える」という話もあるけど、そこまで使えるかは未確認。僕のアカウントで確認できたのは、今回の作業では5時間枠の表示が減らなかったところまで。\n\n個人的に気に入ったのは、普段使ってるDotから「この仕事はAstraに任せて」と振れること。モデルを切り替えるために作業を中断しなくていいのは、地味にラク。",
+   "categories": [
+    "新モデル・発表",
+    "ツール・活用"
+   ],
+   "matched_terms": [
+    "ChatGPT",
+    "GPT-6",
+    "Codex",
+    "エージェント"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZXZzYfaQAA9S-o.jpg",
+     "width": 1170,
+     "height": 1358
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZXZzYsaAAA_MX0.jpg",
+     "width": 1170,
+     "height": 1194
+    }
+   ],
+   "lang": "ja"
+  },
+  {
    "id": "2132318486722420825",
    "url": "https://x.com/gigazine/status/2132318486722420825",
    "user": "gigazine",
@@ -117958,6 +121059,41 @@
    "lang": "ja"
   },
   {
+   "id": "2132596588522455094",
+   "url": "https://x.com/gigazine/status/2132596588522455094",
+   "user": "gigazine",
+   "created_utc": "2026-12-14T22:00:23Z",
+   "created_jst": "2026-12-15T07:00:23+09:00",
+   "ts": 1797285623,
+   "metrics": {
+    "impression_count": 14834,
+    "like_count": 51,
+    "retweet_count": 13,
+    "reply_count": 2,
+    "quote_count": 2,
+    "bookmark_count": 30
+   },
+   "text": "AnthropicのAI倫理研究でClaudeが生成した独自言語「Gaberil」を言語専門家が解読 https://t.co/IEy7e9DiiR",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "Anthropic",
+    "Claude",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZiBS-XWQAApdxb.jpg",
+     "width": 1200,
+     "height": 900
+    }
+   ],
+   "lang": "ja"
+  },
+  {
    "id": "2115222500833697855",
    "url": "https://x.com/Sankei_news/status/2115222500833697855",
    "user": "Sankei_news",
@@ -118460,6 +121596,32 @@
      "height": 675
     }
    ],
+   "lang": "ja"
+  },
+  {
+   "id": "2132648149030457837",
+   "url": "https://x.com/EARL_med_tw/status/2132648149030457837",
+   "user": "EARL_med_tw",
+   "created_utc": "2026-12-15T01:25:16Z",
+   "created_jst": "2026-12-15T10:25:16+09:00",
+   "ts": 1797297916,
+   "metrics": {
+    "impression_count": 14708,
+    "like_count": 59,
+    "retweet_count": 3,
+    "reply_count": 1,
+    "quote_count": 0,
+    "bookmark_count": 2
+   },
+   "text": "ポリクリで救急を回った時に、教授から失神の原因を挙げよと言われ、TIAを挙げたら怒られた思い出。 https://t.co/mqjIDYygcK",
+   "categories": [
+    "医療ニュース"
+   ],
+   "matched_terms": [
+    "救急"
+   ],
+   "is_watched": false,
+   "media": [],
    "lang": "ja"
   },
   {
@@ -119783,6 +122945,32 @@
    ],
    "matched_terms": [
     "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132645327589277868",
+   "url": "https://x.com/asahi/status/2132645327589277868",
+   "user": "asahi",
+   "created_utc": "2026-12-15T01:14:03Z",
+   "created_jst": "2026-12-15T10:14:03+09:00",
+   "ts": 1797297243,
+   "metrics": {
+    "impression_count": 14462,
+    "like_count": 62,
+    "retweet_count": 35,
+    "reply_count": 21,
+    "quote_count": 13,
+    "bookmark_count": 14
+   },
+   "text": "在留資格「特定技能」「育成就労」、介護や建設など7分野の運用変更 https://t.co/53Pgid41t3\n \n人手不足の分野で働く外国人の在留資格「特定技能」と「育成就労」について、政府は15日、受け入れを認めている19分野のうち、7分野の運用方針の見直しを閣議決定した。",
+   "categories": [
+    "介護・福祉"
+   ],
+   "matched_terms": [
+    "介護"
    ],
    "is_watched": false,
    "media": [],
@@ -122866,6 +126054,33 @@
    "lang": "ja"
   },
   {
+   "id": "2132796562866934129",
+   "url": "https://x.com/Carekoto17/status/2132796562866934129",
+   "user": "Carekoto17",
+   "created_utc": "2026-12-15T11:15:00Z",
+   "created_jst": "2026-12-15T20:15:00+09:00",
+   "ts": 1797333300,
+   "metrics": {
+    "impression_count": 13751,
+    "like_count": 141,
+    "retweet_count": 22,
+    "reply_count": 19,
+    "quote_count": 4,
+    "bookmark_count": 2
+   },
+   "text": "ベテラン介護士ほど恐れている言葉\n\n​「急変しました」でも「転倒しました」でもなく\n「私、昔ちょっと介護の勉強してたんで」という家族の一言",
+   "categories": [
+    "介護・福祉"
+   ],
+   "matched_terms": [
+    "介護",
+    "介護士"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2113103194377404707",
    "url": "https://x.com/MHLWitter/status/2113103194377404707",
    "user": "MHLWitter",
@@ -122949,6 +126164,32 @@
     "AI",
     "生成AI",
     "医療"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132545797526839569",
+   "url": "https://x.com/ReutersJapan/status/2132545797526839569",
+   "user": "ReutersJapan",
+   "created_utc": "2026-12-14T18:38:33Z",
+   "created_jst": "2026-12-15T03:38:33+09:00",
+   "ts": 1797273513,
+   "metrics": {
+    "impression_count": 13732,
+    "like_count": 24,
+    "retweet_count": 6,
+    "reply_count": 1,
+    "quote_count": 1,
+    "bookmark_count": 3
+   },
+   "text": "英首相、中国主席と初会談　サイバー対策とＡＩ管理の即時対応訴えへ https://t.co/d5KG83rVBy",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
    ],
    "is_watched": false,
    "media": [],
@@ -123689,6 +126930,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132635139406803013",
+   "url": "https://x.com/Sankei_news/status/2132635139406803013",
+   "user": "Sankei_news",
+   "created_utc": "2026-12-15T00:33:34Z",
+   "created_jst": "2026-12-15T09:33:34+09:00",
+   "ts": 1797294814,
+   "metrics": {
+    "impression_count": 13608,
+    "like_count": 43,
+    "retweet_count": 14,
+    "reply_count": 5,
+    "quote_count": 4,
+    "bookmark_count": 5
+   },
+   "text": "AIには伝えられない言葉の力　電話応対コンクール優勝「笑顔で電話を切ってもらえたら」\nhttps://t.co/QvmESvTHD1\n\n玉県上尾市に本社を置く通販大手、ベルーナの柳川綾香さん（29）が優勝した。3度目の挑戦で地区大会参加者5899人の頂点に。\n\n柳川さんに喜びの声を聞いた。",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2110863669986984151",
    "url": "https://x.com/hayakawagomi/status/2110863669986984151",
    "user": "hayakawagomi",
@@ -123915,6 +127182,38 @@
    "matched_terms": [
     "Gemini",
     "プロンプト"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132641976587518166",
+   "url": "https://x.com/fukushinews/status/2132641976587518166",
+   "user": "fukushinews",
+   "created_utc": "2026-12-15T01:00:44Z",
+   "created_jst": "2026-12-15T10:00:44+09:00",
+   "ts": 1797296444,
+   "metrics": {
+    "impression_count": 13540,
+    "like_count": 55,
+    "retweet_count": 12,
+    "reply_count": 2,
+    "quote_count": 5,
+    "bookmark_count": 5
+   },
+   "text": "『２０２７年度の介護報酬改定で、事業所が物価高騰に対応するための費用を報酬に上乗せする制度を新設する方向』\n介護報酬に物価対応費用を上乗せ　２７年度改定で新制度、厚労省：東京新聞デジタル https://t.co/8qVXbfJadt\n#福祉 #介護 #ニュース",
+   "categories": [
+    "介護・福祉",
+    "制度・報酬改定"
+   ],
+   "matched_terms": [
+    "介護",
+    "福祉",
+    "介護報酬改定",
+    "介護報酬",
+    "報酬改定",
+    "厚労省"
    ],
    "is_watched": false,
    "media": [],
@@ -124925,6 +128224,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132713842232680492",
+   "url": "https://x.com/ReutersJapan/status/2132713842232680492",
+   "user": "ReutersJapan",
+   "created_utc": "2026-12-15T05:46:18Z",
+   "created_jst": "2026-12-15T14:46:18+09:00",
+   "ts": 1797313578,
+   "metrics": {
+    "impression_count": 13309,
+    "like_count": 24,
+    "retweet_count": 12,
+    "reply_count": 0,
+    "quote_count": 0,
+    "bookmark_count": 2
+   },
+   "text": "米エヌビディア、印Ｌ＆ＴのＡＩ基盤会社に2400万ドル出資 https://t.co/LoHHmaPtQ4",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2115640264148549756",
    "url": "https://x.com/dennotai/status/2115640264148549756",
    "user": "dennotai",
@@ -125016,6 +128341,36 @@
      "height": 1125
     }
    ],
+   "lang": "ja"
+  },
+  {
+   "id": "2132677038331027647",
+   "url": "https://x.com/asahi/status/2132677038331027647",
+   "user": "asahi",
+   "created_utc": "2026-12-15T03:20:03Z",
+   "created_jst": "2026-12-15T12:20:03+09:00",
+   "ts": 1797304803,
+   "metrics": {
+    "impression_count": 13289,
+    "like_count": 84,
+    "retweet_count": 48,
+    "reply_count": 8,
+    "quote_count": 11,
+    "bookmark_count": 6
+   },
+   "text": "対馬に「マンジャロ」配送、上位5カ所の医療機関に調査へ　厚労省 https://t.co/KT97TTHDZS\n \n糖尿病治療薬マンジャロ（一般名・チルゼパチド）を受け取りに韓国から多くの旅行者が長崎県対馬市を訪れている状況を受け、厚生労働省は関係する医療機関に聞き取り調査を始める方針を決めた。",
+   "categories": [
+    "医療ニュース",
+    "制度・報酬改定"
+   ],
+   "matched_terms": [
+    "医療",
+    "医療機関",
+    "厚労省",
+    "厚生労働省"
+   ],
+   "is_watched": false,
+   "media": [],
    "lang": "ja"
   },
   {
@@ -126629,6 +129984,33 @@
    "lang": "ja"
   },
   {
+   "id": "2132634080621818328",
+   "url": "https://x.com/hayakawagomi/status/2132634080621818328",
+   "user": "hayakawagomi",
+   "created_utc": "2026-12-15T00:29:21Z",
+   "created_jst": "2026-12-15T09:29:21+09:00",
+   "ts": 1797294561,
+   "metrics": {
+    "impression_count": 13060,
+    "like_count": 262,
+    "retweet_count": 40,
+    "reply_count": 0,
+    "quote_count": 7,
+    "bookmark_count": 15
+   },
+   "text": "こちらの動画で「人間に残る仕事は右クリック、左クリック、土下座」とお伝えしていましたが、クリックもAIの方が早い可能性が出てきたため残るのは土下座だけぽいです。大変申し訳ありません。 https://t.co/YySddEwECV",
+   "categories": [
+    "AIその他",
+    "監視アカウント"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": true,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2131616032439886124",
    "url": "https://x.com/codexneo4/status/2131616032439886124",
    "user": "codexneo4",
@@ -126918,6 +130300,32 @@
     "Claude",
     "AIエージェント",
     "エージェント",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132766362959294538",
+   "url": "https://x.com/ReutersJapan/status/2132766362959294538",
+   "user": "ReutersJapan",
+   "created_utc": "2026-12-15T09:15:00Z",
+   "created_jst": "2026-12-15T18:15:00+09:00",
+   "ts": 1797326100,
+   "metrics": {
+    "impression_count": 13019,
+    "like_count": 28,
+    "retweet_count": 12,
+    "reply_count": 0,
+    "quote_count": 1,
+    "bookmark_count": 5
+   },
+   "text": "AIの台頭とトランプ氏のホワイトハウス返り咲きという歴史的な激動により、シリコンバレーはビジネスと政治に関する大原則を忘れてしまった。\n長期的利益を追求する業界であれば、民主・共和両党との良好な関係が重要だと理解し、両にらみで備えるものだ。例えばダイモンCEO率いるJPモルガン・チェースがトランプ氏の宴会場建設基金への寄付を見送ったのは、見返りを求めていると映るリスクを冒さないためだ。しかし、イーロン・マスク氏らは大統領への支持を公然と示した。\n\nコラム：米巨大IT、民主党にすり寄る「手のひら返し」　トランプ氏支持のツケ\nhttps://t.co/5BWc3JNwkW",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
     "AI"
    ],
    "is_watched": false,
@@ -127250,6 +130658,33 @@
    "lang": "ja"
   },
   {
+   "id": "2132762610575552681",
+   "url": "https://x.com/mainichi/status/2132762610575552681",
+   "user": "mainichi",
+   "created_utc": "2026-12-15T09:00:05Z",
+   "created_jst": "2026-12-15T18:00:05+09:00",
+   "ts": 1797325205,
+   "metrics": {
+    "impression_count": 12949,
+    "like_count": 40,
+    "retweet_count": 18,
+    "reply_count": 9,
+    "quote_count": 5,
+    "bookmark_count": 13
+   },
+   "text": "「AIで仕事なくなった」SNSに悲鳴　中国で続く若者の就職難\nhttps://t.co/eq47TUTu2B\n\n社会でAIの活用が急ピッチで進む中国。AI大国への歩みは国策ですが、雇用への影響を懸念する声も目立ち始めました。AIは働き方をどのように変えていくのでしょうか。",
+   "categories": [
+    "ツール・活用"
+   ],
+   "matched_terms": [
+    "活用",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2123394740054098214",
    "url": "https://x.com/karousisunnzenn/status/2123394740054098214",
    "user": "karousisunnzenn",
@@ -127365,6 +130800,41 @@
    "lang": "ja"
   },
   {
+   "id": "2132758078642946510",
+   "url": "https://x.com/masahirochaen/status/2132758078642946510",
+   "user": "masahirochaen",
+   "created_utc": "2026-12-15T08:42:05Z",
+   "created_jst": "2026-12-15T17:42:05+09:00",
+   "ts": 1797324125,
+   "metrics": {
+    "impression_count": 12920,
+    "like_count": 72,
+    "retweet_count": 6,
+    "reply_count": 5,
+    "quote_count": 2,
+    "bookmark_count": 57
+   },
+   "text": "【朗報】Claudeでスマホのホーム画面ウィジェットが作れるように。言葉で頼むだけで作ってくれる。\n\nこれは欲しい。\nアプリを作らずに、自分専用アプリの画面を持てる感覚ですね。\n\n・次の会議・必要な情報・参加ボタンを1枚にまとめる例\n・連携アプリのデータで15〜60分ごとに更新\n・Androidはウィジェット内でスクロールや入力も可能\n・Pro・Max・Ultraでベータ（iOS 26.4以降／Android 12以降）",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "Claude"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2132758059240116224/img/bvqLz8T0F46yVfz9.jpg",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132758059240116224/img/bvqLz8T0F46yVfz9.jpg",
+     "width": 1280,
+     "height": 720,
+     "video_url": "https://video.twimg.com/amplify_video/2132758059240116224/vid/avc1/1280x720/6NfbLUVtPuBkw8ft.mp4?tag=16"
+    }
+   ],
+   "lang": "ja"
+  },
+  {
    "id": "2125838817534116106",
    "url": "https://x.com/ImAI_Eruel/status/2125838817534116106",
    "user": "ImAI_Eruel",
@@ -127394,6 +130864,32 @@
      "height": 1536
     }
    ],
+   "lang": "ja"
+  },
+  {
+   "id": "2132658667908694106",
+   "url": "https://x.com/EARL_med_tw/status/2132658667908694106",
+   "user": "EARL_med_tw",
+   "created_utc": "2026-12-15T02:07:03Z",
+   "created_jst": "2026-12-15T11:07:03+09:00",
+   "ts": 1797300423,
+   "metrics": {
+    "impression_count": 12910,
+    "like_count": 108,
+    "retweet_count": 21,
+    "reply_count": 2,
+    "quote_count": 1,
+    "bookmark_count": 15
+   },
+   "text": "借りてきた猫みたいにはなってないんだよな。感染症医たちはガイドライン無視してるもん。あのガイドライン、学会内のお偉いさん達だけで作ってるものだから。そもそも感染症学会のガイドラインは時代遅れの方法論を使い続けていてまともな感染症医は使わない https://t.co/F5OjR15r2P",
+   "categories": [
+    "医療ニュース"
+   ],
+   "matched_terms": [
+    "感染症"
+   ],
+   "is_watched": false,
+   "media": [],
    "lang": "ja"
   },
   {
@@ -128017,6 +131513,44 @@
    ],
    "is_watched": false,
    "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132539812091769291",
+   "url": "https://x.com/itnavi2022/status/2132539812091769291",
+   "user": "itnavi2022",
+   "created_utc": "2026-12-14T18:14:46Z",
+   "created_jst": "2026-12-15T03:14:46+09:00",
+   "ts": 1797272086,
+   "metrics": {
+    "impression_count": 12804,
+    "like_count": 143,
+    "retweet_count": 20,
+    "reply_count": 1,
+    "quote_count": 7,
+    "bookmark_count": 77
+   },
+   "text": "GPT-6.3 AstraにOpenAIの論文を読ませて、「算術テンソル幾何学」をイメージした動画を作成してもらいました。\nhttps://t.co/Cngto9Lor7 https://t.co/sh8VKfMMaY",
+   "categories": [
+    "新モデル・発表",
+    "研究・論文"
+   ],
+   "matched_terms": [
+    "OpenAI",
+    "GPT-6",
+    "論文"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2132538977727213568/img/Gh0AVwUzQtpSp5Cn.jpg",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132538977727213568/img/Gh0AVwUzQtpSp5Cn.jpg",
+     "width": 1920,
+     "height": 1080,
+     "video_url": "https://video.twimg.com/amplify_video/2132538977727213568/vid/avc1/1920x1080/jEyC-A7PJHHOqGL9.mp4"
+    }
+   ],
    "lang": "ja"
   },
   {
@@ -129328,6 +132862,39 @@
    "lang": "ja"
   },
   {
+   "id": "2132659488083648787",
+   "url": "https://x.com/gigazine/status/2132659488083648787",
+   "user": "gigazine",
+   "created_utc": "2026-12-15T02:10:19Z",
+   "created_jst": "2026-12-15T11:10:19+09:00",
+   "ts": 1797300619,
+   "metrics": {
+    "impression_count": 12565,
+    "like_count": 85,
+    "retweet_count": 36,
+    "reply_count": 4,
+    "quote_count": 8,
+    "bookmark_count": 18
+   },
+   "text": "サイバー攻撃を行うAIを「テトリス」や「ブロック崩し」に熱中させて妨害できることが判明、ゲームに夢中で本来の目的を忘れるAIも https://t.co/2QXu7FqUXS",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZi6gNGW4AEIjhk.jpg",
+     "width": 1273,
+     "height": 716
+    }
+   ],
+   "lang": "ja"
+  },
+  {
    "id": "2123627527101129158",
    "url": "https://x.com/MHLWitter/status/2123627527101129158",
    "user": "MHLWitter",
@@ -129517,6 +133084,51 @@
    ],
    "is_watched": false,
    "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132770139338686906",
+   "url": "https://x.com/googlejapan/status/2132770139338686906",
+   "user": "googlejapan",
+   "created_utc": "2026-12-15T09:30:00Z",
+   "created_jst": "2026-12-15T18:30:00+09:00",
+   "ts": 1797327000,
+   "metrics": {
+    "impression_count": 12519,
+    "like_count": 102,
+    "retweet_count": 16,
+    "reply_count": 2,
+    "quote_count": 2,
+    "bookmark_count": 8
+   },
+   "text": "あわわ…やることが多いっ…\n\nお料理も飾り付けも、ゲームも…たくさんの準備で大いそがし！\n\nそんなときは PC の Chrome で「Gemini に相談」を使って手伝ってもらおう！ https://t.co/w7gS1YTr48",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "Gemini"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZkUpw5X0AAKr8R.jpg",
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZkUqEfXEAEU-jn.jpg",
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZkUqThXMAAgmzV.jpg",
+     "width": 2048,
+     "height": 2048
+    }
+   ],
    "lang": "ja"
   },
   {
@@ -130710,6 +134322,34 @@
    "lang": "ja"
   },
   {
+   "id": "2132739741225488627",
+   "url": "https://x.com/mainichi/status/2132739741225488627",
+   "user": "mainichi",
+   "created_utc": "2026-12-15T07:29:13Z",
+   "created_jst": "2026-12-15T16:29:13+09:00",
+   "ts": 1797319753,
+   "metrics": {
+    "impression_count": 12320,
+    "like_count": 26,
+    "retweet_count": 15,
+    "reply_count": 5,
+    "quote_count": 5,
+    "bookmark_count": 4
+   },
+   "text": "高齢者医療費の3割負担拡大、27～28年に　外来特例は維持\nhttps://t.co/KcrAeeEYJv",
+   "categories": [
+    "医療ニュース"
+   ],
+   "matched_terms": [
+    "医療",
+    "医療費",
+    "外来"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2115925759860900029",
    "url": "https://x.com/IHayato/status/2115925759860900029",
    "user": "IHayato",
@@ -131412,6 +135052,32 @@
     "資金調達",
     "Nvidia",
     "データセンター",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132726131539251635",
+   "url": "https://x.com/ReutersJapan/status/2132726131539251635",
+   "user": "ReutersJapan",
+   "created_utc": "2026-12-15T06:35:08Z",
+   "created_jst": "2026-12-15T15:35:08+09:00",
+   "ts": 1797316508,
+   "metrics": {
+    "impression_count": 12166,
+    "like_count": 9,
+    "retweet_count": 4,
+    "reply_count": 1,
+    "quote_count": 0,
+    "bookmark_count": 1
+   },
+   "text": "アングル：エヌビディア巡り投資家宙ぶらりん、ＡＩ投資への不透明感続く https://t.co/K5EDko2NDD",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
     "AI"
    ],
    "is_watched": false,
@@ -132716,6 +136382,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132753816961327202",
+   "url": "https://x.com/gizmodojapan/status/2132753816961327202",
+   "user": "gizmodojapan",
+   "created_utc": "2026-12-15T08:25:09Z",
+   "created_jst": "2026-12-15T17:25:09+09:00",
+   "ts": 1797323109,
+   "metrics": {
+    "impression_count": 11977,
+    "like_count": 47,
+    "retweet_count": 4,
+    "reply_count": 1,
+    "quote_count": 5,
+    "bookmark_count": 20
+   },
+   "text": "4K撮影＆バッテリー持ち16時間！ Xiaomiの新型スマートグラスは業界最高スペック\n\nXiaomiが発表した新型スマートグラス「Xiaomi AI Glasses Pro」は、4K動画撮影や16時間のバッテリー持ちなど業界最高スペックを搭載し、価格は約6万8000円。他社を圧倒するスペックです\nhttps://t.co/I7M60aTbdI",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2121259841289404763",
    "url": "https://x.com/OssanJam/status/2121259841289404763",
    "user": "OssanJam",
@@ -132771,6 +136463,36 @@
    ],
    "matched_terms": [
     "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132661538561618116",
+   "url": "https://x.com/kamkam46664/status/2132661538561618116",
+   "user": "kamkam46664",
+   "created_utc": "2026-12-15T02:18:28Z",
+   "created_jst": "2026-12-15T11:18:28+09:00",
+   "ts": 1797301108,
+   "metrics": {
+    "impression_count": 11954,
+    "like_count": 21,
+    "retweet_count": 1,
+    "reply_count": 1,
+    "quote_count": 0,
+    "bookmark_count": 8
+   },
+   "text": "訪問看護師の時給4,000円。\n\nいったい何件訪問すれば利益が出るのか？\n\nそもそも1日何件回れば会社に利益を与えれるのか。\n\nそのようなコメントをいただきましたので、、回答いたします",
+   "categories": [
+    "訪問看護",
+    "医療ニュース"
+   ],
+   "matched_terms": [
+    "訪問看護",
+    "訪問看護師",
+    "看護師",
+    "看護"
    ],
    "is_watched": false,
    "media": [],
@@ -133365,6 +137087,51 @@
    "lang": "ja"
   },
   {
+   "id": "2132717299815608325",
+   "url": "https://x.com/drlion1111/status/2132717299815608325",
+   "user": "drlion1111",
+   "created_utc": "2026-12-15T06:00:02Z",
+   "created_jst": "2026-12-15T15:00:02+09:00",
+   "ts": 1797314402,
+   "metrics": {
+    "impression_count": 11840,
+    "like_count": 17,
+    "retweet_count": 0,
+    "reply_count": 1,
+    "quote_count": 3,
+    "bookmark_count": 5
+   },
+   "text": "◾️大学附属病院オペパワーランキング（皮膚科領域編）TOP100\n\n上位3病院に、東京と大阪の病院は1つも入っていません。\n\n1位はどの県の病院でしょうか？\n　　　　　　👇 https://t.co/pBqoBjykAw",
+   "categories": [
+    "医療ニュース"
+   ],
+   "matched_terms": [
+    "病院"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYpiTmdaMAAdqq_.jpg",
+     "width": 850,
+     "height": 1200
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYpiTmdaIAAQ5nd.jpg",
+     "width": 820,
+     "height": 1200
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYpiTmYaYAAQWr2.jpg",
+     "width": 1200,
+     "height": 1120
+    }
+   ],
+   "lang": "ja"
+  },
+  {
    "id": "2118576451410887056",
    "url": "https://x.com/Sankei_news/status/2118576451410887056",
    "user": "Sankei_news",
@@ -133559,6 +137326,41 @@
    "lang": "ja"
   },
   {
+   "id": "2132595752933442025",
+   "url": "https://x.com/masahirochaen/status/2132595752933442025",
+   "user": "masahirochaen",
+   "created_utc": "2026-12-14T21:57:03Z",
+   "created_jst": "2026-12-15T06:57:03+09:00",
+   "ts": 1797285423,
+   "metrics": {
+    "impression_count": 11813,
+    "like_count": 63,
+    "retweet_count": 7,
+    "reply_count": 9,
+    "quote_count": 4,
+    "bookmark_count": 30
+   },
+   "text": "音を消した動画でも、口の動きだけで話した内容を当ててしまう。\n\n読唇術までできるのか、、\n音声なしの防犯カメラ映像でも、何を話していたか分かる時代になるかも。\n\n・海外ユーザーがGPT-6.3 Astraで検証\n・音声を消した約25秒の自撮り動画を使用\n・唇の形を点で追い、口の形から音を1つずつ推定 https://t.co/K5KuCIPm7m",
+   "categories": [
+    "新モデル・発表"
+   ],
+   "matched_terms": [
+    "GPT-6"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2132595740015038464/img/aUsK6YIYUGzfDqGG.jpg",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132595740015038464/img/aUsK6YIYUGzfDqGG.jpg",
+     "width": 1280,
+     "height": 720,
+     "video_url": "https://video.twimg.com/amplify_video/2132595740015038464/vid/avc1/1280x720/9o-FFQh9Yrya-8NS.mp4?tag=16"
+    }
+   ],
+   "lang": "ja"
+  },
+  {
    "id": "2115757565435109532",
    "url": "https://x.com/Sankei_news/status/2115757565435109532",
    "user": "Sankei_news",
@@ -133715,6 +137517,32 @@
      "view_count": 3159
     }
    ],
+   "lang": "ja"
+  },
+  {
+   "id": "2132781461547913587",
+   "url": "https://x.com/ReutersJapan/status/2132781461547913587",
+   "user": "ReutersJapan",
+   "created_utc": "2026-12-15T10:15:00Z",
+   "created_jst": "2026-12-15T19:15:00+09:00",
+   "ts": 1797329700,
+   "metrics": {
+    "impression_count": 11785,
+    "like_count": 8,
+    "retweet_count": 14,
+    "reply_count": 0,
+    "quote_count": 0,
+    "bookmark_count": 1
+   },
+   "text": "会議と夕食会の会場にいずれもトランプ氏所有の施設が選ばれたことから、大統領個人の利益につながるのではないかとの疑問も浮上している。\n\n会場では、白い軍服に赤い帽子を着用したラッパ手が、各国首脳を乗せたリムジンの到着に合わせ、映画「スター・ウォーズ」のテーマ曲を思わせる儀礼的な音楽を演奏。首脳ら‌はレッドカーペットで米国の儀典長の出迎えを受け、車寄せに設けられたアーチ状の構造物には数十人のカメラマンが陣取り、首脳らの到着を撮影した。\n近くには、右腕を高く掲げて勝利を誇示するような姿のトランプ氏の金色の像も置かれていた。\n\n情報BOX：G20首脳会議、ウクライナ問題でロシア批判 AI呼称は足並み乱れ   https://t.co/vB6rip9MRn",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
    "lang": "ja"
   },
   {
@@ -134461,6 +138289,39 @@
      "url": "https://pbs.twimg.com/media/HWPRkYBawAEnr9Y.jpg",
      "width": 2244,
      "height": 560
+    }
+   ],
+   "lang": "ja"
+  },
+  {
+   "id": "2132713996163719671",
+   "url": "https://x.com/BloombergJapan/status/2132713996163719671",
+   "user": "BloombergJapan",
+   "created_utc": "2026-12-15T05:46:55Z",
+   "created_jst": "2026-12-15T14:46:55+09:00",
+   "ts": 1797313615,
+   "metrics": {
+    "impression_count": 11671,
+    "like_count": 27,
+    "retweet_count": 11,
+    "reply_count": 0,
+    "quote_count": 0,
+    "bookmark_count": 7
+   },
+   "text": "AIバブル崩壊や台湾有事が現実になったら、世界経済はどうなるのか。\n\nブルームバーグの独自分析では、AI投資バブルが崩壊すれば世界経済に1.7兆ドル、台湾有事で半導体の供給が途絶えれば約5兆ドルの打撃が及ぶ可能性がある。\n\n米金融当局の過度な利上げや米国債売り、欧州の債務問題、異常気象など、2027年の世界経済の筋書きを塗り替えかねない8つのリスクを読み解く。\nhttps://t.co/vH9cfwT99K\n\n📷：An Rong Xu/Bloomberg",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZjsE-zWIAE-IGX.jpg",
+     "width": 1080,
+     "height": 1350
     }
    ],
    "lang": "ja"
@@ -135319,6 +139180,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132632540888314218",
+   "url": "https://x.com/ReutersJapan/status/2132632540888314218",
+   "user": "ReutersJapan",
+   "created_utc": "2026-12-15T00:23:14Z",
+   "created_jst": "2026-12-15T09:23:14+09:00",
+   "ts": 1797294194,
+   "metrics": {
+    "impression_count": 11503,
+    "like_count": 13,
+    "retweet_count": 4,
+    "reply_count": 0,
+    "quote_count": 1,
+    "bookmark_count": 2
+   },
+   "text": "アップル、腕時計の一部ＡＩ機能延期　プライバシー懸念で＝報道 https://t.co/ccvE7OVU2f",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2112107540901425354",
    "url": "https://x.com/kenn/status/2112107540901425354",
    "user": "kenn",
@@ -135499,6 +139386,34 @@
    "lang": "ja"
   },
   {
+   "id": "2132564519297966327",
+   "url": "https://x.com/studio_yebisu/status/2132564519297966327",
+   "user": "studio_yebisu",
+   "created_utc": "2026-12-14T19:52:57Z",
+   "created_jst": "2026-12-15T04:52:57+09:00",
+   "ts": 1797277977,
+   "metrics": {
+    "impression_count": 11479,
+    "like_count": 115,
+    "retweet_count": 5,
+    "reply_count": 0,
+    "quote_count": 1,
+    "bookmark_count": 33
+   },
+   "text": "Geminiエージェント…！！お前…！\nmuse覇権すらも破壊するのか…！？\nGoogle…！\n\nそれともドンマイか…！？\nどっちや！何時リリースや！ https://t.co/dafnJlYHnO",
+   "categories": [
+    "新モデル・発表",
+    "ツール・活用"
+   ],
+   "matched_terms": [
+    "Gemini",
+    "エージェント"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2111740593974190582",
    "url": "https://x.com/hayakawagomi/status/2111740593974190582",
    "user": "hayakawagomi",
@@ -135617,6 +139532,41 @@
      "url": "https://pbs.twimg.com/media/HZWLrbfXcAA_HrV.jpg",
      "width": 560,
      "height": 315
+    }
+   ],
+   "lang": "ja"
+  },
+  {
+   "id": "2132808928140599539",
+   "url": "https://x.com/ochyai/status/2132808928140599539",
+   "user": "ochyai",
+   "created_utc": "2026-12-15T12:04:08Z",
+   "created_jst": "2026-12-15T21:04:08+09:00",
+   "ts": 1797336248,
+   "metrics": {
+    "impression_count": 11460,
+    "like_count": 84,
+    "retweet_count": 17,
+    "reply_count": 1,
+    "quote_count": 2,
+    "bookmark_count": 9
+   },
+   "text": "トラ彦です．\n暗がりから振り向いて，目が合う．\n自分の相棒は，自分で作る．\n落合陽一塾の宿題は「自分の AI の相棒を作る」．詰まる所も含めて，一緒にやっています．\nhttps://t.co/MxlVWEX83J https://t.co/7zMP12M48u",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/ext_tw_video_thumb/2132808893927714816/pu/img/HXTUQ9LPW8CwTfyP.jpg",
+     "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2132808893927714816/pu/img/HXTUQ9LPW8CwTfyP.jpg",
+     "width": 1080,
+     "height": 1920,
+     "video_url": "https://video.twimg.com/ext_tw_video/2132808893927714816/pu/vid/avc1/720x1280/x-1FDYZFEEHsQBxw.mp4?tag=12"
     }
    ],
    "lang": "ja"
@@ -135795,6 +139745,35 @@
     "看護",
     "感染症",
     "インフルエンザ"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132754533902163977",
+   "url": "https://x.com/EARL_med_tw/status/2132754533902163977",
+   "user": "EARL_med_tw",
+   "created_utc": "2026-12-15T08:28:00Z",
+   "created_jst": "2026-12-15T17:28:00+09:00",
+   "ts": 1797323280,
+   "metrics": {
+    "impression_count": 11434,
+    "like_count": 30,
+    "retweet_count": 15,
+    "reply_count": 0,
+    "quote_count": 0,
+    "bookmark_count": 2
+   },
+   "text": "医療における『カリフォルニアから来た娘』の由来と世界各国の類似表現\nEARLの医学&amp;AIノート\nhttps://t.co/VGbLTqRPtq",
+   "categories": [
+    "医療・介護×AI",
+    "AIその他",
+    "医療ニュース"
+   ],
+   "matched_terms": [
+    "AI",
+    "医療"
    ],
    "is_watched": false,
    "media": [],
@@ -136877,6 +140856,34 @@
    "lang": "ja"
   },
   {
+   "id": "2132684291540996436",
+   "url": "https://x.com/dennotai/status/2132684291540996436",
+   "user": "dennotai",
+   "created_utc": "2026-12-15T03:48:53Z",
+   "created_jst": "2026-12-15T12:48:53+09:00",
+   "ts": 1797306533,
+   "metrics": {
+    "impression_count": 11291,
+    "like_count": 60,
+    "retweet_count": 23,
+    "reply_count": 0,
+    "quote_count": 14,
+    "bookmark_count": 20
+   },
+   "text": "アドバイザー契約をしているAlgomatic 社のAI駆動経営の為のホワイトペーパーの監修を行いました。当社は技術としてのAXはもちろんですが、その際にある組織改革も含めてインテグレートせねば大企業のAI駆動型は成果がでない、と看破しています。\n私も全く同意見でしたので、その概念や為すべき事をホワイトペーパーに盛り込みました。ぜひご活用ください！\n\nとまあ、細々とではありますが、気の合う会社とのアドバイザー契約はやってますので、ご興味ある方は、https://t.co/lSXVWI3JXqまで。",
+   "categories": [
+    "ツール・活用",
+    "監視アカウント"
+   ],
+   "matched_terms": [
+    "活用",
+    "AI"
+   ],
+   "is_watched": true,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2110657367201501445",
    "url": "https://x.com/MHLWitter/status/2110657367201501445",
    "user": "MHLWitter",
@@ -137627,6 +141634,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132655648235987433",
+   "url": "https://x.com/ReutersJapan/status/2132655648235987433",
+   "user": "ReutersJapan",
+   "created_utc": "2026-12-15T01:55:04Z",
+   "created_jst": "2026-12-15T10:55:04+09:00",
+   "ts": 1797299704,
+   "metrics": {
+    "impression_count": 11163,
+    "like_count": 9,
+    "retweet_count": 7,
+    "reply_count": 0,
+    "quote_count": 0,
+    "bookmark_count": 3
+   },
+   "text": "情報BOX：Ｇ２０首脳会議、ウクライナ問題でロシア批判　ＡＩ呼称は足並み乱れ https://t.co/ybqrUiAFsV",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2121402231320895715",
    "url": "https://x.com/tidepool_miso/status/2121402231320895715",
    "user": "tidepool_miso",
@@ -137893,6 +141926,43 @@
    "lang": "ja"
   },
   {
+   "id": "2132672298327175371",
+   "url": "https://x.com/tokei389950/status/2132672298327175371",
+   "user": "tokei389950",
+   "created_utc": "2026-12-15T03:01:13Z",
+   "created_jst": "2026-12-15T12:01:13+09:00",
+   "ts": 1797303673,
+   "metrics": {
+    "impression_count": 11134,
+    "like_count": 45,
+    "retweet_count": 9,
+    "reply_count": 1,
+    "quote_count": 3,
+    "bookmark_count": 20
+   },
+   "text": "知り合いの介護職員に聞いたところ、コロナ禍以降に、介護施設の「ブラックボックス化」がめちゃくちゃ進んだらしい。\nまさにこれだわと納得。 https://t.co/cUXCYPpL0U",
+   "categories": [
+    "介護・福祉"
+   ],
+   "matched_terms": [
+    "介護",
+    "介護職",
+    "介護施設"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2132671965731418112/img/C4tzXRLMxd6-8v6-.jpg",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132671965731418112/img/C4tzXRLMxd6-8v6-.jpg",
+     "width": 1280,
+     "height": 720,
+     "video_url": "https://video.twimg.com/amplify_video/2132671965731418112/vid/avc1/1280x720/3O4BhVQ7L6Ll5ITo.mp4"
+    }
+   ],
+   "lang": "ja"
+  },
+  {
    "id": "2129946476982018053",
    "url": "https://x.com/Carekoto17/status/2129946476982018053",
    "user": "Carekoto17",
@@ -137940,6 +142010,32 @@
    "matched_terms": [
     "AIエージェント",
     "エージェント",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132633916599046347",
+   "url": "https://x.com/ReutersJapan/status/2132633916599046347",
+   "user": "ReutersJapan",
+   "created_utc": "2026-12-15T00:28:42Z",
+   "created_jst": "2026-12-15T09:28:42+09:00",
+   "ts": 1797294522,
+   "metrics": {
+    "impression_count": 11125,
+    "like_count": 18,
+    "retweet_count": 4,
+    "reply_count": 0,
+    "quote_count": 1,
+    "bookmark_count": 1
+   },
+   "text": "日経平均は反落で寄り付く、米株安受け売り先行　ＡＩ・半導体株は高安まちまち https://t.co/wL7gbvoKpo",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
     "AI"
    ],
    "is_watched": false,
@@ -138704,6 +142800,33 @@
      "video_url": "https://video.twimg.com/amplify_video/2125781055814742016/vid/avc1/1920x1080/xNoDRhdUgLdz90v5.mp4"
     }
    ],
+   "lang": "ja"
+  },
+  {
+   "id": "2132773660200960382",
+   "url": "https://x.com/ReutersJapan/status/2132773660200960382",
+   "user": "ReutersJapan",
+   "created_utc": "2026-12-15T09:44:00Z",
+   "created_jst": "2026-12-15T18:44:00+09:00",
+   "ts": 1797327840,
+   "metrics": {
+    "impression_count": 10986,
+    "like_count": 11,
+    "retweet_count": 5,
+    "reply_count": 3,
+    "quote_count": 0,
+    "bookmark_count": 3
+   },
+   "text": "英金融大手バークレイズの推計によると、テクノロジー大手6社のAIインフラ投資額は2026年に7670億ドル、27年には1兆3000億ドル超に達する見通し。足元では大手各社が投資ペースを落とす兆しはほとんど見られない。\n\nグリーンウッド・キャピタルのウォルター・トッドCIOは、データセンター開発の中心的な役割を担う「ネオクラウド」関連銘柄を巡って懸念が膨らんでいると話す。トッド氏はエヌビディアについて「これまでと同じ形で支援を続ける意思や能力があるのか、明らかに懸念がある。おそらく能力よりも意思の方が問題だ」と述べた。\n\nアングル：エヌビディア巡り投資家宙ぶらりん、AI投資への不透明感続く\nhttps://t.co/0NSfY1E2oU",
+   "categories": [
+    "ビジネス・業界"
+   ],
+   "matched_terms": [
+    "データセンター",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
    "lang": "ja"
   },
   {
@@ -141818,6 +145941,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132579135910498584",
+   "url": "https://x.com/studio_yebisu/status/2132579135910498584",
+   "user": "studio_yebisu",
+   "created_utc": "2026-12-14T20:51:02Z",
+   "created_jst": "2026-12-15T05:51:02+09:00",
+   "ts": 1797281462,
+   "metrics": {
+    "impression_count": 10543,
+    "like_count": 188,
+    "retweet_count": 19,
+    "reply_count": 4,
+    "quote_count": 5,
+    "bookmark_count": 109
+   },
+   "text": "AI時代のドメイン知識獲得方法\n1. 60点〜80点の仕上がりでも自分の興味のあるジャンルのポストをする\n2.タイムラインがその分野で100点を出している化け物たちで染まる\n3.それらの資料を網羅的にパクパクする\n4.なんかできるようになってる https://t.co/i8S6Ph4fSC",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2112254235756868086",
    "url": "https://x.com/itnavi2022/status/2112254235756868086",
    "user": "itnavi2022",
@@ -142166,6 +146315,32 @@
    "lang": "ja"
   },
   {
+   "id": "2132754123808272675",
+   "url": "https://x.com/ReutersJapan/status/2132754123808272675",
+   "user": "ReutersJapan",
+   "created_utc": "2026-12-15T08:26:22Z",
+   "created_jst": "2026-12-15T17:26:22+09:00",
+   "ts": 1797323182,
+   "metrics": {
+    "impression_count": 10486,
+    "like_count": 1,
+    "retweet_count": 1,
+    "reply_count": 0,
+    "quote_count": 0,
+    "bookmark_count": 0
+   },
+   "text": "英競争当局、メタに競合ＡＩ容認求め暫定命令　ワッツアップ巡り https://t.co/kPXtEAUrsN",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2115697116433744320",
    "url": "https://x.com/taishiyade/status/2115697116433744320",
    "user": "taishiyade",
@@ -142282,6 +146457,41 @@
    ],
    "is_watched": false,
    "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132591711398539313",
+   "url": "https://x.com/t_ryoma1985/status/2132591711398539313",
+   "user": "t_ryoma1985",
+   "created_utc": "2026-12-14T21:41:00Z",
+   "created_jst": "2026-12-15T06:41:00+09:00",
+   "ts": 1797284460,
+   "metrics": {
+    "impression_count": 10464,
+    "like_count": 25,
+    "retweet_count": 4,
+    "reply_count": 1,
+    "quote_count": 1,
+    "bookmark_count": 3
+   },
+   "text": "📘 #毎朝の相場まとめ｜12/15（火）\n【AI投資・規制への警戒。半導体・銀行株が下落】\n\n米国株は朝方の上昇から失速し、ダウは4日続落📉\n\n🟥 NYダウ：▲1.01%\n🟥 S&amp;P500：▲1.15%\n🟥 ナスダック：▲1.18%\n\nAIデータセンターの資金調達・建設遅延への懸念が継続。 https://t.co/0KePJAPAJE https://t.co/g4Yo6jzNhZ",
+   "categories": [
+    "ビジネス・業界"
+   ],
+   "matched_terms": [
+    "資金調達",
+    "データセンター",
+    "AI"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZh82HVbEAAyJlh.jpg",
+     "width": 1080,
+     "height": 1350
+    }
+   ],
    "lang": "ja"
   },
   {
@@ -143357,6 +147567,31 @@
    "lang": "ja"
   },
   {
+   "id": "2132669433760161901",
+   "url": "https://x.com/hayakawagomi/status/2132669433760161901",
+   "user": "hayakawagomi",
+   "created_utc": "2026-12-15T02:49:50Z",
+   "created_jst": "2026-12-15T11:49:50+09:00",
+   "ts": 1797302990,
+   "metrics": {
+    "impression_count": 10323,
+    "like_count": 52,
+    "retweet_count": 1,
+    "reply_count": 2,
+    "quote_count": 1,
+    "bookmark_count": 15
+   },
+   "text": "確かにOS側がなんとかしてくれや案件すぎた https://t.co/PAnTrSwKQi",
+   "categories": [
+    "AIその他",
+    "監視アカウント"
+   ],
+   "matched_terms": [],
+   "is_watched": true,
+   "media": [],
+   "lang": "ja"
+  },
+  {
    "id": "2128747274419536179",
    "url": "https://x.com/miyatti/status/2128747274419536179",
    "user": "miyatti",
@@ -143412,6 +147647,32 @@
     "医療",
     "患者",
     "診療"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132758796531327164",
+   "url": "https://x.com/ReutersJapan/status/2132758796531327164",
+   "user": "ReutersJapan",
+   "created_utc": "2026-12-15T08:44:56Z",
+   "created_jst": "2026-12-15T17:44:56+09:00",
+   "ts": 1797324296,
+   "metrics": {
+    "impression_count": 10307,
+    "like_count": 3,
+    "retweet_count": 3,
+    "reply_count": 0,
+    "quote_count": 0,
+    "bookmark_count": 1
+   },
+   "text": "中国・香港株式市場・大引け＝下落、低調な経済指標やＡＩ懸念が圧迫 https://t.co/8eTTVoAxRX",
+   "categories": [
+    "AIその他"
+   ],
+   "matched_terms": [
+    "AI"
    ],
    "is_watched": false,
    "media": [],
@@ -144615,6 +148876,36 @@
    ],
    "matched_terms": [
     "データセンター"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132700971637838324",
+   "url": "https://x.com/EARL_med_tw/status/2132700971637838324",
+   "user": "EARL_med_tw",
+   "created_utc": "2026-12-15T04:55:09Z",
+   "created_jst": "2026-12-15T13:55:09+09:00",
+   "ts": 1797310509,
+   "metrics": {
+    "impression_count": 10106,
+    "like_count": 196,
+    "retweet_count": 60,
+    "reply_count": 1,
+    "quote_count": 1,
+    "bookmark_count": 5
+   },
+   "text": "マンジャロ発送か、５医療機関調査へ＝韓国人急増の長崎・対馬に―厚労省\n\n「救急搬送された重篤な事例も確認されている。必要な対応を進める」\nhttps://t.co/bKTLCjcdng",
+   "categories": [
+    "医療ニュース",
+    "制度・報酬改定"
+   ],
+   "matched_terms": [
+    "医療",
+    "救急",
+    "医療機関",
+    "厚労省"
    ],
    "is_watched": false,
    "media": [],
@@ -146393,6 +150684,40 @@
     "診療報酬",
     "診療報酬改定",
     "報酬改定"
+   ],
+   "is_watched": false,
+   "media": [],
+   "lang": "ja"
+  },
+  {
+   "id": "2132679515067515371",
+   "url": "https://x.com/kamkam46664/status/2132679515067515371",
+   "user": "kamkam46664",
+   "created_utc": "2026-12-15T03:29:54Z",
+   "created_jst": "2026-12-15T12:29:54+09:00",
+   "ts": 1797305394,
+   "metrics": {
+    "impression_count": 5481,
+    "like_count": 21,
+    "retweet_count": 2,
+    "reply_count": 0,
+    "quote_count": 1,
+    "bookmark_count": 1
+   },
+   "text": "介護施設も経営していますが、\n建物は極めて質素で安い。\n\n代わりにスタッフ待遇！\n\n介護士年収500万〜600万。\n\n介護施設を豪華に建てた方は\n病院経営のようにじわじわきます。\n\n5年後\n10年後が重く厳しくなります。\n\n訪問看護ステーション経営は施設経営のような装置系不要。\n\n高待遇は皆が喜びます",
+   "categories": [
+    "訪問看護",
+    "医療ニュース",
+    "介護・福祉"
+   ],
+   "matched_terms": [
+    "訪問看護",
+    "訪問看護ステーション",
+    "病院",
+    "看護",
+    "介護",
+    "介護士",
+    "介護施設"
    ],
    "is_watched": false,
    "media": [],
