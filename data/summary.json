@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:23:38+09:00",
+ "generated_at": "2026-12-24T23:20:41+09:00",
  "min_impressions": 10000,
  "thresholds": {
   "ai": 100000,
@@ -8,14 +8,14 @@
   "medical": 10000,
   "watched": 100000
  },
- "total_posts": 5682,
- "total_accounts": 420,
- "below_threshold_posts": 52,
+ "total_posts": 5814,
+ "total_accounts": 435,
+ "below_threshold_posts": 55,
  "report_missing_ids": [],
  "unknown_user_posts": 0,
  "period": {
   "oldest_jst": "2026-10-08T17:13:17+09:00",
-  "newest_jst": "2026-12-23T23:05:52+09:00"
+  "newest_jst": "2026-12-24T22:35:04+09:00"
  },
  "categories": [
   "医療・介護×AI",
@@ -246,96 +246,96 @@
  ],
  "by_category": {
   "医療・介護×AI": {
-   "posts": 79,
-   "impressions": 16234424,
-   "likes": 88665
+   "posts": 80,
+   "impressions": 16275501,
+   "likes": 88710
   },
   "新モデル・発表": {
-   "posts": 991,
-   "impressions": 493238107,
-   "likes": 2799573
+   "posts": 1013,
+   "impressions": 498251785,
+   "likes": 2837192
   },
   "ツール・活用": {
-   "posts": 769,
-   "impressions": 176966555,
-   "likes": 1014193
+   "posts": 788,
+   "impressions": 178794382,
+   "likes": 1026636
   },
   "研究・論文": {
-   "posts": 224,
-   "impressions": 114017565,
-   "likes": 646808
+   "posts": 229,
+   "impressions": 114527796,
+   "likes": 651805
   },
   "ビジネス・業界": {
-   "posts": 1506,
-   "impressions": 156884023,
-   "likes": 490025
+   "posts": 1545,
+   "impressions": 158638983,
+   "likes": 496471
   },
   "AIその他": {
-   "posts": 1514,
-   "impressions": 143248706,
-   "likes": 830111
+   "posts": 1526,
+   "impressions": 143636613,
+   "likes": 832816
   },
   "訪問看護": {
-   "posts": 72,
-   "impressions": 2462347,
-   "likes": 10211
+   "posts": 79,
+   "impressions": 2554760,
+   "likes": 11228
   },
   "医療ニュース": {
-   "posts": 1020,
-   "impressions": 168432558,
-   "likes": 634268
+   "posts": 1051,
+   "impressions": 170124491,
+   "likes": 639882
   },
   "介護・福祉": {
-   "posts": 314,
-   "impressions": 24677065,
-   "likes": 114962
+   "posts": 328,
+   "impressions": 25310076,
+   "likes": 117212
   },
   "制度・報酬改定": {
-   "posts": 339,
-   "impressions": 42308719,
-   "likes": 100411
+   "posts": 355,
+   "impressions": 42924775,
+   "likes": 104243
   },
   "監視アカウント": {
-   "posts": 1168,
-   "impressions": 544270725,
-   "likes": 3145592
+   "posts": 1183,
+   "impressions": 548478552,
+   "likes": 3179089
   }
  },
  "by_account": [
   {
    "user": "AnthropicAI",
    "is_watched": true,
-   "posts": 55,
-   "impressions": 154038422,
-   "likes": 630707
+   "posts": 56,
+   "impressions": 154391923,
+   "likes": 633807
   },
   {
    "user": "OpenAI",
    "is_watched": true,
-   "posts": 86,
-   "impressions": 146577174,
-   "likes": 752120
+   "posts": 87,
+   "impressions": 148964215,
+   "likes": 768018
   },
   {
    "user": "claudeai",
    "is_watched": true,
-   "posts": 77,
-   "impressions": 137755295,
-   "likes": 990102
+   "posts": 78,
+   "impressions": 138442421,
+   "likes": 998164
   },
   {
    "user": "YahooNewsTopics",
    "is_watched": false,
-   "posts": 154,
-   "impressions": 77335825,
-   "likes": 128233
+   "posts": 159,
+   "impressions": 77836318,
+   "likes": 128955
   },
   {
    "user": "nikkei",
    "is_watched": false,
-   "posts": 895,
-   "impressions": 69842584,
-   "likes": 188080
+   "posts": 919,
+   "impressions": 71135278,
+   "likes": 190638
   },
   {
    "user": "livedoornews",
@@ -347,9 +347,9 @@
   {
    "user": "SOU_BTC",
    "is_watched": false,
-   "posts": 383,
-   "impressions": 30855982,
-   "likes": 143144
+   "posts": 394,
+   "impressions": 31274003,
+   "likes": 145439
   },
   {
    "user": "elonmusk",
@@ -368,23 +368,23 @@
   {
    "user": "uhouhonurse",
    "is_watched": false,
-   "posts": 123,
-   "impressions": 26260461,
-   "likes": 60014
+   "posts": 125,
+   "impressions": 26518767,
+   "likes": 61688
   },
   {
    "user": "GoogleDeepMind",
    "is_watched": true,
-   "posts": 31,
-   "impressions": 21483506,
-   "likes": 176527
+   "posts": 33,
+   "impressions": 21729650,
+   "likes": 179637
   },
   {
    "user": "nhk_news",
    "is_watched": false,
-   "posts": 231,
-   "impressions": 17548178,
-   "likes": 44177
+   "posts": 236,
+   "impressions": 17862454,
+   "likes": 45232
   },
   {
    "user": "GeminiApp",
@@ -396,16 +396,16 @@
   {
    "user": "Google",
    "is_watched": false,
-   "posts": 37,
-   "impressions": 15536725,
-   "likes": 81822
+   "posts": 38,
+   "impressions": 16292956,
+   "likes": 83752
   },
   {
    "user": "BloombergJapan",
    "is_watched": false,
-   "posts": 611,
-   "impressions": 15426003,
-   "likes": 34497
+   "posts": 623,
+   "impressions": 15712504,
+   "likes": 35282
   },
   {
    "user": "yuana_nurse",
@@ -424,23 +424,23 @@
   {
    "user": "Sankei_news",
    "is_watched": false,
-   "posts": 173,
-   "impressions": 11058308,
-   "likes": 88038
-  },
-  {
-   "user": "MHLWitter",
-   "is_watched": true,
-   "posts": 188,
-   "impressions": 8734647,
-   "likes": 25274
+   "posts": 175,
+   "impressions": 11081956,
+   "likes": 88149
   },
   {
    "user": "studio_yebisu",
    "is_watched": false,
-   "posts": 149,
-   "impressions": 8268091,
-   "likes": 74125
+   "posts": 157,
+   "impressions": 9124879,
+   "likes": 82880
+  },
+  {
+   "user": "MHLWitter",
+   "is_watched": true,
+   "posts": 191,
+   "impressions": 9014831,
+   "likes": 26201
   },
   {
    "user": "ImAI_Eruel",
@@ -459,9 +459,9 @@
   {
    "user": "takahiroanno",
    "is_watched": true,
-   "posts": 61,
-   "impressions": 6388723,
-   "likes": 62457
+   "posts": 62,
+   "impressions": 6442141,
+   "likes": 63226
   },
   {
    "user": "drlion1111",
@@ -473,9 +473,9 @@
   {
    "user": "dennotai",
    "is_watched": true,
-   "posts": 120,
-   "impressions": 5433964,
-   "likes": 40341
+   "posts": 121,
+   "impressions": 5446910,
+   "likes": 40418
   },
   {
    "user": "taishiyade",
@@ -485,18 +485,18 @@
    "likes": 17981
   },
   {
+   "user": "masahirochaen",
+   "is_watched": false,
+   "posts": 143,
+   "impressions": 5205587,
+   "likes": 23031
+  },
+  {
    "user": "usutaku_channel",
    "is_watched": true,
    "posts": 98,
    "impressions": 5165130,
    "likes": 45059
-  },
-  {
-   "user": "masahirochaen",
-   "is_watched": false,
-   "posts": 139,
-   "impressions": 5110882,
-   "likes": 22589
   },
   {
    "user": "cursor_ai",
@@ -508,23 +508,30 @@
   {
    "user": "Joint_kaigo",
    "is_watched": true,
-   "posts": 71,
-   "impressions": 4966292,
-   "likes": 16655
+   "posts": 72,
+   "impressions": 5002628,
+   "likes": 16804
   },
   {
    "user": "mainichi",
    "is_watched": false,
-   "posts": 38,
-   "impressions": 4745076,
-   "likes": 5183
+   "posts": 39,
+   "impressions": 4755692,
+   "likes": 5201
   },
   {
    "user": "ReutersJapan",
    "is_watched": false,
-   "posts": 266,
-   "impressions": 4606509,
-   "likes": 9898
+   "posts": 270,
+   "impressions": 4688609,
+   "likes": 10223
+  },
+  {
+   "user": "hayakawagomi",
+   "is_watched": true,
+   "posts": 127,
+   "impressions": 4534651,
+   "likes": 26150
   },
   {
    "user": "n_kata",
@@ -532,13 +539,6 @@
    "posts": 52,
    "impressions": 4517881,
    "likes": 17597
-  },
-  {
-   "user": "hayakawagomi",
-   "is_watched": true,
-   "posts": 123,
-   "impressions": 4383520,
-   "likes": 24745
   },
   {
    "user": "antigravity",
@@ -571,9 +571,9 @@
   {
    "user": "itmedia_news",
    "is_watched": false,
-   "posts": 84,
-   "impressions": 3248603,
-   "likes": 16857
+   "posts": 85,
+   "impressions": 3260777,
+   "likes": 16924
   },
   {
    "user": "abacusai",
@@ -604,6 +604,13 @@
    "likes": 7388
   },
   {
+   "user": "EARL_med_tw",
+   "is_watched": false,
+   "posts": 56,
+   "impressions": 2337169,
+   "likes": 34398
+  },
+  {
    "user": "jjaow_",
    "is_watched": false,
    "posts": 1,
@@ -625,13 +632,6 @@
    "likes": 6146
   },
   {
-   "user": "EARL_med_tw",
-   "is_watched": false,
-   "posts": 51,
-   "impressions": 1988414,
-   "likes": 32855
-  },
-  {
    "user": "googlejapan",
    "is_watched": false,
    "posts": 60,
@@ -639,18 +639,18 @@
    "likes": 32479
   },
   {
+   "user": "Carekoto17",
+   "is_watched": false,
+   "posts": 28,
+   "impressions": 1739356,
+   "likes": 15365
+  },
+  {
    "user": "pc_watch",
    "is_watched": false,
    "posts": 7,
    "impressions": 1701662,
    "likes": 2772
-  },
-  {
-   "user": "Carekoto17",
-   "is_watched": false,
-   "posts": 25,
-   "impressions": 1654793,
-   "likes": 14723
   },
   {
    "user": "Jankobanker",
@@ -793,18 +793,18 @@
    "likes": 4627
   },
   {
+   "user": "ochyai",
+   "is_watched": false,
+   "posts": 27,
+   "impressions": 707245,
+   "likes": 4956
+  },
+  {
    "user": "Awakend_Citizen",
    "is_watched": false,
    "posts": 1,
    "impressions": 703861,
    "likes": 441
-  },
-  {
-   "user": "ochyai",
-   "is_watched": false,
-   "posts": 26,
-   "impressions": 681918,
-   "likes": 4854
   },
   {
    "user": "kenn",
@@ -835,6 +835,13 @@
    "likes": 512
   },
   {
+   "user": "dansyu_callenge",
+   "is_watched": false,
+   "posts": 2,
+   "impressions": 599380,
+   "likes": 2603
+  },
+  {
    "user": "takaichi_sanae",
    "is_watched": false,
    "posts": 1,
@@ -863,13 +870,6 @@
    "likes": 2229
   },
   {
-   "user": "dansyu_callenge",
-   "is_watched": false,
-   "posts": 1,
-   "impressions": 546328,
-   "likes": 2466
-  },
-  {
    "user": "josephflaherty",
    "is_watched": false,
    "posts": 1,
@@ -882,6 +882,13 @@
    "posts": 3,
    "impressions": 522887,
    "likes": 1598
+  },
+  {
+   "user": "gigazine",
+   "is_watched": false,
+   "posts": 36,
+   "impressions": 521910,
+   "likes": 4863
   },
   {
    "user": "u4_1201",
@@ -903,13 +910,6 @@
    "posts": 4,
    "impressions": 493241,
    "likes": 2574
-  },
-  {
-   "user": "gigazine",
-   "is_watched": false,
-   "posts": 33,
-   "impressions": 467562,
-   "likes": 3984
   },
   {
    "user": "MatoToushi",
@@ -1080,6 +1080,13 @@
    "likes": 598
   },
   {
+   "user": "Yomiuri_Online",
+   "is_watched": false,
+   "posts": 14,
+   "impressions": 232303,
+   "likes": 1139
+  },
+  {
    "user": "KomorebiPulse",
    "is_watched": false,
    "posts": 1,
@@ -1092,6 +1099,13 @@
    "posts": 1,
    "impressions": 221532,
    "likes": 1862
+  },
+  {
+   "user": "jijicom",
+   "is_watched": false,
+   "posts": 5,
+   "impressions": 211877,
+   "likes": 234
   },
   {
    "user": "wakao_08",
@@ -1134,20 +1148,6 @@
    "posts": 2,
    "impressions": 182927,
    "likes": 883
-  },
-  {
-   "user": "Yomiuri_Online",
-   "is_watched": false,
-   "posts": 12,
-   "impressions": 182668,
-   "likes": 1017
-  },
-  {
-   "user": "jijicom",
-   "is_watched": false,
-   "posts": 4,
-   "impressions": 181527,
-   "likes": 156
   },
   {
    "user": "chaserjokertoy2",
@@ -1269,11 +1269,25 @@
    "likes": 156
   },
   {
+   "user": "ko_n_ta",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 126127,
+   "likes": 1294
+  },
+  {
    "user": "kango_roo",
    "is_watched": true,
    "posts": 6,
    "impressions": 124115,
    "likes": 273
+  },
+  {
+   "user": "cb__news",
+   "is_watched": false,
+   "posts": 3,
+   "impressions": 122315,
+   "likes": 369
   },
   {
    "user": "00_99am",
@@ -1346,6 +1360,13 @@
    "likes": 198
   },
   {
+   "user": "ileeconomics",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 95825,
+   "likes": 533
+  },
+  {
    "user": "k_matsumaru",
    "is_watched": false,
    "posts": 1,
@@ -1365,13 +1386,6 @@
    "posts": 1,
    "impressions": 89424,
    "likes": 215
-  },
-  {
-   "user": "cb__news",
-   "is_watched": false,
-   "posts": 2,
-   "impressions": 87325,
-   "likes": 290
   },
   {
    "user": "DrShuur4",
@@ -1596,6 +1610,13 @@
    "posts": 1,
    "impressions": 60646,
    "likes": 918
+  },
+  {
+   "user": "xxhana10969xx",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 59761,
+   "likes": 144
   },
   {
    "user": "R5200332049850",
@@ -1983,6 +2004,13 @@
    "likes": 44
   },
   {
+   "user": "kaigo_rabi",
+   "is_watched": false,
+   "posts": 2,
+   "impressions": 34351,
+   "likes": 234
+  },
+  {
    "user": "keith_market",
    "is_watched": false,
    "posts": 2,
@@ -2004,6 +2032,13 @@
    "likes": 153
   },
   {
+   "user": "kobushi_tarou",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 32407,
+   "likes": 754
+  },
+  {
    "user": "chuka33333",
    "is_watched": false,
    "posts": 1,
@@ -2016,6 +2051,13 @@
    "posts": 1,
    "impressions": 31659,
    "likes": 667
+  },
+  {
+   "user": "GOROman",
+   "is_watched": false,
+   "posts": 2,
+   "impressions": 30813,
+   "likes": 504
   },
   {
    "user": "SoundJourneyDS",
@@ -2088,6 +2130,13 @@
    "likes": 1176
   },
   {
+   "user": "seishinkango",
+   "is_watched": false,
+   "posts": 2,
+   "impressions": 27338,
+   "likes": 52
+  },
+  {
    "user": "m0370",
    "is_watched": false,
    "posts": 1,
@@ -2121,6 +2170,13 @@
    "posts": 1,
    "impressions": 26252,
    "likes": 328
+  },
+  {
+   "user": "zDP5QX7LaB1Mdjb",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 26111,
+   "likes": 75
   },
   {
    "user": "medical_for_all",
@@ -2242,6 +2298,13 @@
    "likes": 23
   },
   {
+   "user": "irukamuse",
+   "is_watched": false,
+   "posts": 2,
+   "impressions": 21845,
+   "likes": 128
+  },
+  {
    "user": "torichanbird",
    "is_watched": false,
    "posts": 2,
@@ -2305,6 +2368,13 @@
    "likes": 707
   },
   {
+   "user": "FukuroStocks",
+   "is_watched": false,
+   "posts": 2,
+   "impressions": 20995,
+   "likes": 50
+  },
+  {
    "user": "okdt",
    "is_watched": false,
    "posts": 1,
@@ -2317,13 +2387,6 @@
    "posts": 1,
    "impressions": 20608,
    "likes": 176
-  },
-  {
-   "user": "GOROman",
-   "is_watched": false,
-   "posts": 1,
-   "impressions": 20538,
-   "likes": 337
   },
   {
    "user": "kindanpolitics",
@@ -2366,13 +2429,6 @@
    "posts": 1,
    "impressions": 19596,
    "likes": 141
-  },
-  {
-   "user": "kaigo_rabi",
-   "is_watched": false,
-   "posts": 1,
-   "impressions": 19517,
-   "likes": 134
   },
   {
    "user": "ymiyazaki_",
@@ -2494,13 +2550,6 @@
    "likes": 82
   },
   {
-   "user": "seishinkango",
-   "is_watched": false,
-   "posts": 1,
-   "impressions": 16772,
-   "likes": 18
-  },
-  {
    "user": "naoyafujiwara",
    "is_watched": false,
    "posts": 1,
@@ -2515,6 +2564,13 @@
    "likes": 57
   },
   {
+   "user": "rakuwapresident",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 16102,
+   "likes": 81
+  },
+  {
    "user": "whitebearcub92",
    "is_watched": false,
    "posts": 1,
@@ -2527,6 +2583,20 @@
    "posts": 1,
    "impressions": 15680,
    "likes": 480
+  },
+  {
+   "user": "erina303k",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 15631,
+   "likes": 47
+  },
+  {
+   "user": "maya_ayam00",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 15598,
+   "likes": 2216
   },
   {
    "user": "JF1GBM",
@@ -2662,6 +2732,13 @@
    "likes": 29
   },
   {
+   "user": "dragstar619",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 13870,
+   "likes": 89
+  },
+  {
    "user": "yoshida_justice",
    "is_watched": false,
    "posts": 1,
@@ -2709,6 +2786,13 @@
    "posts": 1,
    "impressions": 13479,
    "likes": 41
+  },
+  {
+   "user": "keitadj3",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 13369,
+   "likes": 15
   },
   {
    "user": "ymkh0314",
@@ -2779,6 +2863,13 @@
    "posts": 1,
    "impressions": 12588,
    "likes": 34
+  },
+  {
+   "user": "Pyamatrade",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 12468,
+   "likes": 23
   },
   {
    "user": "akiyama_0_0",
@@ -2998,6 +3089,13 @@
    "likes": 18
   },
   {
+   "user": "npaka123",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 10676,
+   "likes": 109
+  },
+  {
    "user": "bioshok3",
    "is_watched": false,
    "posts": 1,
@@ -3026,13 +3124,6 @@
    "likes": 348
   },
   {
-   "user": "FukuroStocks",
-   "is_watched": false,
-   "posts": 1,
-   "impressions": 10337,
-   "likes": 23
-  },
-  {
    "user": "masatoshi_mame",
    "is_watched": false,
    "posts": 1,
@@ -3044,13 +3135,6 @@
    "is_watched": false,
    "posts": 1,
    "impressions": 10279,
-   "likes": 66
-  },
-  {
-   "user": "irukamuse",
-   "is_watched": false,
-   "posts": 1,
-   "impressions": 10108,
    "likes": 66
   },
   {
@@ -3117,6 +3201,13 @@
    "likes": 20
   },
   {
+   "user": "nekonikoban0429",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 8349,
+   "likes": 77
+  },
+  {
    "user": "POSTwebmedia",
    "is_watched": false,
    "posts": 1,
@@ -3159,6 +3250,13 @@
    "likes": 525
   },
   {
+   "user": "l74AMuUB2Xhiq4T",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 6307,
+   "likes": 6
+  },
+  {
    "user": "karapaia",
    "is_watched": false,
    "posts": 1,
@@ -3199,6 +3297,13 @@
    "posts": 1,
    "impressions": 5284,
    "likes": 3
+  },
+  {
+   "user": "TokyoArtBeat_JP",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 5283,
+   "likes": 10
   },
   {
    "user": "NorihiroUehata",
@@ -4614,21 +4719,40 @@
   },
   {
    "date": "2026-12-23",
-   "posts": 119,
-   "impressions": 17457414,
-   "likes": 93255,
+   "posts": 127,
+   "impressions": 17924272,
+   "likes": 96076,
    "categories": {
     "医療・介護×AI": 2,
-    "新モデル・発表": 27,
+    "新モデル・発表": 28,
     "ツール・活用": 22,
     "研究・論文": 11,
-    "ビジネス・業界": 37,
+    "ビジネス・業界": 42,
     "AIその他": 15,
-    "訪問看護": 1,
-    "医療ニュース": 14,
-    "介護・福祉": 14,
-    "制度・報酬改定": 14,
+    "訪問看護": 2,
+    "医療ニュース": 16,
+    "介護・福祉": 15,
+    "制度・報酬改定": 15,
     "監視アカウント": 19
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "posts": 124,
+   "impressions": 9844496,
+   "likes": 60858,
+   "categories": {
+    "医療・介護×AI": 1,
+    "新モデル・発表": 21,
+    "ツール・活用": 19,
+    "研究・論文": 5,
+    "ビジネス・業界": 34,
+    "AIその他": 12,
+    "訪問看護": 6,
+    "医療ニュース": 29,
+    "介護・福祉": 13,
+    "制度・報酬改定": 15,
+    "監視アカウント": 15
    }
   }
  ],
